@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-28T08:25:06.278Z",
+  "checkedAt": "2026-11-28T20:32:29.363Z",
   "sources": [
     {
       "url": "https://greektheatrecritics.gr/reviews-filtered/",
@@ -14,28 +14,28 @@
       "status": "ok"
     }
   ],
-  "articlesChecked": 47,
-  "added": [],
+  "articlesChecked": 48,
+  "added": [
+    {
+      "id": "ath-10091716",
+      "title": "Δεσποινίς Μαργαρίτα",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3081713/3081713-despoinis-margarita/",
+      "author": "Μαρία Κρύου",
+      "publishedAt": "2026-11-27"
+    },
+    {
+      "id": "ath-10091782",
+      "title": "Ο έμπορος της Βενετίας",
+      "url": "https://greektheatrecritics.gr/kritikes/o-emporos-tis-venetias-tou-ouilliam-saixpir-se-skinothesia-gianni-mpezou-sto-theatro-alkyonis/",
+      "author": "Γιώργου Παπαγιαννάκη",
+      "publishedAt": "2026-11-27"
+    }
+  ],
   "updated": [],
   "candidates": [
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3076096/3076096-troades/",
-      "title": "Τρωάδες",
-      "reason": "production-not-confirmed"
-    },
-    {
       "url": "https://www.athinorama.gr/theatre/theatre-reviews/3077975/kritiki-o-glaros-tou-tsexofallios/",
       "title": "Ο Γλάρος",
-      "reason": "production-not-confirmed"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3077257/3077257-mideia/",
-      "title": "Μήδεια",
-      "reason": "production-not-confirmed"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075869/3075869-alkistis/",
-      "title": "Άλκηστις",
       "reason": "production-not-confirmed"
     },
     {
@@ -49,18 +49,18 @@
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3059639/3059639-xasame-ti-theia-stop/",
-      "title": "Χάσαμε τη θεία Στοπ",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3076096/3076096-troades/",
+      "title": "Τρωάδες",
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3047855/3047855-o-upiretis-duo-afentadon/",
-      "title": "Ο υπηρέτης δύο αφεντάδων",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075869/3075869-alkistis/",
+      "title": "Άλκηστις",
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3044855/mia-zoi---o-monologos-mias-modistras/",
-      "title": "Μια ζωή - Ο μονόλογος μιας μοδίστρας",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3077257/3077257-mideia/",
+      "title": "Μήδεια",
       "reason": "production-not-confirmed"
     },
     {
@@ -69,8 +69,23 @@
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3074677/3074677-perses/",
-      "title": "Πέρσες",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3044855/mia-zoi---o-monologos-mias-modistras/",
+      "title": "Μια ζωή - Ο μονόλογος μιας μοδίστρας",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075539/3075539-o-alekos-bgike-ap-ton-paradeiso/",
+      "title": "Ο Αλέκος βγήκε απ' τον παράδεισο",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3065203/3065203-ai-gumnistai/",
+      "title": "Αι γυμνισταί",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3047855/3047855-o-upiretis-duo-afentadon/",
+      "title": "Ο υπηρέτης δύο αφεντάδων",
       "reason": "production-not-confirmed"
     },
     {
@@ -79,8 +94,8 @@
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3065203/3065203-ai-gumnistai/",
-      "title": "Αι γυμνισταί",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3074677/3074677-perses/",
+      "title": "Πέρσες",
       "reason": "production-not-confirmed"
     },
     {
@@ -110,82 +125,107 @@
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/thavmastos-kainourios-kosmos-tou-alntous-chaxlei-se-skinothesia-aikaterinis-papageorgiou-sto-theatro-dipylon-blatsou/",
-      "title": "«Θαυμαστός Καινούριος Κόσμος» του Άλντους Χάξλεϊ, σε σκηνοθεσία Αικατερίνης Παπαγεωργίου, στο Θέατρο Δίπυλον",
+      "title": "Θαυμαστός Καινούργιος Κόσμος: Ροζ δυστοπία",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/thavmastos-kainourios-kosmos-tou-alntous-chaxlei-se-skinothesia-aikaterinis-papageorgiou-sto-theatro-dipylon/",
-      "title": "«Θαυμαστός Καινούριος Κόσμος» του Άλντους Χάξλεϊ, σε σκηνοθεσία Αικατερίνης Παπαγεωργίου, στο Θέατρο Δίπυλον",
+      "title": "Είδαμε: “Θαυμαστός καινούργιος κόσμος” του Α. Huxley, σε σκηνοθεσία Αικ. Παπαγεωργίου // Ένας χαμένος κόσμος",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/gioi-kai-kores-tou-gianni-kalavrianou-se-skinothesia-tou-idiou-sto-theatro-eler/",
-      "title": "«Γιοι και κόρες» του Γιάννη Καλαβριανού, σε σκηνοθεσία του ιδίου, στο Θέατρο ΕΛΕΡ",
+      "title": "«Γιοι και κόρες» ή πώς η ανθρώπινη περιπέτεια γίνεται ιστορία",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/enas-ypiretis-dyo-afentika-tou-ritsarnt-mpin-se-skinothesia-thanou-tokaki-sto-theatro-ilisia/",
+      "title": "«Ένας υπηρέτης, δύο αφεντικά»: Βρετανική κωμωδία α λα ελληνικά",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/kokkino-tou-tzon-logkan-se-skinothesia-giorgou-kimouli-sto-theatro-mousouri/",
+      "title": "Ζωγραφική και θέατρο: «Κόκκινο» του Τζόνι Λόγκαν στο Μουσούρη",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/theofilos-sold-tou-samson-raka-se-skinothesia-olias-lazaridou-sto-mini-peiraios-131/",
+      "title": "Αναζητώντας τον σαλό και άγιο λαϊκό ζωγράφο",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/eftychismenes-meres-tou-samiouel-mpeket-se-skinothesia-dimitri-tarloou-sto-theatro-poreia-2/",
-      "title": "«Ευτυχισμένες μέρες» του Σάμιουελ Μπέκετ, σε σκηνοθεσία Δημήτρη Τάρλοου, στο Θέατρο Πορεία",
+      "title": "«Ευτυχισμένες μέρες», χωρίς το βάρος της μπεκετικής σιωπής",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/romperto-tsoukko-tou-mpernar-mari-koltes-se-skinothesia-dimitri-karantza-sto-theatro-proskinio/",
+      "title": "Είδαμε: “Ρομπέρτο Τσούκκο” του Β.- Μ. Koltès, σε σκηνοθεσία Δ. Καραντζά // Όταν η βία γίνεται σκηνική ποίηση",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/xronos-apo-deytero-xeri-tis-svetlana-alexievits-se-skinothesia-vilias-xatzopoyloy-papagiannakis/",
-      "title": "«Χρόνος από δεύτερο χέρι» της Σβετλάνα Αλεξίεβιτς, σε σκηνοθεσία Βίλιας Χατζοπούλου, στο Φουαγιέ του Δημοτικού Θεάτρου Πειραιά",
+      "title": "«Χρόνος από δεύτερο χέρι» / ΑΙ · Milia – Η Συνέντευξη",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/ai-milia-i-synenteyxi-sto-theatro-argo/",
-      "title": "«AI·Milia – Η Συνέντευξη» του Γιώργου Αγγελίδη και της Αιμιλίας Υψηλάντη, στο Θέατρο Αργώ",
+      "title": "«Χρόνος από δεύτερο χέρι» / ΑΙ · Milia – Η Συνέντευξη",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/kokkino-tou-tzon-logkan-se-skinothesia-giorgou-kimouli-sto-theatro-mousouri-blatsou/",
+      "title": "«Κόκκινο»: Με τον χρωστήρα του Γιώργου Κιμούλη",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/nochavelandi-tou-gianni-aposkiti-se-skinothesia-giorgou-vourdami-sto-theatro-104-2/",
-      "title": "«Νοχαβελάνδη» του Γιάννη Αποσκίτη, σε σκηνοθεσία Γιώργου Βουρδαμή, στο Θέατρο 104",
+      "title": "Ποπ θεατρικότητα στην Ντίσνεϊλαντ μιας θαμμένης γενοκτονίας",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/the-dreamers-tou-tom-kinninmont-se-skinothesia-konstantinou-rigou-sto-sygchrono-theatro/",
-      "title": "«The Dreamers» του Τομ Κίνινμοντ (Tom Kinninmont), σε σκηνοθεσία Κωνσταντίνου Ρήγου, στο Σύγχρονο Θέατρο",
+      "title": "Είδαμε: “The dreamers” σε σκηνοθεσία Κ. Ρήγου // έρωτας με ολίγη επανάσταση",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/chronos-apo-deftero-cheri-tis-svetlana-alexievits-se-skinothesia-vilias-chatzopoulou-sto-fouagie-tou-dimotikou-theatrou-peiraia/",
-      "title": "«Χρόνος από δεύτερο χέρι» της Σβετλάνα Αλεξίεβιτς, σε σκηνοθεσία Βίλιας Χατζοπούλου, στο Φουαγιέ του Δημοτικού Θεάτρου Πειραιά",
+      "title": "«Χρόνος από δεύτερο χέρι»: Αγγελιαφόροι μέσα από την ιστορική χοάνη",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/chorise-me-ae-kai-sia-tou-tristan-petizirar-se-skinothesia-koras-karvouni-sto-theatro-thiseion/",
-      "title": "«Χώρισε με ΑΕ και ΣΙΑ» του Τριστάν Πετιζιράρ, σε σκηνοθεσία Κόρας Καρβούνη, στο Θέατρο Θησείον",
+      "title": "Κριτική: Είδαμε την παράσταση «Χώρισέ με Α.Ε. και ΣΙΑ»",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/to-theatro-i-ti-zoi-sou-tou-stamati-fasouli-se-skinothesia-tou-idiou-sto-ypogeio-tou-theatrou-technis/",
-      "title": "«Το θέατρο ή τη ζωή σου» του Σταμάτη Φασουλή, σε σκηνοθεσία του ιδίου, στο Υπόγειο του Θεάτρου Τέχνης",
+      "title": "Ο Σταμάτης Φασουλής ανοίγει τα συρτάρια της τέχνης του",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/oracle-tis-anka-chermpout-se-skinothesia-loukas-tvarkofski-sti-stegi-idrymatos-onasi/",
-      "title": "«Oracle» της Άνκα Χέρμπουτ, σε σκηνοθεσία Λούκας Τβαρκόφσκι, στη Στέγη Ιδρύματος Ωνάση",
+      "title": "“Oracle” της Anka Herbut, σε σκηνοθεσία του Łukasz Twarkowski, στη Στέγη Ιδρύματος Ωνάση",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/bacon-tis-sofi-souidinmpank-se-skinothesia-emily-louizou-sto-theatro-anesis/",
-      "title": "«Bacon» της Σόφι Σουίδινμπανκ, σε σκηνοθεσία Έμιλυ Λουίζου, στο Θέατρο Άνεσις",
+      "title": "Η αγάπη θα μας διαλύσει, πάλι",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/mikres-tapeinoseis-ton-panou-papadopoulou-kai-nefelis-fasouli-se-skinothesia-ton-idion-sto-baumstrasse/",
-      "title": "«Μικρές Ταπεινώσεις» των Πάνου Παπαδόπουλου και Νεφέλης Φασούλη, σε σκηνοθεσία των ιδίων, στο Baumstrasse",
+      "title": "Μικρές Ταπεινώσεις από την Νεφέλη Φασούλη και τον Πάνο Παπαδόπουλο στο BAUMSTRASSE / Μια τρυφερή ματιά στις ταπεινώσεις μας",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/ta-spitia-allazoun-thesi-ti-nychta-tis-noemis-vasileiadou-kai-tis-charitos-serdari-se-skinothesia-noemis-vasileiadou-sto-theatro-choros/",
-      "title": "«Τα σπίτια αλλάζουν θέση τη νύχτα» της Νοεμής Βασιλειάδου και της Χάριτος Σερδάρη, σε σκηνοθεσία Νοεμής Βασιλειάδου, στο Θέατρο Χώρος",
+      "title": "Οταν το εγώ γίνεται ρωγμή στο εμείς",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/lysistrati-tou-aristofani-se-skinothesia-stamati-kraounaki-sto-theatron-tou-kentrou-politismou-ellinikos-kosmos/",
-      "title": "«Λυσιστράτη» του Αριστοφάνη, σε σκηνοθεσία Σταμάτη Κραουνάκη, στο Θέατρον του Κέντρου Πολιτισμού «Ελληνικός Κόσμος»",
+      "title": "«Λυσιστράτη»: Η μοναδική ικανότητα του Σταμάτη Κραουνάκη",
       "reason": "production-not-confirmed"
     },
     {
@@ -195,27 +235,27 @@
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/o-pateras-mou-tou-florian-zeler-se-skinothesia-thanasi-papageorgiou-sto-theatro-stoa/",
-      "title": "«Ο πατέρας μου» του Φλοριάν Ζελέρ, σε σκηνοθεσία Θανάση Παπαγεωργίου στο Θέατρο Στοά",
+      "title": "«Ο πατέρας μου»: Στον λαβύρινθο του μυαλού του Αντρέ",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/koinos-logos-tis-ellis-papadimitriou-se-skinothesia-louizas-kostoula-sto-theatro-tou-neou-kosmou/",
-      "title": "«Κοινός λόγος» της Έλλης Παπαδημητρίου, σε σκηνοθεσία Λουίζας Κωστούλα, στο Θέατρο του Νέου Κόσμου",
+      "title": "«Κοινός λόγος»: Ξανασυστήνεται… και ανασύρει αναμνήσεις",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/history-of-love-ton-alex-serano-kai-paou-palathios-se-skinothesia-alex-serano-kai-paou-palathios-sto-theatro-avlaia/",
-      "title": "«History of Love» των Άλεξ Σεράνο και Πάου Παλάθιος, σε σκηνοθεσία Άλεξ Σεράνο και Πάου Παλάθιος, στο Θέατρο Αυλαία",
+      "title": "Η γοητεία της διαφωνίας",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/o-glaros-tou-anton-tsechof-se-skinothesia-zois-xanthopoulou-sto-theatro-thiseion/",
-      "title": "«Ο Γλάρος» του Άντον Τσέχοφ, σε σκηνοθεσία Ζωής Ξανθοπούλου, στο Θέατρο Θησείον",
+      "title": "«Ο Γλάρος»: Φτερουγίσματα πάνω από τον σκουπιδότοπο",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/anexartita-krati-tou-antoni-tsiotsiopoulou-kai-tou-giorgou-paloumpi-se-skinothesia-giorgou-paloumpi-sto-theatro-chora/",
-      "title": "«Ανεξάρτητα κράτη» του Αντώνη Τσιοτσιόπουλου και του Γιώργου Παλούμπη, σε σκηνοθεσία Γιώργου Παλούμπη, στο Θέατρο Χώρα",
+      "title": "Αυτά που δεν γράφονται",
       "reason": "production-not-confirmed"
     },
     {
@@ -230,7 +270,7 @@
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/eirini-tou-aristofani-se-skinothesia-nikou-karathanou-sto-archaio-theatro-epidavrou/",
-      "title": "«Ειρήνη» του Αριστοφάνη, σε σκηνοθεσία Νίκου Καραθάνου, στο Αρχαίο Θέατρο Επιδαύρου",
+      "title": "Η «Ειρήνη» χάθηκε στον δρόμο",
       "reason": "production-not-confirmed"
     },
     {
@@ -255,7 +295,7 @@
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/mideia-tou-evripidi-se-skinothesia-nikita-milivojevic-sto-theatro-vrachon/",
-      "title": "«Μήδεια» του Ευριπίδη, σε σκηνοθεσία Nikita Milivojević, στο Θέατρο Βράχων",
+      "title": "Βαρυφορτωμένη σκηνική ανάγνωση",
       "reason": "production-not-confirmed"
     },
     {
@@ -290,7 +330,7 @@
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/ego-tha-sas-ta-po-ton-gerasimou-evangelatou-kai-dimitri-chalioti-se-skinothesia-vangeli-theodoropoulou-sto-veakeio/",
-      "title": "«Εγώ θα σας τα πω!» των Γεράσιμου Ευαγγελάτου και Δημήτρη Χαλιώτη, σε σκηνοθεσία Βαγγέλη Θεοδωρόπουλου, στο Βεάκειο",
+      "title": "Αδύναμη αναβίωση του είδους",
       "reason": "production-not-confirmed"
     },
     {
@@ -300,7 +340,7 @@
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/troades-tou-evripidi-se-skinothesia-elenis-efthymiou-sto-archaio-theatro-epidavrou/",
-      "title": "«Τρωάδες» του Ευριπίδη, σε σκηνοθεσία Ελένης Ευθυμίου, στο Αρχαίο Θέατρο Επιδαύρου",
+      "title": "Κριτική: Είδαμε την παράσταση Τρωάδες στο Θέατρο της Αρχαίας Επιδαύρου",
       "reason": "production-not-confirmed"
     },
     {
@@ -310,7 +350,7 @@
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/mideia-tou-evripidi-se-skinothesia-nikita-milivogievits-sto-therino-dimotiko-theatro-patras/",
-      "title": "«Μήδεια» του Ευριπίδη, σε σκηνοθεσία Νικήτα Μιλιβόγιεβιτς, στο Θερινό Δημοτικό Θέατρο Πάτρας",
+      "title": "Η Μήδεια του Μιλιβόγιεβιτς – Κριτική: Μια μεταμοντέρνα ανάγνωση χωρίς τραγική πολυπλοκότητα",
       "reason": "production-not-confirmed"
     },
     {
@@ -345,7 +385,7 @@
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/vakches-tou-evripidi-se-skinothesia-giavor-gkarntef-sto-theatro-gis/",
-      "title": "«Βάκχες» του Ευριπίδη, σε σκηνοθεσία Γιάβορ Γκάρντεφ, στο Θέατρο Γης",
+      "title": "Ο Διόνυσος επιστρέφει πάντα «ξένος»",
       "reason": "production-not-confirmed"
     },
     {
@@ -375,7 +415,7 @@
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/perses-tou-aischylou-se-skinothesia-christou-theodoridi-2/",
-      "title": "«Πέρσες» του Αισχύλου, σε σκηνοθεσία Χρήστου Θεοδωρίδη",
+      "title": "Η Ήττα δεν φωνάζει",
       "reason": "production-not-confirmed"
     },
     {
@@ -385,7 +425,7 @@
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/oidipous-tyrannos-tou-sofokli-se-skinothesia-louka-nte-fousko-sto-theatro-dasous/",
-      "title": "«Οιδίπους Τύραννος» του Σοφοκλή, σε σκηνοθεσία Λούκα Ντε Φούσκο, στο Θέατρο Δάσους",
+      "title": "Κατοικώντας τον «Οιδίποδα»",
       "reason": "production-not-confirmed"
     },
     {
@@ -420,82 +460,107 @@
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/thavmastos-kainourios-kosmos-tou-alntous-chaxlei-se-skinothesia-aikaterinis-papageorgiou-sto-theatro-dipylon-blatsou/",
-      "title": "«Θαυμαστός Καινούριος Κόσμος» του Άλντους Χάξλεϊ, σε σκηνοθεσία Αικατερίνης Παπαγεωργίου, στο Θέατρο Δίπυλον",
+      "title": "Θαυμαστός Καινούργιος Κόσμος: Ροζ δυστοπία",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/thavmastos-kainourios-kosmos-tou-alntous-chaxlei-se-skinothesia-aikaterinis-papageorgiou-sto-theatro-dipylon/",
-      "title": "«Θαυμαστός Καινούριος Κόσμος» του Άλντους Χάξλεϊ, σε σκηνοθεσία Αικατερίνης Παπαγεωργίου, στο Θέατρο Δίπυλον",
+      "title": "Είδαμε: “Θαυμαστός καινούργιος κόσμος” του Α. Huxley, σε σκηνοθεσία Αικ. Παπαγεωργίου // Ένας χαμένος κόσμος",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/gioi-kai-kores-tou-gianni-kalavrianou-se-skinothesia-tou-idiou-sto-theatro-eler/",
-      "title": "«Γιοι και κόρες» του Γιάννη Καλαβριανού, σε σκηνοθεσία του ιδίου, στο Θέατρο ΕΛΕΡ",
+      "title": "«Γιοι και κόρες» ή πώς η ανθρώπινη περιπέτεια γίνεται ιστορία",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/enas-ypiretis-dyo-afentika-tou-ritsarnt-mpin-se-skinothesia-thanou-tokaki-sto-theatro-ilisia/",
+      "title": "«Ένας υπηρέτης, δύο αφεντικά»: Βρετανική κωμωδία α λα ελληνικά",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/kokkino-tou-tzon-logkan-se-skinothesia-giorgou-kimouli-sto-theatro-mousouri/",
+      "title": "Ζωγραφική και θέατρο: «Κόκκινο» του Τζόνι Λόγκαν στο Μουσούρη",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/theofilos-sold-tou-samson-raka-se-skinothesia-olias-lazaridou-sto-mini-peiraios-131/",
+      "title": "Αναζητώντας τον σαλό και άγιο λαϊκό ζωγράφο",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/eftychismenes-meres-tou-samiouel-mpeket-se-skinothesia-dimitri-tarloou-sto-theatro-poreia-2/",
-      "title": "«Ευτυχισμένες μέρες» του Σάμιουελ Μπέκετ, σε σκηνοθεσία Δημήτρη Τάρλοου, στο Θέατρο Πορεία",
+      "title": "«Ευτυχισμένες μέρες», χωρίς το βάρος της μπεκετικής σιωπής",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/romperto-tsoukko-tou-mpernar-mari-koltes-se-skinothesia-dimitri-karantza-sto-theatro-proskinio/",
+      "title": "Είδαμε: “Ρομπέρτο Τσούκκο” του Β.- Μ. Koltès, σε σκηνοθεσία Δ. Καραντζά // Όταν η βία γίνεται σκηνική ποίηση",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/xronos-apo-deytero-xeri-tis-svetlana-alexievits-se-skinothesia-vilias-xatzopoyloy-papagiannakis/",
-      "title": "«Χρόνος από δεύτερο χέρι» της Σβετλάνα Αλεξίεβιτς, σε σκηνοθεσία Βίλιας Χατζοπούλου, στο Φουαγιέ του Δημοτικού Θεάτρου Πειραιά",
+      "title": "«Χρόνος από δεύτερο χέρι» / ΑΙ · Milia – Η Συνέντευξη",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/ai-milia-i-synenteyxi-sto-theatro-argo/",
-      "title": "«AI·Milia – Η Συνέντευξη» του Γιώργου Αγγελίδη και της Αιμιλίας Υψηλάντη, στο Θέατρο Αργώ",
+      "title": "«Χρόνος από δεύτερο χέρι» / ΑΙ · Milia – Η Συνέντευξη",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/kokkino-tou-tzon-logkan-se-skinothesia-giorgou-kimouli-sto-theatro-mousouri-blatsou/",
+      "title": "«Κόκκινο»: Με τον χρωστήρα του Γιώργου Κιμούλη",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/nochavelandi-tou-gianni-aposkiti-se-skinothesia-giorgou-vourdami-sto-theatro-104-2/",
-      "title": "«Νοχαβελάνδη» του Γιάννη Αποσκίτη, σε σκηνοθεσία Γιώργου Βουρδαμή, στο Θέατρο 104",
+      "title": "Ποπ θεατρικότητα στην Ντίσνεϊλαντ μιας θαμμένης γενοκτονίας",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/the-dreamers-tou-tom-kinninmont-se-skinothesia-konstantinou-rigou-sto-sygchrono-theatro/",
-      "title": "«The Dreamers» του Τομ Κίνινμοντ (Tom Kinninmont), σε σκηνοθεσία Κωνσταντίνου Ρήγου, στο Σύγχρονο Θέατρο",
+      "title": "Είδαμε: “The dreamers” σε σκηνοθεσία Κ. Ρήγου // έρωτας με ολίγη επανάσταση",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/chronos-apo-deftero-cheri-tis-svetlana-alexievits-se-skinothesia-vilias-chatzopoulou-sto-fouagie-tou-dimotikou-theatrou-peiraia/",
-      "title": "«Χρόνος από δεύτερο χέρι» της Σβετλάνα Αλεξίεβιτς, σε σκηνοθεσία Βίλιας Χατζοπούλου, στο Φουαγιέ του Δημοτικού Θεάτρου Πειραιά",
+      "title": "«Χρόνος από δεύτερο χέρι»: Αγγελιαφόροι μέσα από την ιστορική χοάνη",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/chorise-me-ae-kai-sia-tou-tristan-petizirar-se-skinothesia-koras-karvouni-sto-theatro-thiseion/",
-      "title": "«Χώρισε με ΑΕ και ΣΙΑ» του Τριστάν Πετιζιράρ, σε σκηνοθεσία Κόρας Καρβούνη, στο Θέατρο Θησείον",
+      "title": "Κριτική: Είδαμε την παράσταση «Χώρισέ με Α.Ε. και ΣΙΑ»",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/to-theatro-i-ti-zoi-sou-tou-stamati-fasouli-se-skinothesia-tou-idiou-sto-ypogeio-tou-theatrou-technis/",
-      "title": "«Το θέατρο ή τη ζωή σου» του Σταμάτη Φασουλή, σε σκηνοθεσία του ιδίου, στο Υπόγειο του Θεάτρου Τέχνης",
+      "title": "Ο Σταμάτης Φασουλής ανοίγει τα συρτάρια της τέχνης του",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/oracle-tis-anka-chermpout-se-skinothesia-loukas-tvarkofski-sti-stegi-idrymatos-onasi/",
-      "title": "«Oracle» της Άνκα Χέρμπουτ, σε σκηνοθεσία Λούκας Τβαρκόφσκι, στη Στέγη Ιδρύματος Ωνάση",
+      "title": "“Oracle” της Anka Herbut, σε σκηνοθεσία του Łukasz Twarkowski, στη Στέγη Ιδρύματος Ωνάση",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/bacon-tis-sofi-souidinmpank-se-skinothesia-emily-louizou-sto-theatro-anesis/",
-      "title": "«Bacon» της Σόφι Σουίδινμπανκ, σε σκηνοθεσία Έμιλυ Λουίζου, στο Θέατρο Άνεσις",
+      "title": "Η αγάπη θα μας διαλύσει, πάλι",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/mikres-tapeinoseis-ton-panou-papadopoulou-kai-nefelis-fasouli-se-skinothesia-ton-idion-sto-baumstrasse/",
-      "title": "«Μικρές Ταπεινώσεις» των Πάνου Παπαδόπουλου και Νεφέλης Φασούλη, σε σκηνοθεσία των ιδίων, στο Baumstrasse",
+      "title": "Μικρές Ταπεινώσεις από την Νεφέλη Φασούλη και τον Πάνο Παπαδόπουλο στο BAUMSTRASSE / Μια τρυφερή ματιά στις ταπεινώσεις μας",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/ta-spitia-allazoun-thesi-ti-nychta-tis-noemis-vasileiadou-kai-tis-charitos-serdari-se-skinothesia-noemis-vasileiadou-sto-theatro-choros/",
-      "title": "«Τα σπίτια αλλάζουν θέση τη νύχτα» της Νοεμής Βασιλειάδου και της Χάριτος Σερδάρη, σε σκηνοθεσία Νοεμής Βασιλειάδου, στο Θέατρο Χώρος",
+      "title": "Οταν το εγώ γίνεται ρωγμή στο εμείς",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/lysistrati-tou-aristofani-se-skinothesia-stamati-kraounaki-sto-theatron-tou-kentrou-politismou-ellinikos-kosmos/",
-      "title": "«Λυσιστράτη» του Αριστοφάνη, σε σκηνοθεσία Σταμάτη Κραουνάκη, στο Θέατρον του Κέντρου Πολιτισμού «Ελληνικός Κόσμος»",
+      "title": "«Λυσιστράτη»: Η μοναδική ικανότητα του Σταμάτη Κραουνάκη",
       "reason": "production-not-confirmed"
     },
     {
@@ -505,27 +570,27 @@
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/o-pateras-mou-tou-florian-zeler-se-skinothesia-thanasi-papageorgiou-sto-theatro-stoa/",
-      "title": "«Ο πατέρας μου» του Φλοριάν Ζελέρ, σε σκηνοθεσία Θανάση Παπαγεωργίου στο Θέατρο Στοά",
+      "title": "«Ο πατέρας μου»: Στον λαβύρινθο του μυαλού του Αντρέ",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/koinos-logos-tis-ellis-papadimitriou-se-skinothesia-louizas-kostoula-sto-theatro-tou-neou-kosmou/",
-      "title": "«Κοινός λόγος» της Έλλης Παπαδημητρίου, σε σκηνοθεσία Λουίζας Κωστούλα, στο Θέατρο του Νέου Κόσμου",
+      "title": "«Κοινός λόγος»: Ξανασυστήνεται… και ανασύρει αναμνήσεις",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/history-of-love-ton-alex-serano-kai-paou-palathios-se-skinothesia-alex-serano-kai-paou-palathios-sto-theatro-avlaia/",
-      "title": "«History of Love» των Άλεξ Σεράνο και Πάου Παλάθιος, σε σκηνοθεσία Άλεξ Σεράνο και Πάου Παλάθιος, στο Θέατρο Αυλαία",
+      "title": "Η γοητεία της διαφωνίας",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/o-glaros-tou-anton-tsechof-se-skinothesia-zois-xanthopoulou-sto-theatro-thiseion/",
-      "title": "«Ο Γλάρος» του Άντον Τσέχοφ, σε σκηνοθεσία Ζωής Ξανθοπούλου, στο Θέατρο Θησείον",
+      "title": "«Ο Γλάρος»: Φτερουγίσματα πάνω από τον σκουπιδότοπο",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/anexartita-krati-tou-antoni-tsiotsiopoulou-kai-tou-giorgou-paloumpi-se-skinothesia-giorgou-paloumpi-sto-theatro-chora/",
-      "title": "«Ανεξάρτητα κράτη» του Αντώνη Τσιοτσιόπουλου και του Γιώργου Παλούμπη, σε σκηνοθεσία Γιώργου Παλούμπη, στο Θέατρο Χώρα",
+      "title": "Αυτά που δεν γράφονται",
       "reason": "production-not-confirmed"
     },
     {
@@ -540,7 +605,7 @@
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/eirini-tou-aristofani-se-skinothesia-nikou-karathanou-sto-archaio-theatro-epidavrou/",
-      "title": "«Ειρήνη» του Αριστοφάνη, σε σκηνοθεσία Νίκου Καραθάνου, στο Αρχαίο Θέατρο Επιδαύρου",
+      "title": "Η «Ειρήνη» χάθηκε στον δρόμο",
       "reason": "production-not-confirmed"
     },
     {
@@ -565,7 +630,7 @@
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/mideia-tou-evripidi-se-skinothesia-nikita-milivojevic-sto-theatro-vrachon/",
-      "title": "«Μήδεια» του Ευριπίδη, σε σκηνοθεσία Nikita Milivojević, στο Θέατρο Βράχων",
+      "title": "Βαρυφορτωμένη σκηνική ανάγνωση",
       "reason": "production-not-confirmed"
     },
     {
@@ -600,7 +665,7 @@
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/ego-tha-sas-ta-po-ton-gerasimou-evangelatou-kai-dimitri-chalioti-se-skinothesia-vangeli-theodoropoulou-sto-veakeio/",
-      "title": "«Εγώ θα σας τα πω!» των Γεράσιμου Ευαγγελάτου και Δημήτρη Χαλιώτη, σε σκηνοθεσία Βαγγέλη Θεοδωρόπουλου, στο Βεάκειο",
+      "title": "Αδύναμη αναβίωση του είδους",
       "reason": "production-not-confirmed"
     },
     {
@@ -610,7 +675,7 @@
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/troades-tou-evripidi-se-skinothesia-elenis-efthymiou-sto-archaio-theatro-epidavrou/",
-      "title": "«Τρωάδες» του Ευριπίδη, σε σκηνοθεσία Ελένης Ευθυμίου, στο Αρχαίο Θέατρο Επιδαύρου",
+      "title": "Κριτική: Είδαμε την παράσταση Τρωάδες στο Θέατρο της Αρχαίας Επιδαύρου",
       "reason": "production-not-confirmed"
     },
     {
@@ -620,7 +685,7 @@
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/mideia-tou-evripidi-se-skinothesia-nikita-milivogievits-sto-therino-dimotiko-theatro-patras/",
-      "title": "«Μήδεια» του Ευριπίδη, σε σκηνοθεσία Νικήτα Μιλιβόγιεβιτς, στο Θερινό Δημοτικό Θέατρο Πάτρας",
+      "title": "Η Μήδεια του Μιλιβόγιεβιτς – Κριτική: Μια μεταμοντέρνα ανάγνωση χωρίς τραγική πολυπλοκότητα",
       "reason": "production-not-confirmed"
     },
     {
@@ -655,7 +720,7 @@
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/vakches-tou-evripidi-se-skinothesia-giavor-gkarntef-sto-theatro-gis/",
-      "title": "«Βάκχες» του Ευριπίδη, σε σκηνοθεσία Γιάβορ Γκάρντεφ, στο Θέατρο Γης",
+      "title": "Ο Διόνυσος επιστρέφει πάντα «ξένος»",
       "reason": "production-not-confirmed"
     },
     {
@@ -685,7 +750,7 @@
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/perses-tou-aischylou-se-skinothesia-christou-theodoridi-2/",
-      "title": "«Πέρσες» του Αισχύλου, σε σκηνοθεσία Χρήστου Θεοδωρίδη",
+      "title": "Η Ήττα δεν φωνάζει",
       "reason": "production-not-confirmed"
     },
     {
@@ -695,7 +760,7 @@
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/oidipous-tyrannos-tou-sofokli-se-skinothesia-louka-nte-fousko-sto-theatro-dasous/",
-      "title": "«Οιδίπους Τύραννος» του Σοφοκλή, σε σκηνοθεσία Λούκα Ντε Φούσκο, στο Θέατρο Δάσους",
+      "title": "Κατοικώντας τον «Οιδίποδα»",
       "reason": "production-not-confirmed"
     },
     {
@@ -705,5 +770,5 @@
     }
   ],
   "failures": [],
-  "total": 22
+  "total": 24
 }

@@ -301,7 +301,35 @@
         "type": "editorial",
         "checkedAt": "2026-11-27T21:36:53.603Z"
       }
+    ],
+    "ath-10091716": [
+      {
+        "author": "Μαρία Κρύου",
+        "publishedAt": "2026-11-27",
+        "url": "https://www.athinorama.gr/theatre/theatre-reviews/3081713/3081713-despoinis-margarita/",
+        "source": "athinorama.gr",
+        "summary": "Ο Τάκης Ζαχαράτος αναμετριέται με τη \"Δεσποινίδα Μαργαρίτα\" σε σκηνοθεσία Βασίλη Μυριανθόπουλου. Μια γενναιόδωρη, τραγικωμική ερμηνεία γεμάτη πολιτικές αιχμές, που…",
+        "score": 3.5,
+        "scale": 5,
+        "id": "review-8ff2db1fb8a04a39",
+        "type": "editorial",
+        "checkedAt": "2026-11-28T20:32:29.363Z"
+      }
+    ],
+    "ath-10091782": [
+      {
+        "author": "Γιώργου Παπαγιαννάκη",
+        "publishedAt": "2026-11-27",
+        "url": "https://greektheatrecritics.gr/kritikes/o-emporos-tis-venetias-tou-ouilliam-saixpir-se-skinothesia-gianni-mpezou-sto-theatro-alkyonis/",
+        "source": "Greek Theatre Critics",
+        "summary": "Παρουσίαση και αξιολόγηση της συγκεκριμένης σκηνικής παραγωγής από την υπογράφουσα κριτικό ή τον υπογράφοντα κριτικό.",
+        "score": null,
+        "scale": null,
+        "id": "review-8361cfcfeb9d72c9",
+        "type": "editorial",
+        "checkedAt": "2026-11-28T20:32:29.363Z"
+      }
     ]
   },
-  "checkedAt": "2026-11-28T08:25:06.278Z"
+  "checkedAt": "2026-11-28T20:32:29.363Z"
 }
