@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-28T13:40:29.732Z",
+  "checkedAt": "2026-11-29T13:51:23.298Z",
   "checked": 195,
   "repaired": [
     {
@@ -15,28 +15,34 @@
       "sourceUrl": "https://www.more.com/gr-el/music/nile-underworld-europe-tour-2026-fuzz-29/11/2026/"
     },
     {
-      "id": "fuzz-nouvelle-vague-2026-2026",
-      "title": "Nouvelle Vague",
-      "url": "https://www.more.com/getattachment/ec64cd3e-48e0-47d0-86bf-fe8f9ce0269c",
-      "sourceUrl": "https://www.more.com/gr-el/music/nouvelle-vague-2/"
-    },
-    {
       "id": "fuzz-fundracar-2026",
       "title": "FUNDRACAR",
       "url": "https://www.more.com/getattachment/10c35207-2959-4db3-8774-d19316701bb5",
       "sourceUrl": "https://www.more.com/gr-el/music/fundracar-15-xronia-plakosou/"
     },
     {
-      "id": "auto-6a81d4a065f77a",
-      "title": "Eddie Dark",
-      "url": "https://www.more.com/getattachment/f63ce783-5dae-4548-9997-2b9203373afc",
-      "sourceUrl": "https://www.more.com/gr-el/music/eddie-dark"
+      "id": "auto-f1b8024a835798",
+      "title": "Cabaret Voltaire",
+      "url": "https://www.more.com/getattachment/fa389e56-acfe-41b7-94f0-803aec9f7d90",
+      "sourceUrl": "https://www.more.com/gr-el/music/cabaret-voltaire/"
     },
     {
-      "id": "auto-9994a6978939c9",
-      "title": "Dylan Moran",
-      "url": "https://www.more.com/getattachment/989fbbb8-9ad1-45fc-bd43-d8eda240b9c9",
-      "sourceUrl": "https://www.more.com/gr-el/standupcomedy/dylan-moran-looking-for-trouble-in-athens/"
+      "id": "fuzz-nouvelle-vague-2026-2026",
+      "title": "Nouvelle Vague",
+      "url": "https://www.more.com/getattachment/ec64cd3e-48e0-47d0-86bf-fe8f9ce0269c",
+      "sourceUrl": "https://www.more.com/gr-el/music/nouvelle-vague-2/"
+    },
+    {
+      "id": "auto-296185b5d17932",
+      "title": "Chelsea Wolfe",
+      "url": "https://www.more.com/getattachment/5bed9637-98e6-45d4-9cb3-d80e18547cd8",
+      "sourceUrl": "https://www.more.com/gr-el/music/chelsea-wolfe2026/"
+    },
+    {
+      "id": "auto-66bbb2a096985d",
+      "title": "1000mods",
+      "url": "https://www.more.com/getattachment/e5417ce0-0d5d-44e2-85ac-64e43785b0bb",
+      "sourceUrl": "https://www.more.com/gr-el/music/1000mods-12-2026"
     },
     {
       "id": "auto-de6ea6b14fb259",
@@ -57,10 +63,22 @@
       "sourceUrl": "https://www.more.com/gr-el/music/eagle-eye-cherry-live-in-greece/"
     },
     {
-      "id": "auto-c28f97040b81d6",
-      "title": "δύο_μηδέν_δύο_μηδέν",
-      "url": "https://www.more.com/getattachment/9750fc5a-0752-4ac5-a517-7587bf3f674c",
-      "sourceUrl": "https://www.more.com/gr-el/music/dio-miden-dio-miden-floyd/"
+      "id": "auto-56c8426231ea74",
+      "title": "Katerine Duska – Live Album Presentation",
+      "url": "https://www.more.com/getattachment/af6e65ca-fd61-4cf2-be04-2fdb7e3a72e4",
+      "sourceUrl": "https://www.more.com/gr-el/music/katerine-duska-live-album-presentation/"
+    },
+    {
+      "id": "auto-9994a6978939c9",
+      "title": "Dylan Moran",
+      "url": "https://www.more.com/getattachment/989fbbb8-9ad1-45fc-bd43-d8eda240b9c9",
+      "sourceUrl": "https://www.more.com/gr-el/standupcomedy/dylan-moran-looking-for-trouble-in-athens/"
+    },
+    {
+      "id": "auto-c49979ba0d5e9a",
+      "title": "SOEN",
+      "url": "https://www.more.com/getattachment/29fb6ac3-1a08-4826-86e6-662784fb6520",
+      "sourceUrl": "https://www.more.com/gr-el/music/soen/2027"
     },
     {
       "id": "auto-15dc5c58305316",
@@ -77,20 +95,8 @@
   ],
   "unresolved": [
     {
-      "id": "emmet-cohen-gazarte-2026",
-      "title": "Emmet Cohen"
-    },
-    {
       "id": "goat-gazarte-2026",
       "title": "GOAT"
-    },
-    {
-      "id": "henge-gazarte-2026",
-      "title": "HENGE"
-    },
-    {
-      "id": "vapors-morphine-gazarte-2026",
-      "title": "Vapors of Morphine"
     },
     {
       "id": "mercury-rev-gazarte-2026",
@@ -99,6 +105,18 @@
     {
       "id": "slow-pilot-gazarte-2026",
       "title": "Jeff Buckley’s Grace · Slow Pilot"
+    },
+    {
+      "id": "vapors-morphine-gazarte-2026",
+      "title": "Vapors of Morphine"
+    },
+    {
+      "id": "henge-gazarte-2026",
+      "title": "HENGE"
+    },
+    {
+      "id": "emmet-cohen-gazarte-2026",
+      "title": "Emmet Cohen"
     },
     {
       "id": "kronos-gazarte-2026",
@@ -113,12 +131,12 @@
       "title": "Uriah Heep"
     },
     {
-      "id": "music-10058532",
-      "title": "Nine Below Zero"
-    },
-    {
       "id": "music-10091429",
       "title": "Biased Beast"
+    },
+    {
+      "id": "music-10058532",
+      "title": "Nine Below Zero"
     },
     {
       "id": "music-10091831",
@@ -141,20 +159,20 @@
       "title": "Ρώσοι - Υπέροχοι και Άγνωστοι"
     },
     {
-      "id": "music-11000087",
-      "title": "Συνηχήσεις"
-    },
-    {
-      "id": "music-11000091",
-      "title": "DA TI"
-    },
-    {
       "id": "music-11000086",
       "title": "Μιράντα Βερούλη"
     },
     {
+      "id": "music-11000087",
+      "title": "Συνηχήσεις"
+    },
+    {
       "id": "music-11000088",
       "title": "Γυναικεία υπόθεση"
+    },
+    {
+      "id": "music-11000091",
+      "title": "DA TI"
     },
     {
       "id": "music-11000102",
@@ -169,10 +187,6 @@
       "title": "Alkis Niilend Quartet - Δήμητρα Τσαγκαράκη"
     },
     {
-      "id": "fuzz-solstafir-2-2026",
-      "title": "Sólstafir"
-    },
-    {
       "id": "baraki-trigkas-2026",
       "title": "Βαγγέλης Τρίγκας & Καίτη Κουλλιά"
     },
@@ -185,8 +199,16 @@
       "title": "Λάμπρος Βασιλείου & Θάνος Ματζίλης"
     },
     {
+      "id": "fuzz-solstafir-2-2026",
+      "title": "Sólstafir"
+    },
+    {
       "id": "auto-d46d60d4f3033e",
       "title": "KREATOR & OVERKILL"
+    },
+    {
+      "id": "auto-6a81d4a065f77a",
+      "title": "Eddie Dark"
     },
     {
       "id": "auto-0729132437c5be",
