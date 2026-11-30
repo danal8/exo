@@ -1,18 +1,36 @@
 {
-  "checkedAt": "2026-11-29T13:51:23.298Z",
+  "checkedAt": "2026-11-30T16:16:44.445Z",
   "checked": 195,
   "repaired": [
     {
-      "id": "fuzz-nazareth-2026",
-      "title": "Nazareth",
-      "url": "https://www.more.com/getattachment/E8D314C9-5662-4C47-91A8-B80BA527072F/evg_nazarethrightleftcentreto_2038_4866.png?width=300",
+      "id": "ilion-μαριακουτσουρληilionplus",
+      "title": "ΜΑΡΙΑ ΚΟΥΤΣΟΥΡΛΗ | Ilion Plus",
+      "url": "https://www.more.com/getattachment/04A87768-506D-4F1C-B348-6E76D1A728BF/evg_mariakoutsourleilionplus_1322_4624.png?width=300",
       "sourceUrl": "https://www.more.com/gr-el/tickets/music/"
     },
     {
-      "id": "fuzz-nile-2-2026",
-      "title": "NILE",
-      "url": "https://www.more.com/getattachment/df4f9815-4637-4196-bd0d-d37acb3bb2e6",
-      "sourceUrl": "https://www.more.com/gr-el/music/nile-underworld-europe-tour-2026-fuzz-29/11/2026/"
+      "id": "ilion-davidshawandthebeatlive",
+      "title": "DAVID SHAW AND THE BEAT live",
+      "url": "https://www.more.com/getattachment/5E3B070F-4D79-4690-9A8D-3C3E5CF30E57/evg_davidshawandthebeatlive_2044_4970.png?width=300",
+      "sourceUrl": "https://www.more.com/gr-el/tickets/music/"
+    },
+    {
+      "id": "ilion-μπεζεποχεσρετροιλιονplus",
+      "title": "ΜΠΕΖ ΕΠΟΧΕΣ & ΡΕΤΡΟ @ΙΛΙΟΝ plus",
+      "url": "https://www.more.com/getattachment/0ED45AF8-6CBF-47DD-BCB5-28FE566E2F06/evg_mpezepokhesretroilionplus_2133_5031.png?width=300",
+      "sourceUrl": "https://www.more.com/gr-el/tickets/music/"
+    },
+    {
+      "id": "ilion-nightkillsecularupheavalviciousvoid",
+      "title": "NIGHTKILL/SECULAR UPHEAVAL/VICIOUS VOID",
+      "url": "https://www.more.com/getattachment/4513C1C7-FF49-40B2-86A7-C9EC5B555445/evg_nightkill/secularupheaval_0818_5031.png?width=300",
+      "sourceUrl": "https://www.more.com/gr-el/tickets/music/"
+    },
+    {
+      "id": "music-10090061",
+      "title": "Beat the room",
+      "url": "https://www.more.com/getattachment/09D2E215-88D6-45A0-9BF7-1FBFF2920811/evg_beattheroomchristmasediti_1800_1881.png?width=300",
+      "sourceUrl": "https://www.more.com/gr-el/tickets/music/"
     },
     {
       "id": "fuzz-fundracar-2026",
@@ -21,28 +39,22 @@
       "sourceUrl": "https://www.more.com/gr-el/music/fundracar-15-xronia-plakosou/"
     },
     {
-      "id": "auto-f1b8024a835798",
-      "title": "Cabaret Voltaire",
-      "url": "https://www.more.com/getattachment/fa389e56-acfe-41b7-94f0-803aec9f7d90",
-      "sourceUrl": "https://www.more.com/gr-el/music/cabaret-voltaire/"
-    },
-    {
       "id": "fuzz-nouvelle-vague-2026-2026",
       "title": "Nouvelle Vague",
       "url": "https://www.more.com/getattachment/ec64cd3e-48e0-47d0-86bf-fe8f9ce0269c",
       "sourceUrl": "https://www.more.com/gr-el/music/nouvelle-vague-2/"
     },
     {
-      "id": "auto-296185b5d17932",
-      "title": "Chelsea Wolfe",
-      "url": "https://www.more.com/getattachment/5bed9637-98e6-45d4-9cb3-d80e18547cd8",
-      "sourceUrl": "https://www.more.com/gr-el/music/chelsea-wolfe2026/"
+      "id": "auto-f1b8024a835798",
+      "title": "Cabaret Voltaire",
+      "url": "https://www.more.com/getattachment/fa389e56-acfe-41b7-94f0-803aec9f7d90",
+      "sourceUrl": "https://www.more.com/gr-el/music/cabaret-voltaire/"
     },
     {
-      "id": "auto-66bbb2a096985d",
-      "title": "1000mods",
-      "url": "https://www.more.com/getattachment/e5417ce0-0d5d-44e2-85ac-64e43785b0bb",
-      "sourceUrl": "https://www.more.com/gr-el/music/1000mods-12-2026"
+      "id": "auto-56c8426231ea74",
+      "title": "Katerine Duska – Live Album Presentation",
+      "url": "https://www.more.com/getattachment/af6e65ca-fd61-4cf2-be04-2fdb7e3a72e4",
+      "sourceUrl": "https://www.more.com/gr-el/music/katerine-duska-live-album-presentation/"
     },
     {
       "id": "auto-de6ea6b14fb259",
@@ -63,16 +75,10 @@
       "sourceUrl": "https://www.more.com/gr-el/music/eagle-eye-cherry-live-in-greece/"
     },
     {
-      "id": "auto-56c8426231ea74",
-      "title": "Katerine Duska – Live Album Presentation",
-      "url": "https://www.more.com/getattachment/af6e65ca-fd61-4cf2-be04-2fdb7e3a72e4",
-      "sourceUrl": "https://www.more.com/gr-el/music/katerine-duska-live-album-presentation/"
-    },
-    {
-      "id": "auto-9994a6978939c9",
-      "title": "Dylan Moran",
-      "url": "https://www.more.com/getattachment/989fbbb8-9ad1-45fc-bd43-d8eda240b9c9",
-      "sourceUrl": "https://www.more.com/gr-el/standupcomedy/dylan-moran-looking-for-trouble-in-athens/"
+      "id": "auto-15dc5c58305316",
+      "title": "Villagers Of Ioannina City",
+      "url": "https://www.more.com/getattachment/4d5c2101-1153-4aac-8e53-a148cd3ec8bf",
+      "sourceUrl": "https://www.more.com/gr-el/music/villagers-of-ioannina-city/"
     },
     {
       "id": "auto-c49979ba0d5e9a",
@@ -81,22 +87,32 @@
       "sourceUrl": "https://www.more.com/gr-el/music/soen/2027"
     },
     {
-      "id": "auto-15dc5c58305316",
-      "title": "Villagers Of Ioannina City",
-      "url": "https://www.more.com/getattachment/4d5c2101-1153-4aac-8e53-a148cd3ec8bf",
-      "sourceUrl": "https://www.more.com/gr-el/music/villagers-of-ioannina-city/"
+      "id": "auto-c28f97040b81d6",
+      "title": "δύο_μηδέν_δύο_μηδέν",
+      "url": "https://www.more.com/getattachment/9750fc5a-0752-4ac5-a517-7587bf3f674c",
+      "sourceUrl": "https://www.more.com/gr-el/music/dio-miden-dio-miden-floyd/"
     },
     {
       "id": "auto-4b0b3ade22e7dc",
       "title": "Stratovarius",
       "url": "https://www.more.com/getattachment/8151532f-cf8a-423d-8d6a-5099a00d9b07",
       "sourceUrl": "https://www.more.com/gr-el/music/stratovarius-visions-30th-anniv-in-athens/"
+    },
+    {
+      "id": "auto-7c7e8fe01559df",
+      "title": "ΧΡΥΣΗΙΔΑ ΓΚΑΓΚΟΥΤΗ – FREEZER – CHRISTMAS SHOW",
+      "url": "https://www.more.com/getattachment/C55DBBD0-3FD0-444D-95B1-FA9C47824ECB/evg_khruseidagkagkoute-freeze_1529_4963.png?width=300",
+      "sourceUrl": "https://www.more.com/gr-el/tickets/music/"
     }
   ],
   "unresolved": [
     {
-      "id": "goat-gazarte-2026",
-      "title": "GOAT"
+      "id": "henge-gazarte-2026",
+      "title": "HENGE"
+    },
+    {
+      "id": "emmet-cohen-gazarte-2026",
+      "title": "Emmet Cohen"
     },
     {
       "id": "mercury-rev-gazarte-2026",
@@ -107,16 +123,12 @@
       "title": "Jeff Buckley’s Grace · Slow Pilot"
     },
     {
+      "id": "goat-gazarte-2026",
+      "title": "GOAT"
+    },
+    {
       "id": "vapors-morphine-gazarte-2026",
       "title": "Vapors of Morphine"
-    },
-    {
-      "id": "henge-gazarte-2026",
-      "title": "HENGE"
-    },
-    {
-      "id": "emmet-cohen-gazarte-2026",
-      "title": "Emmet Cohen"
     },
     {
       "id": "kronos-gazarte-2026",
@@ -127,20 +139,60 @@
       "title": "The KVB"
     },
     {
+      "id": "arab-strap-gazarte-2026",
+      "title": "Arab Strap"
+    },
+    {
       "id": "uriah-heep-floyd-2026",
       "title": "Uriah Heep"
     },
     {
-      "id": "music-10091429",
-      "title": "Biased Beast"
+      "id": "ilion-ablendingofgreekandfrenchrapculture",
+      "title": "A blending of Greek and French Rap Culture"
+    },
+    {
+      "id": "ilion-bangiesliveilionplus",
+      "title": "Bangies live @ ilion plus"
+    },
+    {
+      "id": "ilion-χρηστοσβεργοσιλιονplusαθηνα",
+      "title": "ΧΡΗΣΤΟΣ ΒΕΡΓΟΣ ΙΛΙΟΝ PLUS - (ΑΘΗΝΑ)"
+    },
+    {
+      "id": "ilion-dramachinetheklammers",
+      "title": "DRAMACHINE × THE KLAMMERS"
+    },
+    {
+      "id": "ilion-flemmaπαρουσιασηδισκου",
+      "title": "FLEMMA ΠΑΡΟΥΣΙΑΣΗ ΔΙΣΚΟΥ"
+    },
+    {
+      "id": "ilion-αντιλογικηστελευταιασυναυλια",
+      "title": "Αντί Λογικής - Τελευταία Συναυλία"
+    },
+    {
+      "id": "ilion-ολινατισεσυγκινησεliveatilionplus",
+      "title": "ΟΛΙΝΑ | «Τι σε συγκίνησε;» Live at Ilion Plus"
+    },
+    {
+      "id": "ilion-conceivevilespecieskabyahilionplus",
+      "title": "Conceive+Vile Species+Kab-Yah@ILION Plus"
+    },
+    {
+      "id": "ilion-μχlonelyλδλμmessier13ilionplus",
+      "title": "ΜΧ Lonely + ΛΔΛΜ + Messier 13 @ ILION Plus"
+    },
+    {
+      "id": "ilion-andrijπερααποτοπερασ",
+      "title": "ANDRI J - ΠΕΡΑ ΑΠΟ ΤΟ ΠΕΡΑΣ"
+    },
+    {
+      "id": "ilion-thesilentrage",
+      "title": "The Silent Rage"
     },
     {
       "id": "music-10058532",
       "title": "Nine Below Zero"
-    },
-    {
-      "id": "music-10091831",
-      "title": "Omar Ayari + Deköm + GladOneByWho"
     },
     {
       "id": "music-10091872",
@@ -151,12 +203,20 @@
       "title": "Ελονώρα Ζουγανέλη"
     },
     {
-      "id": "music-11000004",
-      "title": "Dievers Halloween Party"
+      "id": "music-10091429",
+      "title": "Biased Beast"
+    },
+    {
+      "id": "music-10091831",
+      "title": "Omar Ayari + Deköm + GladOneByWho"
     },
     {
       "id": "music-11000083",
       "title": "Ρώσοι - Υπέροχοι και Άγνωστοι"
+    },
+    {
+      "id": "music-11000004",
+      "title": "Dievers Halloween Party"
     },
     {
       "id": "music-11000086",
@@ -177,6 +237,10 @@
     {
       "id": "music-11000102",
       "title": "Ρήσεις και ρωγμές - Αφιέρωμα στον György Kurtág"
+    },
+    {
+      "id": "music-11000035",
+      "title": "Fuζion: A blending of Greek and French Rap Culture"
     },
     {
       "id": "music-11000134",
@@ -203,16 +267,16 @@
       "title": "Sólstafir"
     },
     {
-      "id": "auto-d46d60d4f3033e",
-      "title": "KREATOR & OVERKILL"
+      "id": "auto-0729132437c5be",
+      "title": "Belle & Sebastian"
     },
     {
       "id": "auto-6a81d4a065f77a",
       "title": "Eddie Dark"
     },
     {
-      "id": "auto-0729132437c5be",
-      "title": "Belle & Sebastian"
+      "id": "auto-d46d60d4f3033e",
+      "title": "KREATOR & OVERKILL"
     }
   ],
   "failures": []
