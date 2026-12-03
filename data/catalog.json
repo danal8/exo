@@ -335,8 +335,8 @@
       "audienceCheckedAt": "2026-10-26",
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/ioulietta_i-10091817/#UserRreviews",
       "poster": {
-        "url": "https://www.athinorama.gr/lmnts/events/theatre/10091817/list.jpg",
-        "sourceUrl": "https://www.athinorama.gr/theatre/performance/ioulietta_i-10091817/",
+        "url": "https://www.monopoli.gr/wp-content/uploads/2026/09/ioulietta-i-me-ti-thalassini-vostantzoglou-sto-theatro-mets.jpg",
+        "sourceUrl": "https://www.monopoli.gr/2026/09/10/showtimes/theatre/985799/ioulietta-i-i-saikspiriki-iroida-allios-se-enan-monologo-sto-theatro-mets/",
         "authority": "publisher",
         "kind": "production-photo"
       },
@@ -18796,8 +18796,8 @@
       "reviews": [],
       "sourceProductionId": "10091787",
       "poster": {
-        "url": "https://www.athinorama.gr/lmnts/events/theatre/10090736/list.jpg",
-        "sourceUrl": "https://www.athinorama.gr/theatre/performance/o_pinakas-10090736/",
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/e2/e284808820e52c72e43f8cea17da3b37_%CE%9F%20%CE%A0%CE%99%CE%9D%CE%91%CE%9A%CE%91%CE%A3%20site1920%CE%A71080-2.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/o_pinakas-10091787/",
         "authority": "publisher",
         "kind": "production-photo"
       },
@@ -30208,10 +30208,11 @@
       "ticketUrl": "https://tickets.public.gr/gr-el/tickets/music/nightkill/secular-upheaval/vicious-void-sto-ilion-plus/?evId=937900",
       "reviews": [],
       "poster": {
-        "url": "https://tickets.public.gr/getattachment/4513c1c7-ff49-40b2-86a7-c9ec5b555445/play_image.png",
-        "sourceUrl": "https://tickets.public.gr/gr-el/venues/ilion-plus/",
+        "url": "https://www.more.com/getattachment/4513C1C7-FF49-40B2-86A7-C9EC5B555445/evg_nightkill/secularupheaval_0818_5031.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "authority": "ticket",
         "kind": "poster",
-        "authority": "ticket"
+        "checkedAt": "2026-12-03T04:23:58.107Z"
       },
       "start": "2027-01-02",
       "end": "2027-01-02"
@@ -30246,10 +30247,11 @@
       "ticketUrl": "https://tickets.public.gr/gr-el/tickets/music/mpez-epoxes-retro-ilion-plus/?evId=958595",
       "reviews": [],
       "poster": {
-        "url": "https://tickets.public.gr/getattachment/0ed45af8-6cbf-47dd-bcb5-28fe566e2f06/play_image.png",
-        "sourceUrl": "https://tickets.public.gr/gr-el/venues/ilion-plus/",
+        "url": "https://www.more.com/getattachment/0ED45AF8-6CBF-47DD-BCB5-28FE566E2F06/evg_mpezepokhesretroilionplus_2133_5031.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "authority": "ticket",
         "kind": "poster",
-        "authority": "ticket"
+        "checkedAt": "2026-12-03T04:23:58.107Z"
       },
       "start": "2027-01-03",
       "end": "2027-01-03"
@@ -30284,10 +30286,11 @@
       "ticketUrl": "https://tickets.public.gr/gr-el/tickets/music/david-shaw-and-the-beat-live/?evId=923977",
       "reviews": [],
       "poster": {
-        "url": "https://tickets.public.gr/getattachment/5e3b070f-4d79-4690-9a8d-3c3e5cf30e57/play_image.png",
-        "sourceUrl": "https://tickets.public.gr/gr-el/venues/ilion-plus/",
+        "url": "https://www.more.com/getattachment/5E3B070F-4D79-4690-9A8D-3C3E5CF30E57/evg_davidshawandthebeatlive_2044_4970.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "authority": "ticket",
         "kind": "poster",
-        "authority": "ticket"
+        "checkedAt": "2026-12-03T04:23:58.107Z"
       },
       "start": "2027-01-15",
       "end": "2027-01-15"
@@ -30487,10 +30490,11 @@
       "phone": "2103452277",
       "ticketLinkCheckedAt": "2026-10-26T20:56:21.946Z",
       "poster": {
-        "url": "https://tickets.public.gr/getattachment/09d2e215-88d6-45a0-9bf7-1fbff2920811/play_image.png",
-        "sourceUrl": "https://tickets.public.gr/gr-el/venues/gazarte/",
+        "url": "https://www.more.com/getattachment/09D2E215-88D6-45A0-9BF7-1FBFF2920811/evg_beattheroomchristmasediti_1800_1881.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
-        "kind": "production-photo"
+        "kind": "poster",
+        "checkedAt": "2026-12-03T04:23:58.107Z"
       }
     },
     {
@@ -31559,7 +31563,7 @@
       "cast": [
         "Organization"
       ],
-      "description": "<p>O Mareux έρχεται στην Αθήνα για το πρώτο του show στη χώρα μας, την Τρίτη 3 Νοεμβρίου, στο Floyd Live Music Venue. Ο Αμερικανός, ιρανικής καταγωγής, Aryan Ashtiani ηγείται του νέου darkwave και synth-pop κύματος [&hellip;]</p>\\n",
+      "description": "Ο Αμερικανός, ιρανικής καταγωγής, Aryan Ashtiani ηγείται του νέου darkwave και synth-pop κύματος που αναζωπύρωσε το ενδιαφέρον μιας νέας γενιάς ακροατών, εισχωρώντας παράλληλα σε κοινά πολύ διαφορετικών μουσικών ειδών.",
       "season": "2026–2027",
       "start": "2026-11-03",
       "end": "2026-11-03",
@@ -31607,10 +31611,10 @@
       ],
       "reviews": [],
       "descriptionSource": {
-        "url": "https://www.floyd.gr/event/mareux/",
         "kind": "source-excerpt",
-        "authority": "official",
-        "checkedAt": "2026-12-02T02:47:30.981Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/mareux-11000013/",
+        "checkedAt": "2026-12-03T04:18:51.685Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-02T02:47:30.981Z",
@@ -33163,7 +33167,7 @@
       "cast": [
         "Organization"
       ],
-      "description": "<p>DA TI ΠΑΡΑΣΚΕΥΗ 30 ΟΚΤΩΒΡΙΟΥ 2026 FUZZ CLUB «Ο DA TI για πρώτη φορά live στην Ελλάδα!» Ο DA TI, ο ανερχόμενος pop καλλιτέχνης πίσω από το viral hit “Take Me There”, έρχεται στο Fuzz Club την Παρασκευή 30 Οκτωβρίου 2026, στο πλαίσιο της πρώτης του ευρωπαϊκής headline περιοδείας. Ο DA TI έχει αποκτήσει ένα [&hellip;]</p>\\n",
+      "description": "Ο ανερχόμενος pop καλλιτέχνης DA TI, που ξεχώρισε μέσα από το viral hit \"Take Me There\", έρχεται για πρώτη φορά στην Ελλάδα.",
       "season": "2026–2027",
       "start": "2026-10-30",
       "end": "2026-10-30",
@@ -33222,10 +33226,10 @@
       ],
       "reviews": [],
       "descriptionSource": {
-        "url": "https://www.fuzzclub.gr/events/month/",
         "kind": "source-excerpt",
-        "authority": "official",
-        "checkedAt": "2026-12-02T02:47:30.981Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/da_ti-11000091/",
+        "checkedAt": "2026-12-03T04:18:51.685Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-02T02:47:30.981Z",
@@ -35949,11 +35953,10 @@
       ],
       "reviews": [],
       "poster": {
-        "url": "https://www.more.com/getattachment/df4f9815-4637-4196-bd0d-d37acb3bb2e6",
-        "sourceUrl": "https://www.more.com/gr-el/music/nile-underworld-europe-tour-2026-fuzz-29/11/2026/",
-        "authority": "ticket",
-        "kind": "poster",
-        "checkedAt": "2026-11-29T13:51:23.298Z"
+        "url": "https://www.fuzzclub.gr/wp-content/uploads/2026/10/%CE%A3%CF%84%CE%B9%CE%B3%CE%BC%CE%B9%CF%8C%CF%84%CF%85%CF%80%CE%BF-%CE%BF%CE%B8%CF%8C%CE%BD%CE%B7%CF%82-2026-10-01-133543.png",
+        "sourceUrl": "https://www.fuzzclub.gr/event/nile-2/",
+        "authority": "official",
+        "kind": "production-photo"
       },
       "descriptionSource": {
         "url": "https://www.fuzzclub.gr/events/2026-11-29/",
@@ -36021,7 +36024,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/fundracar-15-xronia-plakosou/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-01T23:14:34.470Z"
+        "checkedAt": "2026-12-03T04:23:58.107Z"
       },
       "descriptionSource": {
         "url": "https://www.fuzzclub.gr/events/2026-12-05/",
@@ -36916,7 +36919,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/cabaret-voltaire/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-11-30T16:16:44.445Z"
+        "checkedAt": "2026-12-03T04:23:58.107Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -36972,7 +36975,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/chelsea-wolfe2026/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-11-29T13:51:23.298Z"
+        "checkedAt": "2026-12-03T04:23:58.107Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -37028,7 +37031,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/1000mods-12-2026",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-01T23:14:34.470Z"
+        "checkedAt": "2026-12-03T04:23:58.107Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -37196,7 +37199,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/soen/2027",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-11-30T16:16:44.445Z"
+        "checkedAt": "2026-12-03T04:23:58.107Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -38925,7 +38928,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/eagle-eye-cherry-live-in-greece/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-01T23:14:34.470Z"
+        "checkedAt": "2026-12-03T04:23:58.107Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -39632,7 +39635,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/katerine-duska-live-album-presentation/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-01T23:14:34.470Z"
+        "checkedAt": "2026-12-03T04:23:58.107Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -39688,7 +39691,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-01T23:14:34.470Z"
+        "checkedAt": "2026-12-03T04:23:58.107Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -39744,7 +39747,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/dio-miden-dio-miden-floyd/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-01T23:14:34.470Z"
+        "checkedAt": "2026-12-03T04:23:58.107Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -42842,7 +42845,7 @@
         "checkedAt": "2026-12-02T02:47:30.981Z"
       },
       "poster": {
-        "url": "https://www.athinorama.gr/lmnts/events/theatre/11000688/list.jpg",
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/24/2464757cbdace694333ed6b9e0db0950_unnamed%20-%202026-12-02T143401.320.jpg?quality=81&404=default&v=4",
         "sourceUrl": "https://www.athinorama.gr/theatre/performance/alice-11000688/",
         "authority": "publisher",
         "kind": "production-photo"
@@ -43919,7 +43922,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/stratovarius-visions-30th-anniv-in-athens/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-11-30T16:16:44.445Z"
+        "checkedAt": "2026-12-03T04:23:58.107Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -45172,10 +45175,11 @@
         "checkedAt": "2026-12-02T02:47:30.981Z"
       },
       "poster": {
-        "url": "https://www.floyd.gr/wp-content/uploads/2026/12/cropped-image-1-1.jpg",
-        "sourceUrl": "https://www.floyd.gr/event/%ce%b1%ce%bb%ce%ba%ce%af%ce%bd%ce%bf%ce%bf%cf%82-%ce%b9%cf%89%ce%b1%ce%bd%ce%bd%ce%af%ce%b4%ce%b7%cf%82/",
-        "authority": "official",
-        "kind": "production-photo"
+        "url": "https://www.more.com/getattachment/93ae65b0-bb4d-448f-a7cf-dd59862950f8",
+        "sourceUrl": "https://www.more.com/gr-el/music/offer/alkinoos-ioannidis-floyd-live-music-venue/",
+        "authority": "ticket",
+        "kind": "poster",
+        "checkedAt": "2026-12-03T04:23:58.107Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
