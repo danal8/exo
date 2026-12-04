@@ -1,0 +1,28 @@
+name: Daily Athens concert coverage
+on:
+  schedule:
+    - cron: '0 10 * * *'
+      timezone: Europe/Athens
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/audit-daily-concerts.mjs
+      - .github/workflows/daily-concert-audit.yml
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/audit-daily-concerts.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: concert-audit
+          path: concert-audit.md
+          retention-days: 30
