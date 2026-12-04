@@ -15,7 +15,8 @@ const report={startedAt:now,checked:0,enriched:0,verified:0,added:0,failures:[],
 const cache=new Map(),hostNext=new Map(),hostErrors=new Map();let requests=0;
 const budget=Number(process.env.EXO_PAGE_BUDGET||1800);
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
-const allowed=new Set(['www.more.com','tickets.public.gr','www.athinorama.gr',...catalog.events.flatMap(e=>e.sources.filter(s=>s.kind==='official').map(s=>new URL(s.url).hostname))]);
+const directSeeds=['https://plyfa.space/events/','https://www.livenation.com.gr/'];
+const allowed=new Set([...directSeeds.map(url=>new URL(url).hostname),'www.more.com','tickets.public.gr','www.athinorama.gr',...catalog.events.flatMap(e=>e.sources.filter(s=>s.kind==='official').map(s=>new URL(s.url).hostname))]);
 async function request(url){
  url=safeUrl(url);if(url)url=url.replace(/^(https:\/\/(?:www\.)?more\.com|https:\/\/tickets\.public\.gr)\/(theater|music)\//,'$1/gr-el/tickets/$2/');if(!url||!allowed.has(new URL(url).hostname))throw Error('unsupported-host');
  if(cache.has(url))return cache.get(url);
@@ -52,13 +53,13 @@ async function update(event){
  if(event.verification?.checkedAt===now&&event.verification.state==='verified')report.verified++;
 }
 async function pool(items,fn){let cursor=0;await Promise.all(Array.from({length:4},async()=>{while(cursor<items.length)await fn(items[cursor++])}))}
-const seeds=['https://www.athinorama.gr/theatre/guide/all/','https://www.athinorama.gr/music/guide/','https://www.more.com/gr-el/tickets/theater/','https://www.more.com/gr-el/tickets/music/','https://tickets.public.gr/gr-el/tickets/theater/','https://tickets.public.gr/gr-el/tickets/music/','https://www.fuzzclub.gr/events/','https://www.floyd.gr/events/','https://www.gazarte.gr/events/','https://barakididotou.gr/events/'];
+const seeds=[...directSeeds,'https://www.athinorama.gr/theatre/guide/all/','https://www.athinorama.gr/music/guide/','https://www.more.com/gr-el/tickets/theater/','https://www.more.com/gr-el/tickets/music/','https://tickets.public.gr/gr-el/tickets/theater/','https://tickets.public.gr/gr-el/tickets/music/','https://www.fuzzclub.gr/events/','https://www.floyd.gr/events/','https://www.gazarte.gr/events/','https://barakididotou.gr/events/'];
 const discovered=new Map();
 for(const seed of seeds){
  try{
   const {html}=await request(seed);
   const found=links(html,seed).filter(l=>/\/theatre\/performance\/|\/music\/(?:concert|gig|event)\/|\/tickets\/(?:theater|music)\/[^/?]+|\/events?\/[^/?]+/.test(new URL(l.url).pathname));
-  report.discovery.push({url:seed,checkedAt:now,links:found.length,status:'ok'});found.forEach(l=>discovered.set(l.url,l));
+  report.discovery.push({url:seed,checkedAt:now,links:found.length,status:'ok'});found.forEach(l=>{if(!directSeeds.includes(seed)||new URL(l.url).hostname===new URL(seed).hostname)discovered.set(l.url,l)});
  }catch(error){report.discovery.push({url:seed,status:'failed',reason:error.message})}
 }
 await pool(catalog.events,update);

@@ -45859,6 +45859,65 @@
         "url": "https://www.athinorama.gr/theatre/performance/tik_kai_tela_to_xristougenniatiko_dentro_kai_to_xioni-10073246/",
         "result": "no-future-dated-event"
       }
+    },
+    {
+      "id": "alexandra-capitanescu-temple-20261204",
+      "title": "Alexandra Căpitănescu",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "venue": "Temple Athens",
+      "area": "Αθήνα",
+      "address": "",
+      "cast": [],
+      "description": "",
+      "season": "2026–2027",
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "dates": [
+        {
+          "date": "2026-12-04"
+        }
+      ],
+      "scheduleKnown": true,
+      "sources": [
+        {
+          "name": "Live Nation Greece",
+          "url": "https://www.livenation.com.gr/events/alexandra-c%C4%83pit%C4%83nescu-athens-tickets-edp1702841",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:28:39.033Z"
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "id": "kadinelia-anakate-dounia-plyfa-20261204",
+      "title": "Kadinelia & Anakate Dounia",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "venue": "ΠΛΥΦΑ",
+      "area": "Αθήνα",
+      "address": "",
+      "cast": [],
+      "description": "",
+      "season": "2026–2027",
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "time": "21:00"
+        }
+      ],
+      "scheduleKnown": true,
+      "sources": [
+        {
+          "name": "ΠΛΥΦΑ",
+          "url": "https://plyfa.space/en/event/kadinelia-w-anakate-dounia-live/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:28:39.035Z"
+        }
+      ],
+      "reviews": []
     }
   ],
   "coverage": {
