@@ -26,6 +26,8 @@ jobs:
         run: node scripts/refresh-catalog.mjs
       - name: Import official venue calendars and artwork
         run: node scripts/venue-calendars.mjs
+      - name: Import dated Athens concert agenda
+        run: node scripts/daily-agenda.mjs
       - name: Validate catalogue
         run: node --test tests/catalog-integrity.test.mjs
       - name: Publish refreshed data

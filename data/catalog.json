@@ -29245,6 +29245,12 @@
           "url": "https://stn.gr/main/#event_8266",
           "kind": "official",
           "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/maria_papageorgiou-11000386/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
         }
       ],
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/maria-papageorgiou-stauros-tou-notou-2/?evId=958361",
@@ -29255,7 +29261,8 @@
         "kind": "poster"
       },
       "start": "2026-11-23",
-      "end": "2026-12-14"
+      "end": "2026-12-14",
+      "scheduleKnown": true
     },
     {
       "id": "stn-νικολσαραβακου",
@@ -29409,6 +29416,12 @@
           "url": "https://stn.gr/main/#event_8300",
           "kind": "official",
           "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/ioulia_karapataki-10074427/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
         }
       ],
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/ioulia-karapataki-stauros-tou-notou-10/?evId=960707",
@@ -29421,7 +29434,8 @@
         "checkedAt": "2026-11-22T12:54:45.765Z"
       },
       "start": "2026-11-26",
-      "end": "2026-12-25"
+      "end": "2026-12-25",
+      "scheduleKnown": true
     },
     {
       "id": "stn-χρηστοσδαντησευρυδικηonfire2",
@@ -29490,6 +29504,12 @@
           "url": "https://stn.gr/plus/#event_8307",
           "kind": "official",
           "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/xristos_dantis_-_eurudiki_-_on_fire-11000539/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
         }
       ],
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/xristos-dantis-eurydiki-on-fire-2-stauros-tou-notou-plus/?evId=959318",
@@ -29502,7 +29522,8 @@
         "checkedAt": "2026-11-23T15:24:53.743Z"
       },
       "start": "2026-11-27",
-      "end": "2026-12-25"
+      "end": "2026-12-25",
+      "scheduleKnown": true
     },
     {
       "id": "stn-alexsidεβελυνασουαντ",
@@ -29661,6 +29682,12 @@
           "url": "https://stn.gr/plus/#event_8302",
           "kind": "official",
           "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/nefeli_fasouli-11000676/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
         }
       ],
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/nefeli-fasouli-stauros-tou-notou-plus-1/?evId=961217",
@@ -29671,7 +29698,8 @@
         "kind": "poster"
       },
       "start": "2026-12-05",
-      "end": "2026-12-26"
+      "end": "2026-12-26",
+      "scheduleKnown": true
     },
     {
       "id": "ilion-bangiesliveilionplus",
@@ -30427,10 +30455,15 @@
       "description": "Ένα αφιέρωμα στους Φρανκ Σινάτρα και Έλα Φιτζέραλντ από τους Jazz Express. Ο Francis Albert μεγάλωσε στο Χομπόκεν της πολιτείας Νιου Τζέρσει ενώ η Ella Jane στην κωμόπολη Γιόνκερς μόλις λίγα μίλια βορειότερα, στις όχθες του ποταμού Χάντσον.",
       "season": "2026–2027",
       "start": "2026-10-31",
-      "end": "2026-10-31",
+      "end": "2026-12-05",
       "dates": [
         {
           "date": "2026-10-31",
+          "time": "21:30"
+        },
+        {
+          "date": "2026-12-05",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/franky_meets_ella_on_the_orient_express-10083380/",
           "time": "21:30"
         }
       ],
@@ -31534,10 +31567,15 @@
       "description": "Ο Γιώργος Χατζηνάσιος, με μια πορεία δεκαετιών στη σύνθεση και στο ελληνικό τραγούδι, και ο Γιώργος Θεοφάνους, ένας από τους πλέον αναγνωρίσιμους συνθέτες και παραγωγούς της νεότερης ελληνικής δισκογραφίας, ενώνουν τις μουσικές τους διαδρομές σε βραδιές γεμάτες μελωδίες και τραγούδια που έχουν αγαπηθεί από διαφορετικές γενιές. Μαζί τους τραγουδούν οι Όλγα Βενετσιάνου, Άγγελος Ανδριανός, Μαίρη Στεφανακίδη και Νίκος Παπουτσής.",
       "season": "2026–2027",
       "start": "2026-10-30",
-      "end": "2026-10-30",
+      "end": "2026-12-04",
       "dates": [
         {
           "date": "2026-10-30",
+          "time": "22:00"
+        },
+        {
+          "date": "2026-12-04",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/giorgos_xatzinasios_giorgos_theofanous-11000007/",
           "time": "22:00"
         }
       ],
@@ -31923,10 +31961,15 @@
       "description": "Κάθε Παρασκευή, λίγοι τυχεροί θεατές επιβιβάζονται στο Μουσικό Βαγόνι και διασχίζουν την Ευρώπη με το θρυλικό Orient Express. Οδηγοί σε αυτό το ταξίδι τρεις εξαιρετικοί μουσικοί: η Αθηνά Ρούτση στο τραγούδι, η Λευκή Καρποδίνη στο πιάνο και ο Δημήτρης Παπαλάμπρου στην κιθάρα, το μπάσο και τα φωνητικά.",
       "season": "2026–2027",
       "start": "2026-10-30",
-      "end": "2026-10-30",
+      "end": "2026-12-04",
       "dates": [
         {
           "date": "2026-10-30",
+          "time": "21:30"
+        },
+        {
+          "date": "2026-12-04",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/parisistanbul-11000030/",
           "time": "21:30"
         }
       ],
@@ -32027,10 +32070,15 @@
       "description": "Ο διεθνώς καταξιωμένος συνθέτης και πιανίστας Στέφανος Κορκολής και ο Δημήτρης Μπάσης, ένας από τους κορυφαίους ερμηνευτές της γενιάς του, ενώνουν τις δυνάμεις τους σε ένα πρόγραμμα υψηλής αισθητικής.",
       "season": "2026–2027",
       "start": "2026-11-07",
-      "end": "2026-11-07",
+      "end": "2026-12-05",
       "dates": [
         {
           "date": "2026-11-07",
+          "time": "22:00"
+        },
+        {
+          "date": "2026-12-05",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/stefanos_korkolis_dimitris_mpasis-11000033/",
           "time": "22:00"
         }
       ],
@@ -32079,10 +32127,15 @@
       "description": "Μια μουσική βραδιά με άρωμα Νέας Ορλεάνης ετοιμάζουν οι Glitter Grotesque, αντλώντας έμπνευση από τη swing και jazz παράδοση. Με ρυθμούς που παρασύρουν σε χορό, θεατρική αισθητική και vintage διάθεση, το live υπόσχεται μια νοσταλγική περιπλάνηση στην εποχή των jazz clubs, εκεί όπου η μουσική, η κίνηση και η ατμόσφαιρα γίνονται ένα.",
       "season": "2026–2027",
       "start": "2026-11-01",
-      "end": "2026-11-01",
+      "end": "2026-12-06",
       "dates": [
         {
           "date": "2026-11-01",
+          "time": "20:45"
+        },
+        {
+          "date": "2026-12-06",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/lets_swing_in_new_orleans-11000034/",
           "time": "20:45"
         }
       ],
@@ -34811,16 +34864,21 @@
       "description": "Δυο εξαιρετικοί μουσικοί των The Jazz Express, η Τέρη Βακιρτζόγλου στη φωνή και ο Παντελής Μπενετάτος στο πιάνο, παράλληλα με τα μαγευτικά σαββατόβραδα του “Franky Meets Ella”, παρουσιάζουν τη νέα τους μεσημεριανή μουσική πρόταση αφιερωμένη στη bossa nova και την Brazilian jazz των ’60s.",
       "season": "2026–2027",
       "start": "2026-11-01",
-      "end": "2026-11-01",
+      "end": "2026-12-06",
       "dates": [
         {
           "date": "2026-11-01",
+          "time": "14:00"
+        },
+        {
+          "date": "2026-12-06",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/blame_it_on_the_bossa_nova-11000157/",
           "time": "14:00"
         }
       ],
       "scheduleKnown": true,
       "scheduleText": "01/11 Κυρ. 2 μ.μ.",
-      "ticketUrl": null,
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/blame-it-on-the-bossa-nova/",
       "sources": [
         {
           "name": "Αθηνόραμα · μουσική",
@@ -46015,6 +46073,12 @@
           "url": "https://www.livenation.com.gr/events/alexandra-c%C4%83pit%C4%83nescu-athens-tickets-edp1702841",
           "kind": "official",
           "lastCheckedAt": "2026-12-04T10:38:55.646Z"
+        },
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/alexandra_cpitnescu-11000084/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
         }
       ],
       "reviews": [],
@@ -46102,6 +46166,12 @@
           "url": "https://www.halfnote.gr/event/stavros-lantsias-piano-trio/2026-12-06/",
           "kind": "official",
           "lastCheckedAt": "2026-12-04T10:38:55.646Z"
+        },
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/stavros_lantsias_piano_trio-11000639/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
         }
       ],
       "description": "<p>ΕΙΣΙΤΗΡΙA   Ο Σταύρος Λάντσιας έρχεται στο Half Note Jazz Club, από την Παρασκευή 4 έως την Κυριακή 6 Δεκεμβρίου, με το Piano Trio+ και...</p>\\n",
@@ -46144,7 +46214,8 @@
         "url": "https://www.halfnote.gr/event/stavros-lantsias-piano-trio/2026-12-06/",
         "kind": "official",
         "evidence": "future-dated-event"
-      }
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/stavros-lantsias-piano-trio/"
     },
     {
       "id": "venue-5599e921f5cc4658",
@@ -46164,6 +46235,12 @@
           "url": "https://www.halfnote.gr/event/andronikos-quartet-short-stories/",
           "kind": "official",
           "lastCheckedAt": "2026-12-04T10:38:55.646Z"
+        },
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/andronikos_quartet_short_stories-11000670/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
         }
       ],
       "description": "<p>ΕΙΣΙΤΗΡΙA   Ο Έλληνας πιανίστας και συνθέτης Andronikos, με έδρα τη Βαρκελώνη, παρουσιάζει το πρώτο προσωπικό του album «Short Stories» στη σκηνή του Half Note...</p>\\n",
@@ -46198,7 +46275,8 @@
         "url": "https://www.halfnote.gr/event/andronikos-quartet-short-stories/",
         "kind": "official",
         "evidence": "future-dated-event"
-      }
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/andronikos-quartet-short-stories/"
     },
     {
       "id": "venue-63ec5ad6c2368434",
@@ -46224,6 +46302,12 @@
           "url": "https://www.halfnote.gr/event/mirela-pachou-adam-tsarouchis/2026-12-16/",
           "kind": "official",
           "lastCheckedAt": "2026-12-04T10:38:55.646Z"
+        },
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/mirela_paxou_-_adam_tsarouxis_-_kai_auta_ta_xristougenna_mazi_sou-11000668/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
         }
       ],
       "description": "<p>ΕΙΣΙΤΗΡΙA   Η Μιρέλα Πάχου και ο Αδάμ Τσαρούχης επιστρέφουν στη σκηνή του Half Note Jazz Club, τις Τετάρτες 9 και 16 Δεκεμβρίου, για δύο...</p>\\n",
@@ -46262,7 +46346,8 @@
         "url": "https://www.halfnote.gr/event/mirela-pachou-adam-tsarouchis/2026-12-16/",
         "kind": "official",
         "evidence": "future-dated-event"
-      }
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/mirela-paxou-adam-tsarouxis-kai-auta-ta-xristougenna-mazi-sou/"
     },
     {
       "id": "venue-2f1dd2e51e7a1365",
@@ -48631,6 +48716,12 @@
           "url": "https://stn.gr/club/#event_8402",
           "kind": "official",
           "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/stratakides-11000672/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
         }
       ],
       "description": "",
@@ -48649,7 +48740,8 @@
         "sourceUrl": "https://stn.gr/club/#event_8402",
         "authority": "official",
         "kind": "poster"
-      }
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/stratakides-stauros-tou-notou-club-1/"
     },
     {
       "id": "venue-296ec67605290224",
@@ -48667,6 +48759,12 @@
           "url": "https://stn.gr/club/#event_8319",
           "kind": "official",
           "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/leonidas_mpalafas-11000673/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
         }
       ],
       "description": "",
@@ -48697,7 +48795,8 @@
         "sourceUrl": "https://stn.gr/club/#event_8319",
         "authority": "official",
         "kind": "poster"
-      }
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/leonidas-mpalafas-stauros-tou-notou-club-4/"
     },
     {
       "id": "venue-d57be3c526b7bd89",
@@ -49147,6 +49246,12 @@
           "url": "https://stn.gr/plus/#event_8390",
           "kind": "official",
           "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/papazo_xoris_ftera-11000169/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
         }
       ],
       "description": "",
@@ -49165,7 +49270,8 @@
         "sourceUrl": "https://stn.gr/plus/#event_8390",
         "authority": "official",
         "kind": "poster"
-      }
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/papazo-xoris-ftera-stauros-tou-notou-plus-2/"
     },
     {
       "id": "venue-958ee864d2bd7bcf",
@@ -49420,6 +49526,2225 @@
       "end": "2026-12-16",
       "scheduleKnown": true,
       "season": "2026"
+    },
+    {
+      "id": "music-11000675",
+      "title": "Η γιορτή για τον Παύλο Σιδηρόπουλο",
+      "venue": "Κύτταρο",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Βικτώρια",
+      "address": "Ηπείρου 48 & Αχαρνών, Βικτώρια",
+      "description": "Αφιέρωμα στον Παύλο Σιδηρόπουλο, με τη συμμετοχή καλλιτεχνών, φίλων και συνοδοιπόρων του που τιμούν τη μνήμη του. Φέτος η εκδήλωση επεκτείνεται σε διήμερο, μετά από σειρά εξαντλημένων παραστάσεων τα προηγούμενα χρόνια.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/i_giorti_gia_ton_paulo_sidiropoulo-11000675/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/i_giorti_gia_ton_paulo_sidiropoulo-11000675/",
+          "time": "21:00"
+        },
+        {
+          "date": "2026-12-05",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/i_giorti_gia_ton_paulo_sidiropoulo-11000675/",
+          "time": "21:00"
+        }
+      ],
+      "start": "2026-12-04",
+      "end": "2026-12-05",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/F5171DFC-0C73-4EB6-AB9B-8B2D9A994989/evg_egiortegiatonpaulosiderop_2213_3608.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/i-giorti-gia-ton-paulo-sidiropoulo-live-2026/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/i-giorti-gia-ton-paulo-sidiropoulo-live-2026/",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000632",
+      "title": "Γιώργος Καριπίδης",
+      "venue": "Μέγαρο Μουσικής - Αίθουσα «Γιάννης Μαρίνος»",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Αμπελόκηποι",
+      "address": "Βασ. Σοφίας & Κόκκαλη, Αμπελόκηποι",
+      "description": "Ο τραγουδιστής ερμηνεύει ερωτικά τραγούδια που σημάδεψαν την ελληνική μουσική, με βαθιά φωνή και έντονη ερμηνευτική δύναμη.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/giorgos_karipidis-11000632/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/giorgos_karipidis-11000632/",
+          "time": "19:00"
+        }
+      ],
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "season": "2026",
+      "poster": {
+        "url": "https://stagenews.gr/wp-content/uploads/2026/11/karipidis.webp",
+        "sourceUrl": "https://stagenews.gr/event/giorgos-karipidis-erotika-tragoudia-megaro-mousikis-athinon-2026/",
+        "authority": "publisher",
+        "kind": "production-photo"
+      },
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000645",
+      "title": "«Η μουσική της Κρήτης στην Αθήνα» με τον Δημήτρη Σγουρό",
+      "venue": "Baumstrasse - Δρόμος με Δέντρα",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Βοτανικός",
+      "address": "Σερβίων 8 (2ος όροφος), Βοτανικός",
+      "description": "Ο Δημήτρης Σγουρός παρουσιάζει με τη λύρα και τα λυράκια του ένα πρόγραμμα αυθεντικής κρητικής μουσικής, με τραγούδια από τη δισκογραφία του και επιλεγμένα παραδοσιακά χορευτικά και μη, με τη συνοδεία των λαουτιέρηδων Δημήτρη Σιδερή και Χάρη Λαουρέισεν. Το ενδιαφέρον βρίσκεται στην προσπάθειά του να αναδείξει τη «μυρωδιά» και την αληθινή φωνή της Κρήτης, με βάση τη γνώση και τα βιώματά του από την Κριτσά και την ανατολική Κρήτη.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/i_mousiki_tis_kritis_stin_athina_me_ton_dimitri_sgouro-11000645/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        },
+        {
+          "name": "Baumstrasse - Δρόμος με Δέντρα",
+          "url": "https://dentra.gr/events/sgouroslive/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T12:59:00.389Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/i_mousiki_tis_kritis_stin_athina_me_ton_dimitri_sgouro-11000645/",
+          "time": "21:00"
+        }
+      ],
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "season": "2026",
+      "scheduleKnown": true,
+      "poster": {
+        "url": "https://dentra.gr/wp-content/uploads/2026/11/livedec2026-1020-480i.jpg",
+        "sourceUrl": "https://dentra.gr/events/sgouroslive/",
+        "kind": "production-photo",
+        "authority": "official"
+      }
+    },
+    {
+      "id": "music-11000657",
+      "title": "HANS MANTEL QUARTET Straight-Ahead Jazz",
+      "venue": "Theatre Of The No",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Κέντρο",
+      "address": "Κωνσταντίνου Παλαιολόγου 3, Κέντρο",
+      "description": "Ο Ολλανδός κοντραμπασίστας Hans Mantel, μαθητής του Ray Brown και συνεργάτης θρυλικών jazz μουσικών όπως ο Art Blakey και ο Chet Baker, παρουσιάζει ένα πρόγραμμα straight-ahead jazz με swing και αυτοσχεδιασμό. Στο πλευρό του βρίσκονται τρεις διακεκριμένοι μουσικοί της ελληνικής jazz σκηνής.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/hans_mantel_quartet_straight-ahead_jazz-11000657/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/hans_mantel_quartet_straight-ahead_jazz-11000657/",
+          "time": "21:30"
+        }
+      ],
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "season": "2026",
+      "poster": {
+        "url": "https://stagenews.gr/wp-content/uploads/2026/12/HansManiel.webp",
+        "sourceUrl": "https://stagenews.gr/event/hans-mantel-quartet/",
+        "authority": "publisher",
+        "kind": "production-photo"
+      },
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000769",
+      "title": "Ηρωική Συμφωνία του Μπετόβεν",
+      "venue": "Μέγαρο Μουσικής",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Αμπελόκηποι",
+      "address": "Βασ. Σοφίας & Κόκκαλη, Αμπελόκηποι",
+      "description": "Η Κρατική Ορχήστρα Αθηνών παρουσιάζει την Τρίτη Συμφωνία του Λούντβιχ βαν Μπετόβεν, γνωστή ως \"Ηρωική\", στο πλαίσιο του αφιερώματος για τα 200 χρόνια από τον θάνατο του συνθέτη.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/iroiki_sumfonia_tou_mpetoben-11000769/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        },
+        {
+          "name": "Μέγαρο Μουσικής",
+          "url": "https://www.megaron.gr/event/iroiki-tou-betoven-etos-lountvich-van-betoven/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T12:59:05.015Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/iroiki_sumfonia_tou_mpetoben-11000769/",
+          "time": "20:30"
+        }
+      ],
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "season": "2026",
+      "scheduleKnown": true,
+      "poster": {
+        "url": "https://www.megaron.gr/wp-content/uploads/2026/07/KOA-26-27-yoav-talmi-isata-kanneh-mason-wide.jpg",
+        "sourceUrl": "https://www.megaron.gr/event/iroiki-tou-betoven-etos-lountvich-van-betoven/",
+        "kind": "production-photo",
+        "authority": "official"
+      }
+    },
+    {
+      "id": "music-11000669",
+      "title": "Gripin",
+      "venue": "Gagarin 205 Live Music Space",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Λιοσίων 205 (στάση μετρό Αττική)",
+      "address": "Λιοσίων 205 (στάση μετρό Αττική)",
+      "description": "Έρχονται στην Αθήνα για την πιο μελωδική ροκ συναυλία με χρώμα από Βόσπορο και Ελλάδα.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/gripin-11000669/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/gripin-11000669/",
+          "time": "20:00"
+        }
+      ],
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/DF60F6CB-A89C-4235-A184-F3CD65797CC7/evg_gripinlivegagarin205_0911_5296.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/gripin-live-gagarin205/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/gripin-live-gagarin205/",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-10088054",
+      "title": "Θοδωρής Κοτονιάς",
+      "venue": "STAGE 7",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Αθήνα",
+      "address": "",
+      "description": "Ο κιθαρίστας σε ένα καλοκαιρινό ταξίδι με καινούργια και παλιά τραγούδια από την παράδοσή ως το σήμερα μαζί με την τραγουδίστρια Σοφία Μέρμηγκα.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/thodoris_kotonias_-10088054/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        },
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/thodoris_kotonias-11000392/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/thodoris_kotonias_-10088054/"
+        }
+      ],
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "season": "2026",
+      "poster": {
+        "url": "https://stagenews.gr/wp-content/uploads/2026/10/kotonias.webp",
+        "sourceUrl": "https://stagenews.gr/event/o-thodoris-kotonias-kai-i-sofia-mermigka-zontana-sto-stage-7/2026-12-04/",
+        "authority": "publisher",
+        "kind": "production-photo"
+      },
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000465",
+      "title": "Ο Κήπος του Lionder LIVE",
+      "venue": "Red Jasper Cabaret Theatre",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Κέντρο",
+      "address": "Κεφαλληνίας 18, Κέντρο",
+      "description": "Ο Lionder παρουσιάζει τον «Κήπο του Lionder LIVE», ένα pop avant-garde show με επίκεντρο το queer βίωμα, όπου παρουσιάζεται ο νέος του δίσκος «Πρίγκιπας Queer» μαζί με γνώριμα τραγούδια της πορείας του. Η σκηνική αυτή εκδοχή του ομώνυμου podcast αυτοβελτίωσης μετατρέπει την ιδέα της προσωπικής ελευθερίας σε μουσικό-θεατρικό αφήγημα.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/o_kipos_tou_lionder_live-11000465/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/o_kipos_tou_lionder_live-11000465/"
+        },
+        {
+          "date": "2026-12-05",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/o_kipos_tou_lionder_live-11000465/"
+        },
+        {
+          "date": "2026-12-06",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/o_kipos_tou_lionder_live-11000465/"
+        },
+        {
+          "date": "2026-12-07",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/o_kipos_tou_lionder_live-11000465/"
+        },
+        {
+          "date": "2026-12-08",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/o_kipos_tou_lionder_live-11000465/"
+        },
+        {
+          "date": "2026-12-09",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/o_kipos_tou_lionder_live-11000465/"
+        },
+        {
+          "date": "2026-12-10",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/o_kipos_tou_lionder_live-11000465/"
+        }
+      ],
+      "start": "2026-12-04",
+      "end": "2026-12-10",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/0D3E22C6-8AB7-4331-BD63-5448DF1F451E/evg_okepostoulionderlive_1356_1820.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/o-kipos-tou-lionder-live/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/o-kipos-tou-lionder-live/",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000621",
+      "title": "Κι αφού περπάτησα καιρό",
+      "venue": "Πολυχώρος Πολιτισμού Διέλευσις",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Κυψέλη",
+      "address": "Λέσβου 15 & Πόρου, Κυψέλη",
+      "description": "Ένα πρόγραμμα γνωστών και λιγότερο γνωστών ελληνικών αστικών και λαϊκών τραγουδιών από τη Λίλιαν Τσατσαρώνη, τον Κοσμάς Κοκόλης και τον Bledi Telha.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/ki_afou_perpatisa_kairo-11000621/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        },
+        {
+          "name": "Πολυχώρος Πολιτισμού Διέλευσις",
+          "url": "https://www.dieleusis.gr/event/κι-αφού-περπάτησα-καιρό/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T12:58:59.922Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/ki_afou_perpatisa_kairo-11000621/",
+          "time": "20:30"
+        }
+      ],
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "season": "2026",
+      "scheduleKnown": true,
+      "poster": {
+        "url": "https://s3.eu-central-1.amazonaws.com/dieleusis.gr/wp-content/uploads/2026/10/15094203/walk-a-lot_poster.jpg",
+        "sourceUrl": "https://www.dieleusis.gr/event/κι-αφού-περπάτησα-καιρό/",
+        "kind": "production-photo",
+        "authority": "official"
+      }
+    },
+    {
+      "id": "music-11000664",
+      "title": "Los Tre - MOb",
+      "venue": "Gazarte",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Γκάζι",
+      "address": "Βουτάδων 32-34, Γκάζι",
+      "description": "Δύο από τα σημαντικότερα και πιο επιδραστικά σχήματα της αθηναϊκής ορχηστρικής σκηνής συναντιούνται για μια ξεχωριστή συναυλιακή βραδιά.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/los_tre_-_mob-11000664/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/los_tre_-_mob-11000664/",
+          "time": "21:00"
+        }
+      ],
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/3D6FBEBB-F1DC-475C-9FC0-7AD078DB0FD7/evg_lostre-mobliveinathens_1504_1881.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/los-tre-mob-live-in-athens/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/los-tre-mob-live-in-athens/",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000623",
+      "title": "Restive - \"Homeboys\"",
+      "venue": "Death Disco",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Ψυρρή",
+      "address": "Ωγύγου 15 & Λεπενιώτου, Ψυρρή",
+      "description": "Ο Restive παρουσιάζει το Homeboys, τον πρώτο ολοκληρωμένο δίσκο του, ένα έργο για τη γειτονιά, την παρέα και το hip-hop που τον μεγάλωσε.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/restive_-_homeboys-11000623/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/restive_-_homeboys-11000623/",
+          "time": "20:00"
+        }
+      ],
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/60DC1631-AA95-4A3C-A6E1-0A87CCA66AB2/evg_restive-homeboyspresentat_1121_4879.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/restive-homeboys-live-stin-athina/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/restive-homeboys-live-stin-athina/",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000752",
+      "title": "Ross Daly & Χάρης Λαμπρράκης",
+      "venue": "Theatre Of The No",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Κέντρο",
+      "address": "Κωνσταντίνου Παλαιολόγου 3, Κέντρο",
+      "description": "Ο Ross Daly και ο Χάρης Λαμπράκης, με κοινό σημείο αναφοράς την τροπική μουσική, παρουσιάζουν για πρώτη φορά ντουέτο ένα πρόγραμμα που κινείται ανάμεσα στη σύνθεση και τον αυτοσχεδιασμό. Ο Daly, με πορεία άνω των πέντε δεκαετιών, συναντά τον Λαμπράκη, που με βασικό όργανο το νέι συνδέει την ανατολική τροπική και τη βυζαντινή παράδοση με την τζαζ.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/ross_daly_xaris_lamprrakis-11000752/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        },
+        {
+          "name": "Theatre Of The No",
+          "url": "https://theatreoftheno.com/music/ross-daly-harris-lambrakis/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T12:59:04.446Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-18",
+          "time": "21:30"
+        },
+        {
+          "date": "2026-12-19",
+          "time": "21:30"
+        }
+      ],
+      "start": "2026-12-18",
+      "end": "2026-12-19",
+      "season": "2026",
+      "scheduleKnown": true,
+      "poster": {
+        "url": "https://theatreoftheno.com/wp-content/uploads/2026/11/banner816x465-site-1.jpg",
+        "sourceUrl": "https://theatreoftheno.com/music/ross-daly-harris-lambrakis/",
+        "kind": "production-photo",
+        "authority": "official"
+      },
+      "officialSchedule": {
+        "from": "2026-12-04",
+        "through": "2026-12-19",
+        "days": [
+          "2026-12-18",
+          "2026-12-19"
+        ],
+        "sourceUrl": "https://theatreoftheno.com/music/ross-daly-harris-lambrakis/"
+      }
+    },
+    {
+      "id": "music-11000397",
+      "title": "Σολ Δίαιτα",
+      "venue": "ΘΕΑΤΡΟ ΜΕΤΑΞΟΥΡΓΕΙΟ",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Ακαδήμου 14 (πίσω από το ΙΚΑ Πειραιώς)",
+      "address": "Ακαδήμου 14 (πίσω από το ΙΚΑ Πειραιώς)",
+      "description": "Με παχουλά λογοπαίγνια και πειρά(γ)ματα της γλώσσας, «Οι Κουαρτέτοιοι», σε μουσική τού συνθέτη Νίκου Πλατύραχου και στίχους τής ηθοποιού Τίνας Γιωτοπούλου, συνθέτουν μια σατιρική μουσική παράσταση.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/sol_diaita-11000397/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/sol_diaita-11000397/",
+          "time": "20:30"
+        }
+      ],
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/F1167539-89A7-477D-9F66-F1F01E38E954/evg_soldiaitasoldieta_1822_5169.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/sol-diaita-sol-dieta/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/sol-diaita-sol-dieta/",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000615",
+      "title": "Σουρλουλού - Παρουσίαση Δίσκου 'Special'",
+      "venue": "Ίλιον Plus",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "κέντρο",
+      "address": "Πατησίων & Κοδριγκτώνος 17, κέντρο",
+      "description": "Συνθέσεις, διασκευές, σύγχρονες εκτελέσεις παραδοσιακών τραγουδιών και παραδοσιακές εκτελέσεις σύγχρονων κομματιών.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/sourloulou_-_parousiasi_diskou_special-11000615/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/sourloulou_-_parousiasi_diskou_special-11000615/",
+          "time": "21:00"
+        }
+      ],
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/27360C22-8A6F-4B0C-8461-BF8925068BFC/evg_sourloulou-parousiasedisk_1853_5257.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/sourloulou-parousiasi-diskou-special/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/sourloulou-parousiasi-diskou-special/",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000727",
+      "title": "Ημέρες Παλαιάς Μουσικής - Στραβαγκάντσα: Η Νάπολη του 17ου αιώνα στην πρίζα",
+      "venue": "Εθνική Λυρική Σκηνή - Εναλλακτική Σκηνή",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Καλλιθέα",
+      "address": "Κέντρο Πολιτισμού - Ίδρυμα «Σταύρος Νιάρχος», Λεωφ. Συγγρού 364, Καλλιθέα",
+      "description": "Στη σύμπραξη των Κρίστιας Μιχαήλ, Αλέξη Μαστιχιάδη και Νίκου Βελιώτη, η ναπολιτάνικη μουσική των αρχών του 17ου αιώνα συναντά τον πειραματικό ήχο, με έργα των Trabaci, d'India, de Macque και Strozzi να συνυπάρχουν με βόμβους και ηλεκτροακουστικές παραμορφώσεις. Στο πρόγραμμα παρουσιάζεται και το νέο έργο του Πάνου Ηλιόπουλου Lamentatio ad infinitum, αφιερωμένο στη μνήμη του πατέρα του, που χτίζει πάνω σε μελωδία του d'India.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/strabagkantsa_i_napoli_tou_17ou_aiona_stin_priza-11000727/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/strabagkantsa_i_napoli_tou_17ou_aiona_stin_priza-11000727/"
+        },
+        {
+          "date": "2026-12-05",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/strabagkantsa_i_napoli_tou_17ou_aiona_stin_priza-11000727/"
+        },
+        {
+          "date": "2026-12-06",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/strabagkantsa_i_napoli_tou_17ou_aiona_stin_priza-11000727/"
+        },
+        {
+          "date": "2026-12-07",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/strabagkantsa_i_napoli_tou_17ou_aiona_stin_priza-11000727/"
+        },
+        {
+          "date": "2026-12-08",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/strabagkantsa_i_napoli_tou_17ou_aiona_stin_priza-11000727/"
+        },
+        {
+          "date": "2026-12-09",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/strabagkantsa_i_napoli_tou_17ou_aiona_stin_priza-11000727/",
+          "time": "20:30"
+        },
+        {
+          "date": "2026-12-10",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/strabagkantsa_i_napoli_tou_17ou_aiona_stin_priza-11000727/"
+        }
+      ],
+      "start": "2026-12-04",
+      "end": "2026-12-10",
+      "season": "2026",
+      "scheduleKnown": true,
+      "poster": {
+        "url": "https://stream.ticketservices.gr/www.ticketservices.gr/pictures/main/main4_67737_WEB_SITE_ELS_IMERES_PALAIAS_1280X853.jpg",
+        "sourceUrl": "https://www.ticketservices.gr/event/gno-stravaganza/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.ticketservices.gr/event/gno-stravaganza/"
+    },
+    {
+      "id": "music-11000709",
+      "title": "Της καρδιάς η διαδρομή",
+      "venue": "MÉTRON Stage",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Βουτάδων 42",
+      "address": "Βουτάδων 42",
+      "description": "Η Κατερίνα Κυρμιζή και ο Νίκος Γρηγοριάδης παρουσιάζουν τα τραγούδια της δισκογραφικής τους διαδρομής αλλά και έργα άλλων δημιουργών που αγαπούν.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/tis_kardias_i_diadromi-11000709/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/tis_kardias_i_diadromi-11000709/",
+          "time": "22:00"
+        }
+      ],
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/9BA0F3D3-2B40-40DB-87B8-DFFB8F3531E0/evg_teskardiasediadrome_1728_5472.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/tis-kardias-i-diadromi-katerina-kyrmizi-nikos-grigoriadis/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/tis-kardias-i-diadromi-katerina-kyrmizi-nikos-grigoriadis/",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000624",
+      "title": "Toody Cole",
+      "venue": "An Club",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Εξάρχεια",
+      "address": "Σολωμού 13-15, Εξάρχεια",
+      "description": "Η Toody Cole & Her Band αποδίδει με ωμό, ακατέργαστο ήχο τον κατάλογο των Dead Moon, μιας από τις πιο επιδραστικές μπάντες του αμερικανικού DIY rock & roll.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/toody_cole-11000624/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/toody_cole-11000624/",
+          "time": "20:30"
+        }
+      ],
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/9BAA0D34-5AC7-4ADA-AC1E-BA5A60FE41A2/evg_toodycoleandherband-deadm_1250_3762.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/offer/toody-cole-and-her-band-dead-moon-night-with-jenny-dont-the-spurs/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/offer/toody-cole-and-her-band-dead-moon-night-with-jenny-dont-the-spurs/",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000441",
+      "title": "Yiorgos Fakanas Group",
+      "venue": "Αθηνά Live",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "παραλία Μοσχάτου-Ν. Φαλήρου",
+      "address": "(Ωδείο Τέχνης «Γ.Β. Φακανάς») Λεωφ. Ποσειδώνος 3, παραλία Μοσχάτου-Ν. Φαλήρου",
+      "description": "H jazz fusion συναντά διαφορετικές μουσικές επιρροές, οι σύνθετες ενορχηστρώσεις συνυπάρχουν με τον αυθορμητισμό και ο αυτοσχεδιασμός δίνει σε κάθε στιγμή τη δική της ξεχωριστή διάσταση.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/yiorgos_fakanas_group-11000441/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/yiorgos_fakanas_group-11000441/",
+          "time": "21:00"
+        }
+      ],
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/A4374A0C-105C-434A-A10E-715A651C0E60/evg_yfg-yiorgosfakanasgroup_1629_3472.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/yfg-yiorgos-fakanas-group/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/yfg-yiorgos-fakanas-group/",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000616",
+      "title": "Οι 1550 παρέα με τον Θοδωρή Μαραντίνη",
+      "venue": "Rohas Athens Live Stage",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Ιλίσια",
+      "address": "Χατζηγιάννη Μέξη 6, Ιλίσια",
+      "description": "Με την εκρηκτική σκηνική τους παρουσία, τις μεγάλες επιτυχίες τους και οδηγό τον ασταμάτητο ρυθμό δίνουν τον δικό τους μουσικό παλμό.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/oi_1550_parea_me_ton_thodori_marantini-11000616/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/oi_1550_parea_me_ton_thodori_marantini-11000616/",
+          "time": "23:30"
+        }
+      ],
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "season": "2026",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000648",
+      "title": "5x5",
+      "venue": "Baumstrasse - Δρόμος με Δέντρα",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Βοτανικός",
+      "address": "Σερβίων 8 (2ος όροφος), Βοτανικός",
+      "description": "Πέντε τραγουδοποιοί, οι Αποστόλης Αρμάγος, Δέσπω Βαρουδάκη, Σταύρος Δάλκος, Διαμαντής Διαμαντίδης και Τρύφων Λάζος, παρουσιάζουν πρωτότυπα τραγούδια τους, παλαιότερα και νεότερα, δισκογραφημένα και μη, solo με την κιθάρα ή με τη συμμετοχή των υπολοίπων. Η βραδιά έχει φιλικό, μη ανταγωνιστικό χαρακτήρας και σε αυτήν τα τραγούδια ακούγονται συχνά για πρώτη φορά.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/5x5-11000648/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/5x5-11000648/",
+          "time": "21:00"
+        }
+      ],
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "season": "2026",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000626",
+      "title": "Αλέξης Γεωργούλης - Φώτης Ανδρικόπουλος",
+      "venue": "MÉTRON Stage",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Βουτάδων 42",
+      "address": "Βουτάδων 42",
+      "description": "Τέσσερα ξεχωριστά σαββατόβραδα, όπου η μουσική συναντά το θέατρο και το γέλιο γίνεται μέρος της παράστασης.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/alexis_georgoulis_-_fotis_andrikopoulos-11000626/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/alexis_georgoulis_-_fotis_andrikopoulos-11000626/",
+          "time": "22:00"
+        }
+      ],
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/B397FCA1-781A-417F-AF1D-D6664649CE31/evg_alexesgeorgoules-photesan_1239_5472.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/aleksis-georgoulis-fotis-andrikopoulos/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/aleksis-georgoulis-fotis-andrikopoulos/",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000472",
+      "title": "Echoberyl",
+      "venue": "Death Disco",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Ψυρρή",
+      "address": "Ωγύγου 15 & Λεπενιώτου, Ψυρρή",
+      "description": "Οι γαλλικοί Echoberyl, με έδρα το Παρίσι, παρουσιάζουν για πρώτη φορά στην Ελλάδα τη σκοτεινή synthpop και darkwave τους, με αναλογικά synthesizers και τα φωνητικά της Cécile G. Τη βραδιά ανοίγουν οι Midnight Poetry, με μελαγχολική synthwave και post-punk.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/echoberyl-11000472/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        },
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/echoberyl-11000620/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/echoberyl-11000472/",
+          "time": "21:00"
+        }
+      ],
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/B1A83580-B302-41DA-913A-65662E61B04B/evg_echoberyl_1423_949.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/echoberyl/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/echoberyl/",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000660",
+      "title": "Ηρώ Σαΐα & Κώστας Τριανταφυλλίδης: Βίκυ Μοσχολιού",
+      "venue": "Ολύμπια - Δημοτικό Μουσικό Θέατρο «Μαρία Κάλλας»",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "κέντρο",
+      "address": "Ακαδημίας 59-61, κέντρο",
+      "description": "Η Ηρώ Σαΐα και ο Κώστας Τριανταφυλλίδης συναντούν το ρεπερτόριο της Βίκυς Μοσχολιού, από το «Χάθηκε το φεγγάρι» έως τα τραγούδια που ερμήνευσε με τη δωρική φωνή της, σε ενορχηστρώσεις του Άγγελου Ηλία. Η παράσταση, σε συνεργασία με το Εργαστήρι Ελληνικής Μουσικής του Δήμου Αθηναίων, ανιχνεύει την ένταση και τη λιτότητα των τραγουδιών της σε νέα ερμηνευτική οπτική.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/iro_saia_kostas_triantafullidis_biku_mosxoliou-11000660/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/iro_saia_kostas_triantafullidis_biku_mosxoliou-11000660/",
+          "time": "20:30"
+        }
+      ],
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "season": "2026",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000665",
+      "title": "Fundracar - 15 χρόνια Πλακώσου",
+      "venue": "Fuzz Live Music Club",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Ταύρος",
+      "address": "Π. Ιωακείμ 1 & Πειραιώς 209, Ταύρος",
+      "description": "Οι Fundracar γιορτάζουν τα 15 χρόνια από τον δίσκο «Πλακώσου» με ένα πρόγραμμα που αντλεί από τους στίχους του δίσκου και το ύφος της εποχής του.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/fundracar_-_15_xronia_plakosou-11000665/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/fundracar_-_15_xronia_plakosou-11000665/",
+          "time": "20:00"
+        }
+      ],
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "season": "2026",
+      "poster": {
+        "url": "https://stagenews.gr/wp-content/uploads/2026/11/fundracar.webp",
+        "sourceUrl": "https://stagenews.gr/event/fundracar-15-xronia-plakosou-fuzz-club-athina-dekemvrios-2026/",
+        "authority": "publisher",
+        "kind": "production-photo"
+      },
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000748",
+      "title": "POLIS ENSEMBLE",
+      "venue": "Theatre Of The No",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Κέντρο",
+      "address": "Κωνσταντίνου Παλαιολόγου 3, Κέντρο",
+      "description": "Οι Polis Ensemble συνδυάζουν πρωτότυπες συνθέσεις από τη δισκογραφία τους με επιλεγμένα τραγούδια της παραδοσιακής μουσικής της Ανατολικής Μεσογείου, με τα ηχοχρώματα των παραδοσιακών οργάνων και σύγχρονες ενορχηστρώσεις. Στη σκηνή τους τούς συναντά η ερμηνεύτρια Άννα Λινάρδου, με την οποία συνεργάζονται ξανά μετά την παραγωγή «Χάρις Κοινή… Μια τελετουργία συν-ύπαρξης».",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/polis_ensemble-11000748/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/polis_ensemble-11000748/",
+          "time": "21:30"
+        }
+      ],
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "season": "2026",
+      "poster": {
+        "url": "https://stagenews.gr/wp-content/uploads/2026/12/polis-esemble.webp",
+        "sourceUrl": "https://stagenews.gr/event/polis-ensemble-back-to-polis-anna-linardou-theatre-of-the-no-dekemvrios-2026/",
+        "authority": "publisher",
+        "kind": "production-photo"
+      },
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000654",
+      "title": "Polis Ensemlbe",
+      "venue": "Theatre Of The No",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Κέντρο",
+      "address": "Κωνσταντίνου Παλαιολόγου 3, Κέντρο",
+      "description": "Οι Polis Ensemble συναντούν την ερμηνεύτρια Άννα Λινάρδου σε μια συναυλία με κοινή αφετηρία τις μουσικές της Ανατολικής Μεσογείου, όπου πρωτότυπες συνθέσεις της δισκογραφίας τους συνδυάζονται με επιλεγμένα τραγούδια της παραδοσιακής μουσικής. Ο ήχος των παραδοσιακών οργάνων και οι σύγχρονες ενορχηστρώσεις γεφυρώνουν την παράδοση με τη σύγχρονη δημιουργία, μέσα από τη φωνή της Λινάρδου.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/polis_ensemlbe-11000654/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/polis_ensemlbe-11000654/",
+          "time": "21:30"
+        }
+      ],
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "season": "2026",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-10088355",
+      "title": "«Ρεμπέτισσες Ψυχές»",
+      "venue": "Αγγέλων Βήμα",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Ομόνοια",
+      "address": "Σατωβριάνδου 36, Ομόνοια",
+      "description": "Ρεμπέτικα τραγούδια του Μεσοπολέμου, για γυναίκες ρεμπέτισσες που λένε «Όχι» και «Κάνουν το δικό τους». Υπηρετώντας τη λαϊκή μούσα και μόνο και ενώνοντας όσα επί αιώνες η μουσική των Ρωμιών ήθελε να ενώσει, έγραψαν για αυτές τραγούδια που δεν παλιώνουν, χώνονται βαθιά στο μυαλό και στην Ιστορία της Μουσικής μας και μεταβιβάζουν εμπειρίες και αλήθεια.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/rempetisses_psuxes-10088355/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/rempetisses_psuxes-10088355/",
+          "time": "20:30"
+        }
+      ],
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/249651BD-E24E-48E7-84F7-7180358B1013/evg_rempetissespsukhes_1915_1794.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/rempetisses-psyxes-1/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/rempetisses-psyxes-1/",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000618",
+      "title": "Sidus + Afterwise ''Double Release Live Show'' + Hylas",
+      "venue": "An Club",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Εξάρχεια",
+      "address": "Σολωμού 13-15, Εξάρχεια",
+      "description": "Η βραδιά αφιερώνεται στο διπλό album release των Sidus και Afterwise, δύο σχημάτων που συνδυάζουν post-metal, alt-rock και βαριά riffs σε ένα ταξίδι από το απόλυτο σκοτάδι στο φως. Οι Hylas ανοίγουν με βαριά alternative και heavy riffs.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/sidus_afterwise_double_release_live_show_hylas-11000618/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/sidus_afterwise_double_release_live_show_hylas-11000618/",
+          "time": "20:00"
+        }
+      ],
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/189D9976-8D27-4CCF-8FC0-CB125DAC12E8/evg_sidusafterwisehylas_1623_3727.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/offer/sidus-afterwise-double-release-live-show-hylas/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/offer/sidus-afterwise-double-release-live-show-hylas/",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000647",
+      "title": "Σπύρος και Μάκης Καραβιώτης «Τραγούδια Αγάπης στο φως των Χριστουγέννων»",
+      "venue": "Μέγαρο Μουσικής",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Αμπελόκηποι",
+      "address": "Βασ. Σοφίας & Κόκκαλη, Αμπελόκηποι",
+      "description": "Οι αδελφοί Σπύρος και Μάκης Καραβιώτης παρουσιάζουν εορταστική μουσική παράσταση σε τρεις ενότητες, που συνδυάζει χριστουγεννιάτικες μελωδίες, κλασική λυρική μουσική και ελληνικό τραγούδι αγάπης. Τους πλαισιώνουν η σοπράνο Μαρία Κονταξάκη, ο βιολιστής Παναγιώτης Μαυροειδής και ο πιανίστας Δημήτρης Ανδρονιάδης.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/spuros_kai_makis_karabiotis_tragoudia_agapis_sto_fos_ton_xristougennon-11000647/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/spuros_kai_makis_karabiotis_tragoudia_agapis_sto_fos_ton_xristougennon-11000647/",
+          "time": "20:00"
+        }
+      ],
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "season": "2026",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000640",
+      "title": "Stoned Jesus και Monolord",
+      "venue": "Gazarte",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Γκάζι",
+      "address": "Βουτάδων 32-34, Γκάζι",
+      "description": "Ενώνουν δυνάμεις φέρνοντας στη σκηνή έναν συνδυασμό από βαριά riffs, σαγηνευτικές ατμόσφαιρες και τη γνώριμη ένταση που έχει κάνει και τις δύο μπάντες αγαπημένες στο παγκόσμιο heavy κοινό.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/stoned_jesus_kai_monolord-11000640/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/stoned_jesus_kai_monolord-11000640/",
+          "time": "20:00"
+        }
+      ],
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "season": "2026",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000674",
+      "title": "TECHNIQUES 2026: CHARLOTTE DE WITTE",
+      "venue": "Telekom Center Athens (Indoor arena)",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Σπ. Λούη & Λεωφ. Κηφισίας 37",
+      "address": "Σπ. Λούη & Λεωφ. Κηφισίας 37",
+      "description": "Η Charlotte de Witte, ένα από τα πιο επιδραστικά ονόματα της σύγχρονης techno και της παγκόσμιας ηλεκτρονικής σκηνής, παρουσιάζει ένα headline set με ακούραστη ενέργεια και υπνωτικούς ρυθμούς, μέσα από τον δικό της label KNTXT. Τη βραδιά συμπληρώνουν οι FUMI, ANNĒ και MIKEE, με τις δικές τους προσεγγίσεις στο underground ηλεκτρονικό ήχο.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/techniques_2026_charlotte_de_witte-11000674/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/techniques_2026_charlotte_de_witte-11000674/",
+          "time": "23:00"
+        }
+      ],
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "season": "2026",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000628",
+      "title": "Τραγουδάμε παρέα - Στάθης Ουλκέρογλου",
+      "venue": "Πολυχώρος Πολιτισμού Διέλευσις",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Κυψέλη",
+      "address": "Λέσβου 15 & Πόρου, Κυψέλη",
+      "description": "Mια “συμμετοχική” βραδιά, με λατρεμένες επιλογές απ’ την εγχώρια & διεθνή σκηνή.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/tragoudame_parea_-_stathis_oulkeroglou-11000628/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/tragoudame_parea_-_stathis_oulkeroglou-11000628/",
+          "time": "20:30"
+        }
+      ],
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/8C62E5C9-9537-4C21-9121-2A8B37B4CF50/evg_tragoudamepareastathesoul_1224_1059.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/tragoudame-parea-stathis-oylkeroglou/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/tragoudame-parea-stathis-oylkeroglou/",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000663",
+      "title": "Tyketto",
+      "venue": "Piraeus Club Academy",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Πειραιώς 105",
+      "address": "Πειραιώς 105",
+      "description": "Ένα από τα πιο αγαπημένα και επιδραστικά συγκροτήματα του melodic hard rock των ’90s, θα εμφανιστούν στην Αθήνα.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/tyketto-11000663/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/tyketto-11000663/",
+          "time": "20:00"
+        }
+      ],
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/810443AB-4053-4609-98A5-BDF4FD812047/evg_tyketto_0938_1571.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/tyketto/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/tyketto/",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000706",
+      "title": "50 χρόνια Φιδετζής - 10 Χρόνια Φιλαρμόνια Ορχήστρα Αθηνών",
+      "venue": "Μέγαρο Μουσικής - αίθουσα «Χρήστος Λαμπράκης»",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Αμπελόκηποι",
+      "address": "Βασ. Σοφίας & Κόκκαλη, Αμπελόκηποι",
+      "description": "Η Φιλαρμονική Ορχήστρα Αθηνών τιμά τα 50 χρόνια από την καλλιτεχνική πορεία του Φιδετζή και τα 10 χρόνια της ίδιας της ορχήστρας σε μια κοινή βραδιά.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/50_xronia_fidetzis_-_10_xronia_filarmonia_orxistra_athinon-11000706/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/50_xronia_fidetzis_-_10_xronia_filarmonia_orxistra_athinon-11000706/",
+          "time": "20:30"
+        }
+      ],
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "season": "2026",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000036",
+      "title": "Γιώργος Θεοφάνους & Guests",
+      "venue": "Medusa Athens",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Πλάκα",
+      "address": "Μακρή 2, Πλάκα",
+      "description": "Ο Γιώργος Θεοφάνους υπογράφει ένα ξεχωριστό μουσικό αφιέρωμα στη δεκαετία του ’90, την εποχή που γέννησε τραγούδια τα οποία αγαπήθηκαν, τραγουδήθηκαν και εξακολουθούν να μας συνοδεύουν μέχρι σήμερα με ξεχωριστούς καλεσμένους.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/giorgos_theofanous_guests-11000036/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-06",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/giorgos_theofanous_guests-11000036/",
+          "time": "16:00"
+        }
+      ],
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/B7100F2A-65D3-4736-A543-33C66F6413BA/evg_giorgostheophanousguests_1348_5514.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/giorgos-theofanous-guests/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/giorgos-theofanous-guests/",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000627",
+      "title": "Μικροί Ανεκπλήρωτοι Έρωτες",
+      "venue": "Χώρος Τέχνης Ιδιόμελο",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Μαρούσι",
+      "address": "Ελ. Βενιζέλου 17 & Βασ. Κωνσταντίνου, Μαρούσι",
+      "description": "Η βαθιά, δυναμική φωνή του Παναγιώτη Τερζάκη με τη συνοδεία του Αλέξανδρου Μανάτου στο πιάνο, μας αφηγείται μέσα από τραγούδια και κείμενα, μικρές μοναδικές ιστορίες ανεκπλήρωτων ερώτων.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/mikroi_anekplirotoi_erotes-11000627/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-06",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/mikroi_anekplirotoi_erotes-11000627/",
+          "time": "19:30"
+        }
+      ],
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/7E8CB089-C536-44FF-8F86-4C3A464059E1/evg_mikroianekplerotoierotes_2211_2272.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/mikroi-anekplirotoi-erotes-1/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/mikroi-anekplirotoi-erotes-1/",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000398",
+      "title": "Μίμης Πλέσσας: 100 Χρόνια Χρυσές Μελωδίες",
+      "venue": "MÉTRON Stage",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Βουτάδων 42",
+      "address": "Βουτάδων 42",
+      "description": "Για δύο μοναδικές παραστάσεις, οι πιο αγαπημένες μελωδίες του Μίμη Πλέσσα ζωντανεύουν στη σκηνή.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/mimis_plessas_100_xronia_xruses_melodies-11000398/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-06",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/mimis_plessas_100_xronia_xruses_melodies-11000398/",
+          "time": "20:00"
+        }
+      ],
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/307D194B-1259-4E02-BFCB-DB3D1E361944/evg_mimesplessas100khroniakhr_1541_5472.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/mimis-plessas-100-xronia-xryses-melodies/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/mimis-plessas-100-xronia-xryses-melodies/",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000667",
+      "title": "Nazareth",
+      "venue": "Fuzz Live Music Club",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Ταύρος",
+      "address": "Π. Ιωακείμ 1 & Πειραιώς 209, Ταύρος",
+      "description": "Οι σκωτσέζοι Nazareth, που σχηματίστηκαν το 1968 στο Ντανφέρμλιν και έχουν κυκλοφορήσει 25 δίσκους, παρουσιάζουν την πορεία τους.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/nazareth-11000667/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-06",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/nazareth-11000667/",
+          "time": "19:00"
+        }
+      ],
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "season": "2026",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000725",
+      "title": "Ντάμα πίκα",
+      "venue": "Εθνική Λυρική Σκηνή - Αίθουσα Ορχήστρας",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Λεωφ. Συγγρού 364",
+      "address": "Κέντρο Πολιτισμού - Ίδρυμα «Σταύρος Νιάρχος», Λεωφ. Συγγρού 364",
+      "description": "Η Εθνική Λυρική Σκηνή επαναφέρει την Ντάμα πίκα του Τσαϊκόφσκι σε νέα παραγωγή, με μουσική διεύθυνση του Ντμίτρι Γιουρόφσκι και σκηνοθεσία του Στήβεν Λάνγκριτζ. Η ιστορία της εμμονής του Χέρμαν για το μυστικό των τριών φύλλων αποδίδεται με έμφαση στην ψυχολογική σύγκρουση των ηρώων και στη μουσική που συνδέει το έρωτα με τον τζόγο.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/ntama_pika-11000725/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-06",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/ntama_pika-11000725/",
+          "time": "18:30"
+        },
+        {
+          "date": "2026-12-07",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/ntama_pika-11000725/",
+          "time": "18:30"
+        },
+        {
+          "date": "2026-12-08",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/ntama_pika-11000725/",
+          "time": "18:30"
+        },
+        {
+          "date": "2026-12-09",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/ntama_pika-11000725/",
+          "time": "18:30"
+        }
+      ],
+      "start": "2026-12-06",
+      "end": "2026-12-09",
+      "season": "2026",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-10090599",
+      "title": "Άλκηστις Πρωτοψάλτη - Νίκος Πορτοκάλογλου",
+      "venue": "Gazarte",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Γκάζι",
+      "address": "Βουτάδων 32-34, Γκάζι",
+      "description": "Δύο καλλιτέχνες που έχουν αφήσει βαθύ αποτύπωμα στο ελληνικό τραγούδι μέσα από δεκαετίες συνεχούς παρουσίας. Η συνάντησή τους βασίζεται στην ένωση δύο μουσικών κόσμων που παρότι διαφορετικοί, μοιράζονται κοινές αξίες: τον σεβασμό στο τραγούδι, την ανάγκη για ουσιαστική επικοινωνία και την αγάπη για τις ζωντανές παραστάσεις.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/_alkistis_protopsalti____nikow_portokaloglou-10090599/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-07",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/_alkistis_protopsalti____nikow_portokaloglou-10090599/",
+          "time": "20:30"
+        }
+      ],
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/6DF97EC2-54C0-41B2-A734-E3F496C1E608/evg_alkistisprotopsalte-nikos_1838_1881.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/alkistis-protopsalti-nikos-portokaloglou/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/alkistis-protopsalti-nikos-portokaloglou/",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000630",
+      "title": "Μάρθα Φριντζήλα - Η ακάλεστη",
+      "venue": "Κύτταρο",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Βικτώρια",
+      "address": "Ηπείρου 48 & Αχαρνών, Βικτώρια",
+      "description": "Η Μάρθα Φριντζήλα παρουσιάζει τη «Ακάλεστη», τον νέο της δίσκο με δικά της ποιήματα μελοποιημένα από τον Μιχάλη Καλογεράκη, σε ενορχηστρώσεις του Βασίλη Μαντζούκη και του Kubara project, σε ζωντανή παράσταση. Στο δεύτερο μέρος επιστρέφει με τα Καλογεράκια στην προσωπική της δισκογραφία, σε ένα πρόγραμμα που μετατρέπεται σε ποιητικό πάρτι.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/martha_frintzila_-_i_akalesti-11000630/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-07",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/martha_frintzila_-_i_akalesti-11000630/",
+          "time": "20:30"
+        }
+      ],
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/6A99CB9E-7786-4B5F-B977-ACAB8295C852/evg_marthaphrintzelakalogerak_2100_3608.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/martha-frintzila-i-akalesti-kubara-project-reloaded-kalogeraki-bros/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/martha-frintzila-i-akalesti-kubara-project-reloaded-kalogeraki-bros/",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000649",
+      "title": "Ρεσιτάλ Βιολοντσέλου: Μαρία Σκανδάλη",
+      "venue": "Ωδείο «Φίλιππος Νάκας»",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Εξάρχεια",
+      "address": "Ιπποκράτους 41, Εξάρχεια",
+      "description": "Η Μαρία Σκανδάλη παρουσιάζει ρεσιτάλ βιολοντσέλου αφιερωμένο στην πολυφωνική διάσταση του οργάνου, με δύο έργα του 20ού αιώνα: τη Suite No. 2 for Cello Solo, Op. 80 του Benjamin Britten και τη Sonata for Solo Cello, Op. 8 του Zoltán Kodály. Το πρόγραμμα εξερευνά πώς ένα σόλο όργανο μπορεί να δημιουργήσει τη sensation πολλαπλών φωνών, μέσα από τις ηχητικές αντιθέσεις και τις εκφραστικές δυνατότητες του βιολοντσέλου.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/resital_biolontselou_maria_skandali-11000649/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-07",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/resital_biolontselou_maria_skandali-11000649/",
+          "time": "20:30"
+        }
+      ],
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "season": "2026",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000622",
+      "title": "Σύννεφα με Παντελόνια",
+      "venue": "Μέγαρο Μουσικής - Αίθουσα «Γιάννης Μαρίνος»",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Αμπελόκηποι",
+      "address": "Βασ. Σοφίας & Κόκκαλη, Αμπελόκηποι",
+      "description": "Η ελληνική indie μπάντα παρουσιάζει τραγούδια από τη δισκογραφία της σε μια συναυλία που επικεντρώνεται στο δικό της ρεπερτόριο.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/sunnefa_me_pantelonia-11000622/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-07",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/sunnefa_me_pantelonia-11000622/",
+          "time": "20:30"
+        }
+      ],
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "season": "2026",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000636",
+      "title": "Saint Levant",
+      "venue": "Telekom Center Athens (Indoor arena)",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Σπ. Λούη & Λεωφ. Κηφισίας 37",
+      "address": "Σπ. Λούη & Λεωφ. Κηφισίας 37",
+      "description": "Μία από τις πιο συναρπαστικές και πολυσυζητημένες φωνές της σύγχρονης παγκόσμιας μουσικής σκηνής έρχεται για πρώτη φορά στην Αθήνα.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/saint_levant-11000636/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-08",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/saint_levant-11000636/",
+          "time": "21:00"
+        }
+      ],
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/086C7144-7CFA-4410-90F8-0EF72D4F81EB/evg_saintlevantliveinathens_0032_1881.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/saint-levant-live-in-athens/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/saint-levant-live-in-athens/",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000666",
+      "title": "COMBICHRIST",
+      "venue": "Κύτταρο",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Βικτώρια",
+      "address": "Ηπείρου 48 & Αχαρνών, Βικτώρια",
+      "description": "To industrial / Electro group του Andy LaPlegua επιστρέφει μετά απο σχεδόν 10 χρόνια στην Ελλάδα για μία και μοναδική εμφάνιση.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/combichrist-11000666/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-09",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/combichrist-11000666/",
+          "time": "21:00"
+        }
+      ],
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/E8D0596D-3800-46BB-B35B-4472CE91A800/evg_combichrist_1036_949.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/combichrist/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/combichrist/",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000671",
+      "title": "Eli and the Portraits",
+      "venue": "Ίλιον Plus",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "κέντρο",
+      "address": "Πατησίων & Κοδριγκτώνος 17, κέντρο",
+      "description": "Παρουσιάζουν για πρώτη φορά στην Αθήνα το concept album τους «The Jungle Within», όπου ο Eli ξυπνά στον κύκλο του Συμβουλίου των Ζώων και το Λιοντάρι καλείται να πάρει μια κρίσιμη απόφαση.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/eli_and_the_portraits-11000671/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-09",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/eli_and_the_portraits-11000671/",
+          "time": "20:00"
+        }
+      ],
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/C6FA0649-72EF-472B-BF64-F3BDE23BA9F0/evg_eliandtheportraits_1306_5257.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/eli-and-the-portraits-live-album-presentation-the-jungle-within-ilion-plus-w/iernis/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/eli-and-the-portraits-live-album-presentation-the-jungle-within-ilion-plus-w/iernis/",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000631",
+      "title": "Moses Yoofee Trio",
+      "venue": "Ωδείο Αθηνών",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Κολωνάκι",
+      "address": "Βασιλέως Γεωργίου Β΄ 17-19 & Ρηγίλλης, Κολωνάκι",
+      "description": "Το τρίο συνδυάζει την jazz με το hip hop σε μια από τις πιο ενδιαφέρουσες νέες μπάντες του είδους.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/moses_yoofee_trio-11000631/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-09",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/moses_yoofee_trio-11000631/",
+          "time": "20:00"
+        }
+      ],
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/E0C0FD1D-CE6B-438C-AAC6-FAAD2AF16598/evg_modclaplisskenpresentsmos_1152_3092.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/moses-yoofee-trio/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/moses-yoofee-trio/",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000629",
+      "title": "Παντελής Καλαμάκης - Κατερίνα Μακαβού",
+      "venue": "Σταυρός του Νότου - Club",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Νέος Κόσμος",
+      "address": "Φραντζή & Θαρύπου 37, Νέος Κόσμος",
+      "description": "Μια μουσική παράσταση «Ό,τι μας φέρνει κοντά», ένα ταξίδι γεμάτο εναλλαγές, ανατροπές, συγκίνηση και έντονες ερμηνευτικές στιγμές.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/pantelis_kalamakis_-_katerina_makabou-11000629/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-09",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/pantelis_kalamakis_-_katerina_makabou-11000629/",
+          "time": "21:00"
+        }
+      ],
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/AC1EEE26-7B14-414F-86FA-A79060DEB519/evg_panteleskalamakeskaterina_1432_1512.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/pantelis-kalamakis-katerina-makabou/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/pantelis-kalamakis-katerina-makabou/",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000652",
+      "title": "Το Πάρτυ: Συναυλία ενίσχυσης, 110 χρόνια ΣΕΗ",
+      "venue": "Gagarin 205 Live Music Space",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Λιοσίων 205 (στάση μετρό Αττική)",
+      "address": "Λιοσίων 205 (στάση μετρό Αττική)",
+      "description": "Το Σωματείο Ελλήνων Ηθοποιών γιορτάζει σχεδόν 110 χρόνια από την ίδρυσή του με μια βραδιά οικονομικής ενίσχυσης στο GAGARIN 205. Στη σκηνή ανεβαίνουν ηθοποιοί, τραγουδιστές και μουσικοί, όπως οι Σταμάτης Γαρδέλης, Αγγελική Ξένου, Φώτης Σιώτας και οι Alcedo Folk Band, με τη συμμετοχή της ορχήστρας του Π.Μ.Σ. και παρουσίαση του Πάρη Ρούπου.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/to_partu_sunaulia_enisxusis_110_xronia_sei-11000652/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-09",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/to_partu_sunaulia_enisxusis_110_xronia_sei-11000652/",
+          "time": "20:00"
+        }
+      ],
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "season": "2026",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000653",
+      "title": "The Proust Phenomenon",
+      "venue": "Arroyo",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Μ. Αλεξάνδρου 128",
+      "address": "Μ. Αλεξάνδρου 128",
+      "description": "Η νέα παράσταση \"The Proust Phenomenon\" συνδυάζει φωνή, τρία πιάνα και πρωτότυπες συνθέσεις του Γιώργου Βαρσαμάκη με γνώριμα ακούσματα, με στόχο να ανακαλέσει την ακούσια μνήμη μέσα από τον ήχο και τις αισθήσεις. Ερμηνεύουν η σοπράνο Μαρία Λατσίνου, η μέτζο-σοπράνο Άννα Δακουρού Τόφαλου και οι πιανίστες Δημήτρης Χρυσανθακόπουλος και Γιώργος Χατζής.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/the_proust_phenomenon-11000653/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-09",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/the_proust_phenomenon-11000653/",
+          "time": "21:15"
+        }
+      ],
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "season": "2026",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000785",
+      "title": "Άρης Γραικούσης-Εικαστικές αφηγήσεις σε νότες",
+      "venue": "Ίδρυμα Εικαστικών Τεχνών & Μουσικής Β. & Μ. Θεοχαράκη",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Σύνταγμα",
+      "address": "Βασ. Σοφίας 9 & Μέρλιν 1, Σύνταγμα",
+      "description": "Ο διακεκριμένος πιανίστας Άρης Γραικούσης παρουσιάζει ένα ρεσιτάλ πιάνου όπου ο ήχος μετατρέπεται σε εικόνα και η φαντασία σε αφήγηση.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/aris_graikousis-eikastikes_afigiseis_se_notes-11000785/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-10",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/aris_graikousis-eikastikes_afigiseis_se_notes-11000785/",
+          "time": "20:30"
+        }
+      ],
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "season": "2026",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-10088558",
+      "title": "Christmas Jazz με τους Glitter Grotesque",
+      "venue": "Το Τρένο στο Ρουφ - Μουσικό Βαγόνι Orient Express",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "στο σιδηροδρομικό σταθμό Ρουφ",
+      "address": "Κωνσταντινουπόλεως (μεταξύ Ιεράς Οδού & γέφυρας Χαμοστέρνας), στο σιδηροδρομικό σταθμό Ρουφ",
+      "description": "Στη vintage θαλπωρή του Μουσικού Βαγονιού Orient Express, η μπάντα προσκαλεί το κοινό σ’ ένα ανανεωμένο γιορτινό live, διασκευάζοντας χριστουγεννιάτικες μελωδίες και standards.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/christmas_jazz_me_tous_glitter_grotesque-10088558/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-10",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/christmas_jazz_me_tous_glitter_grotesque-10088558/",
+          "time": "20:45"
+        }
+      ],
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/D3992B1E-4F44-459B-8644-4EB9E0880B85/evg_christmasjazzmetousglitte_1206_565.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/christmas-jazz-me-tous-glitter-grotesque/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/christmas-jazz-me-tous-glitter-grotesque/",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000784",
+      "title": "Eleni sings in Beatles",
+      "venue": "Half Note Jazz Club",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Μετς",
+      "address": "Τριβωνιανού 17, Μετς",
+      "description": "Οι διαχρονικές μελωδίες των Beatles συναντούν την jazz σε μια βραδιά γεμάτη συναίσθημα, δημιουργικότητα και μουσικές εκπλήξεις.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/eleni_sings_in_beatles-11000784/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-10",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/eleni_sings_in_beatles-11000784/",
+          "time": "21:30"
+        }
+      ],
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "season": "2026",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-10084047",
+      "title": "Θραξ Πανκc",
+      "venue": "Κύτταρο",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Βικτώρια",
+      "address": "Ηπείρου 48 & Αχαρνών, Βικτώρια",
+      "description": "Με εργαλεία τους γκάιντες, λύρες, νταούλια, πετάλια, με αστείρευτη ενέργεια αλλά και χιούμορ, βγάζουν μέσα από τα θρακιώτικα τραγούδια τη δύναμη και την ενέργεια του punk.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/thraks_pankc-10084047/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-10",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/thraks_pankc-10084047/",
+          "time": "20:30"
+        }
+      ],
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/07573528-81D0-4A0C-AB81-6745717A2C86/evg_thrakspankcstokuttarolive_1403_3549.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/thraks-pankc-sto-kyttaro/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/thraks-pankc-sto-kyttaro/",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000747",
+      "title": "Jazz Concert Πανεπιστήμιο Αθηνών",
+      "venue": "Theatre Of The No",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Κέντρο",
+      "address": "Κωνσταντίνου Παλαιολόγου 3, Κέντρο",
+      "description": "Τα μουσικά σύνολα της ειδίκευσης Jazz του Τμήματος Μουσικών Σπουδών του ΕΚΠΑ παρουσιάζουν στο Theatre of the NO ένα πρόγραμμα αφιερωμένο στο swing και τη mainstream jazz, με επιλεγμένα έργα του κλασικού ρεπερτορίου. Η συναυλία αναδεικνύει τη φρέσκια ερμηνευτική ματιά των φοιτητών και των φοιτητριών, που εργάζονται με καταξιωμένους Έλληνες jazz μουσικούς ως επισκέπτες διδάσκοντες.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/jazz_concert_panepistimio_athinon-11000747/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-10",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/jazz_concert_panepistimio_athinon-11000747/",
+          "time": "21:00"
+        }
+      ],
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "season": "2026",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000533",
+      "title": "Καλογεράκια - Τα παιδιά που αγαπιούνται",
+      "venue": "Σταυρός του Νότου +Plus",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Νέος Κόσμος",
+      "address": "Φραντζή & Θαρύπου, Νέος Κόσμος",
+      "description": "Οι αδελφοί Μιχάλης και Παντελής Καλογεράκης επιστρέφουν για τρίτη χρονιά με νέο πρόγραμμα που παρουσιάζει για πρώτη φορά τα τραγούδια του δίσκου «Τα παιδιά που αγαπιούνται».",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/kalogerakia_-_ta_paidia_pou_agapiountai-11000533/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-10",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/kalogerakia_-_ta_paidia_pou_agapiountai-11000533/",
+          "time": "21:00"
+        }
+      ],
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/EAF7E55D-1FC3-4EEB-ADAB-727E14C87EC8/evg_kalogerakiatapaidiapouaga_1402_5119.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/kalogerakia-ta-paidia-pou-agapiountai-stauros-tou-notou-plus-1/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/kalogerakia-ta-paidia-pou-agapiountai-stauros-tou-notou-plus-1/",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000788",
+      "title": "Μελωδική συνάντηση",
+      "venue": "STAGE 7",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Αθήνα",
+      "address": "",
+      "description": "Ο σολίστας, συνθέτης και δημιουργός Θάνος Γεωργουλάς συναντά δύο σπουδαίες ερμηνευτικές προσωπικότητες, τον Πέτρο Γαϊτάνο και τη Μάριαν Γεωργίου, σε μια ξεχωριστή μουσική παράσταση.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/melodiki_sunantisi-11000788/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-10",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/melodiki_sunantisi-11000788/"
+        }
+      ],
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "season": "2026",
+      "poster": {
+        "url": "https://stagenews.gr/wp-content/uploads/2026/11/georgoulas-gaitanos.webp",
+        "sourceUrl": "https://stagenews.gr/event/melodiki-synantisi-o-thanos-georgoulas-synanta-ton-petro-gaitano-kai-ti-marian-georgiou/2026-12-10/",
+        "authority": "publisher",
+        "kind": "production-photo"
+      },
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000493",
+      "title": "Παντελής Καναράκης - Στην εποχή της Μέδουσας",
+      "venue": "Medusa Athens",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Πλάκα",
+      "address": "Μακρή 2, Πλάκα",
+      "description": "Ο Παντελής Καναράκης παρουσιάζει ένα μουσικοθεατρικό show με την Πέννυ Μπαλτατζή και τους TwoGents, συνδυάζοντας ελληνικό κινηματογράφο, καμπαρέ, tango, λαϊκά τραγούδια και κωμικούς χαρακτήρες σε μια βραδιά γεμάτη μουσική και γέλιο.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/pantelis_kanarakis_-_stin_epoxi_tis_medousas-11000493/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-10",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/pantelis_kanarakis_-_stin_epoxi_tis_medousas-11000493/",
+          "time": "21:00"
+        }
+      ],
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "season": "2026",
+      "scheduleKnown": true
+    },
+    {
+      "id": "music-11000777",
+      "title": "Χρήστος Κωνσταντόπουλος",
+      "venue": "Πολυχώρος Πολιτισμού Διέλευσις",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "area": "Κυψέλη",
+      "address": "Λέσβου 15 & Πόρου, Κυψέλη",
+      "description": "Ο ερμηνευτής προσεγγίζει ξανά το έργο του Καββαδία, με οδηγό τον λόγο του ποιητή.",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Αθηνόραμα · μουσική",
+          "url": "https://www.athinorama.gr/music/gig/xristos_konstantopoulos-11000777/",
+          "kind": "publisher",
+          "lastCheckedAt": "2026-12-04T12:57:50.483Z"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-10",
+          "agendaUrl": "https://www.athinorama.gr/music/gig/xristos_konstantopoulos-11000777/",
+          "time": "21:00"
+        }
+      ],
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "season": "2026",
+      "poster": {
+        "url": "https://www.more.com/getattachment/B18A0D05-3805-4870-B293-A43011E55D34/evg_khrestoskonstantopoulos_1153_1059.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/xristos-konstantopoulos-1/",
+        "authority": "ticket",
+        "kind": "poster"
+      },
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/xristos-konstantopoulos-1/",
+      "scheduleKnown": true
     }
   ],
   "coverage": {
