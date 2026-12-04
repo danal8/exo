@@ -30,13 +30,16 @@ jobs:
         run: node scripts/daily-agenda.mjs
       - name: Import Apanemia programme
         run: node scripts/apanemia.mjs
+      - name: Refresh venue poster thumbnails
+        continue-on-error: true
+        run: node scripts/cache-stage-posters.mjs
       - name: Validate catalogue
         run: node --test tests/catalog-integrity.test.mjs
       - name: Publish refreshed data
         run: |
           git config user.name "exo catalog"
           git config user.email "actions@users.noreply.github.com"
-          git add data/catalog.json data/refresh-report.json
+          git add data/catalog.json data/refresh-report.json posters/stn
           git diff --cached --quiet && exit 0
           git commit -m "Refresh source information, programme evidence and discovery report"
           git pull --rebase origin main
