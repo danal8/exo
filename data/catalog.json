@@ -29624,6 +29624,12 @@
           "url": "https://www.more.com/gr-el/venues/stayros/",
           "kind": "ticket",
           "lastCheckedAt": "2026-10-26T15:00:00Z"
+        },
+        {
+          "name": "Σταυρός του Νότου - Κεντρική Σκηνή",
+          "url": "https://stn.gr/main/#event_8288",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
         }
       ],
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/giannis-kotsiras-stauros-tou-notou-3/?evId=958907",
@@ -49127,70 +49133,6 @@
       }
     },
     {
-      "id": "venue-b078b452426df577",
-      "title": "ΓΙΑΝΝΗΣ ΚΟΤΣΙΡΑΣ 30 Χρόνια",
-      "venue": "Σταυρός του Νότου - Κεντρική Σκηνή",
-      "area": "Νέος Κόσμος",
-      "address": "",
-      "category": "concert",
-      "genre": "Live μουσική",
-      "cast": [],
-      "reviews": [],
-      "sources": [
-        {
-          "name": "Σταυρός του Νότου - Κεντρική Σκηνή",
-          "url": "https://stn.gr/main/#event_8288",
-          "kind": "official",
-          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
-        }
-      ],
-      "description": "",
-      "dates": [
-        {
-          "date": "2026-12-05",
-          "time": "21:00"
-        },
-        {
-          "date": "2026-12-06",
-          "time": "20:00"
-        },
-        {
-          "date": "2026-12-12",
-          "time": "21:00"
-        },
-        {
-          "date": "2026-12-13",
-          "time": "20:00"
-        },
-        {
-          "date": "2026-12-19",
-          "time": "21:00"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "20:00"
-        },
-        {
-          "date": "2026-12-26",
-          "time": "21:00"
-        },
-        {
-          "date": "2026-12-27",
-          "time": "20:00"
-        }
-      ],
-      "start": "2026-12-05",
-      "end": "2026-12-27",
-      "scheduleKnown": true,
-      "season": "2026",
-      "poster": {
-        "url": "https://stn.gr/wp-content/uploads/Kotsiras-ΣΤΝ-Χειμώνας-2026-post.jpg",
-        "sourceUrl": "https://stn.gr/main/#event_8288",
-        "authority": "official",
-        "kind": "poster"
-      }
-    },
-    {
       "id": "venue-f48373181a674202",
       "title": "ΑΠΟΣΤΟΛΗΣ ΜΠΑΡΜΠΑΓΙΑΝΝΗΣ Τσολιάς εν δε Τσόλια Μπαντ «Μπουρδόλοτζι»",
       "venue": "Σταυρός του Νότου - Κεντρική Σκηνή",
@@ -51745,6 +51687,261 @@
       },
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/xristos-konstantopoulos-1/",
       "scheduleKnown": true
+    },
+    {
+      "id": "apanemia-bdc9e7ef-2820-4574-8978-1f3ffe48982b",
+      "title": "Εφ' όλης της ύλης",
+      "venue": "Μπουάτ Απανεμιά",
+      "area": "Πλάκα",
+      "address": "Μνησικλέους και Θόλου 4",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "description": "4ος κύκλος παραστάσεων με τους Νίκο Μποφίλιο, Νόνικα Μαλκουτζή, Γιάννη Τόλιο, Χρήστο Σταυρίδη, Μαρίνο Γαλατσινό και Γιώργο Αναστασόπουλο.",
+      "cast": [
+        "Νίκος Μποφίλιο",
+        "Νόνικα Μαλκουτζή",
+        "Γιάννης Τόλιος",
+        "Χρήστος Σταυρίδης",
+        "Μαρίνος Γαλατσινός",
+        "Γιώργος Αναστασόπουλος"
+      ],
+      "sources": [
+        {
+          "name": "Vibeρό",
+          "kind": "publisher",
+          "url": "https://www.vibero.gr/events/bdc9e7ef-2820-4574-8978-1f3ffe48982b",
+          "lastCheckedAt": "2026-12-04T13:05:48.269Z"
+        }
+      ],
+      "reviews": [],
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "time": "21:00"
+        }
+      ],
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://cpgadmnbdthfmqmlvjdz.supabase.co/storage/v1/object/public/event-images/2d886430-6782-4d05-8bd8-af41493f5b6d/7ecdbd4f-6b9f-4bc9-89bd-7da9b4920dda.jpg",
+        "sourceUrl": "https://www.vibero.gr/events/bdc9e7ef-2820-4574-8978-1f3ffe48982b",
+        "kind": "poster",
+        "authority": "publisher"
+      }
+    },
+    {
+      "id": "apanemia-11d21938-a8f2-408c-b98d-a6e634b793b0",
+      "title": "Σαββατιάτικη μπουατική βραδιά",
+      "venue": "Μπουάτ Απανεμιά",
+      "area": "Πλάκα",
+      "address": "Μνησικλέους και Θόλου 4",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "description": "Μουσικό πρόγραμμα με τους Θεόφιλο Μήτση, Βαγγέλη Κορομηλή, Πάνο Χατζηλαζαρίδη, Μαρία Ρηγοπούλου, Νίκο Πλάτανο και Νίκο Βέλλη. Κάθε Σάββατο.",
+      "cast": [
+        "Θεόφιλος Μήτσης",
+        "Βαγγέλης Κορομηλής",
+        "Πάνος Χατζηλαζαρίδης",
+        "Μαρία Ρηγοπούλου",
+        "Νίκος Πλάτανος",
+        "Νίκος Βέλλης",
+        "Βαγγέλης Ντίκος"
+      ],
+      "sources": [
+        {
+          "name": "Vibeρό",
+          "kind": "publisher",
+          "url": "https://www.vibero.gr/events/11d21938-a8f2-408c-b98d-a6e634b793b0",
+          "lastCheckedAt": "2026-12-04T13:05:48.367Z"
+        }
+      ],
+      "reviews": [],
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "time": "21:30"
+        }
+      ],
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://cpgadmnbdthfmqmlvjdz.supabase.co/storage/v1/object/public/event-images/2d886430-6782-4d05-8bd8-af41493f5b6d/5113e19c-0c0d-4fbb-b8a9-1961296213f6.jpg",
+        "sourceUrl": "https://www.vibero.gr/events/11d21938-a8f2-408c-b98d-a6e634b793b0",
+        "kind": "poster",
+        "authority": "publisher"
+      }
+    },
+    {
+      "id": "apanemia-187f27df-6fbe-4550-9213-a1eae550d606",
+      "title": "Γιώργος Μεράντζας",
+      "venue": "Μπουάτ Απανεμιά",
+      "area": "Πλάκα",
+      "address": "Μνησικλέους και Θόλου 4",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "description": "Μουσική παράσταση του Γιώργου Μεράντζα κάθε Κυριακή στη Μπουάτ Απανεμιά.",
+      "cast": [
+        "Γιώργος Μεράντζας",
+        "Dasho Kurti",
+        "Δημήτρης Σίντος",
+        "Διονύσης Θεοδόσης",
+        "Θοδωρής Πετρόπουλος"
+      ],
+      "sources": [
+        {
+          "name": "Vibeρό",
+          "kind": "publisher",
+          "url": "https://www.vibero.gr/events/187f27df-6fbe-4550-9213-a1eae550d606",
+          "lastCheckedAt": "2026-12-04T13:05:49.448Z"
+        }
+      ],
+      "reviews": [],
+      "dates": [
+        {
+          "date": "2026-12-06",
+          "time": "20:30"
+        }
+      ],
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://cpgadmnbdthfmqmlvjdz.supabase.co/storage/v1/object/public/event-images/2d886430-6782-4d05-8bd8-af41493f5b6d/a8ab1c27-1687-47df-b178-09fa75d65494.jpg",
+        "sourceUrl": "https://www.vibero.gr/events/187f27df-6fbe-4550-9213-a1eae550d606",
+        "kind": "poster",
+        "authority": "publisher"
+      }
+    },
+    {
+      "id": "apanemia-10bdd0fd-95e7-4c06-9aed-0c9a13676635",
+      "title": "Κώστας Χατζής στη Μπουάτ Απανεμιά",
+      "venue": "Μπουάτ Απανεμιά",
+      "area": "Πλάκα",
+      "address": "Μνησικλέους και Θόλου 4",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "description": "Ο Κώστας Χατζής εμφανίζεται κάθε Δευτέρα στη Μπουάτ Απανεμιά με τη συμμετοχή της Δανιέλας στο τραγούδι και του Χρήστου Κουμούση στο πιάνο.",
+      "cast": [
+        "Κώστας Χατζής",
+        "Δανιέλα",
+        "Χρήστος Κουμούσης"
+      ],
+      "sources": [
+        {
+          "name": "Vibeρό",
+          "kind": "publisher",
+          "url": "https://www.vibero.gr/events/10bdd0fd-95e7-4c06-9aed-0c9a13676635",
+          "lastCheckedAt": "2026-12-04T13:05:49.667Z"
+        },
+        {
+          "name": "Vibeρό",
+          "kind": "publisher",
+          "url": "https://www.vibero.gr/events/e18454f0-9025-42e8-bbc1-90dc2a87e4eb",
+          "lastCheckedAt": "2026-12-04T13:05:51.031Z"
+        }
+      ],
+      "reviews": [],
+      "dates": [
+        {
+          "date": "2026-12-07",
+          "time": "21:00"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "21:00"
+        }
+      ],
+      "start": "2026-12-07",
+      "end": "2026-12-21",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://cpgadmnbdthfmqmlvjdz.supabase.co/storage/v1/object/public/event-images/2d886430-6782-4d05-8bd8-af41493f5b6d/297ef1f0-469b-46f2-a59c-6e8a0d8aa243.jpg",
+        "sourceUrl": "https://www.vibero.gr/events/10bdd0fd-95e7-4c06-9aed-0c9a13676635",
+        "kind": "poster",
+        "authority": "publisher"
+      }
+    },
+    {
+      "id": "apanemia-4f06158f-7750-476b-bbd0-aa07b6f30cbf",
+      "title": "Βασίλης Προδρόμου",
+      "venue": "Μπουάτ Απανεμιά",
+      "area": "Πλάκα",
+      "address": "Μνησικλέους και Θόλου 4",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "description": "Μουσική παράσταση με τον Βασίλη Προδρόμου και ένα σύνολο μουσικών.",
+      "cast": [
+        "Βασίλης Προδρόμου"
+      ],
+      "sources": [
+        {
+          "name": "Vibeρό",
+          "kind": "publisher",
+          "url": "https://www.vibero.gr/events/4f06158f-7750-476b-bbd0-aa07b6f30cbf",
+          "lastCheckedAt": "2026-12-04T13:05:50.145Z"
+        }
+      ],
+      "reviews": [],
+      "dates": [
+        {
+          "date": "2026-12-09",
+          "time": "20:30"
+        }
+      ],
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://cpgadmnbdthfmqmlvjdz.supabase.co/storage/v1/object/public/event-images/2d886430-6782-4d05-8bd8-af41493f5b6d/561e310d-6bf0-4b7e-a651-14a15150e012.jpg",
+        "sourceUrl": "https://www.vibero.gr/events/4f06158f-7750-476b-bbd0-aa07b6f30cbf",
+        "kind": "poster",
+        "authority": "publisher"
+      }
+    },
+    {
+      "id": "apanemia-2c21a0c4-fb9e-4bab-835f-43cd96b4ddf3",
+      "title": "Μπάμπης Στόκας στη Μπουάτ Απανεμιά",
+      "venue": "Μπουάτ Απανεμιά",
+      "area": "Πλάκα",
+      "address": "Μνησικλέους και Θόλου 4",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "description": "Ο Μπάμπης Στόκας εμφανίζεται κάθε Πέμπτη στη Μπουάτ Απανεμιά. Οι παραστάσεις ξεκίνησαν στις 5 Νοεμβρίου.",
+      "cast": [
+        "Μπάμπης Στόκας"
+      ],
+      "sources": [
+        {
+          "name": "Vibeρό",
+          "kind": "publisher",
+          "url": "https://www.vibero.gr/events/2c21a0c4-fb9e-4bab-835f-43cd96b4ddf3",
+          "lastCheckedAt": "2026-12-04T13:05:50.359Z"
+        }
+      ],
+      "reviews": [],
+      "dates": [
+        {
+          "date": "2026-12-10",
+          "time": "20:30"
+        }
+      ],
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://cpgadmnbdthfmqmlvjdz.supabase.co/storage/v1/object/public/event-images/2d886430-6782-4d05-8bd8-af41493f5b6d/58886f71-d3f1-409f-b2c0-9902f566e66e.jpg",
+        "sourceUrl": "https://www.vibero.gr/events/2c21a0c4-fb9e-4bab-835f-43cd96b4ddf3",
+        "kind": "poster",
+        "authority": "publisher"
+      }
     }
   ],
   "coverage": {

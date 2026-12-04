@@ -28,6 +28,8 @@ jobs:
         run: node scripts/venue-calendars.mjs
       - name: Import dated Athens concert agenda
         run: node scripts/daily-agenda.mjs
+      - name: Import Apanemia programme
+        run: node scripts/apanemia.mjs
       - name: Validate catalogue
         run: node --test tests/catalog-integrity.test.mjs
       - name: Publish refreshed data

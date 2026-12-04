@@ -45,6 +45,9 @@ async function stage(path,label){
  }
  return rows;
 }
+function billingName(title){
+ return normalize(title.split(/\s+\|\s+ΣΤΑΥΡΟΣ ΤΟΥ ΝΟΤΟΥ/i)[0].replace(/\s+\d+\s+χρόνια\s*$/iu,''));
+}
 const tasks=[...venues.map(v=>[v[1],calendar(v)]),...Object.entries({club:'Club',main:'Κεντρική Σκηνή',plus:'Plus'}).map(([p,l])=>[l,stage(p,l)])];
 const results=await Promise.allSettled(tasks.map(t=>t[1]));
 let read=0;
@@ -57,7 +60,7 @@ for(const [i,result] of results.entries()){
   const key=normalize(r.title),venueKey=normalize(r.venue);
   let e=catalog.events.find(e=>e.category==='concert'&&(e.sources.some(s=>s.url===r.url)||(normalize(e.venue).includes(venueKey.split(' ')[0])&&
    (normalize(e.venue)===venueKey||e.dates?.some(d=>d.date===r.date))&&
-   (normalize(e.title)===key||key.length>=8&&normalize(e.title).startsWith(key+' ')))));
+   (billingName(e.title)===billingName(r.title)||normalize(e.title)===key||key.length>=8&&normalize(e.title).startsWith(key+' ')))));
   if(!e){
    const id='venue-'+createHash('sha256').update(venueKey+'|'+key+'|'+r.date).digest('hex').slice(0,16);
    e={id,title:r.title,venue:r.venue,area:r.area,address:'',category:'concert',genre:'Live μουσική',cast:[],reviews:[],sources:[],description:r.description||'',dates:[],start:r.date,end:r.date,scheduleKnown:true,season:r.date.slice(0,4)};
