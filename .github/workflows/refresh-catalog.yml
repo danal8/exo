@@ -24,6 +24,8 @@ jobs:
         run: node --test tests/content-quality.test.mjs tests/source-parser.test.mjs tests/posters.test.mjs tests/stale-schedule.test.mjs tests/schedule.test.mjs
       - name: Discover and refresh source pages
         run: node scripts/refresh-catalog.mjs
+      - name: Import official venue calendars and artwork
+        run: node scripts/venue-calendars.mjs
       - name: Validate catalogue
         run: node --test tests/catalog-integrity.test.mjs
       - name: Publish refreshed data

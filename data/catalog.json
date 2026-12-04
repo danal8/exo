@@ -29197,9 +29197,17 @@
           "soldOut": false
         },
         {
+          "date": "2026-12-07",
+          "time": "21:00"
+        },
+        {
           "date": "2026-12-14",
           "time": "20:00",
           "soldOut": false
+        },
+        {
+          "date": "2026-12-14",
+          "time": "21:00"
         }
       ],
       "sources": [
@@ -29208,6 +29216,12 @@
           "url": "https://www.more.com/gr-el/venues/stayros/",
           "kind": "ticket",
           "lastCheckedAt": "2026-10-26T15:00:00Z"
+        },
+        {
+          "name": "Σταυρός του Νότου - Κεντρική Σκηνή",
+          "url": "https://stn.gr/main/#event_8266",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
         }
       ],
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/maria-papageorgiou-stauros-tou-notou-2/?evId=958361",
@@ -29366,6 +29380,12 @@
           "url": "https://www.more.com/gr-el/venues/stayros/",
           "kind": "ticket",
           "lastCheckedAt": "2026-10-26T15:00:00Z"
+        },
+        {
+          "name": "Σταυρός του Νότου - Κεντρική Σκηνή",
+          "url": "https://stn.gr/main/#event_8300",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
         }
       ],
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/ioulia-karapataki-stauros-tou-notou-10/?evId=960707",
@@ -29404,9 +29424,17 @@
           "soldOut": false
         },
         {
+          "date": "2026-12-04",
+          "time": "22:00"
+        },
+        {
           "date": "2026-12-11",
           "time": "21:30",
           "soldOut": false
+        },
+        {
+          "date": "2026-12-11",
+          "time": "22:00"
         },
         {
           "date": "2026-12-18",
@@ -29414,9 +29442,17 @@
           "soldOut": false
         },
         {
+          "date": "2026-12-18",
+          "time": "22:00"
+        },
+        {
           "date": "2026-12-25",
           "time": "21:30",
           "soldOut": false
+        },
+        {
+          "date": "2026-12-25",
+          "time": "22:00"
         }
       ],
       "sources": [
@@ -29425,6 +29461,12 @@
           "url": "https://www.more.com/gr-el/venues/stayros/",
           "kind": "ticket",
           "lastCheckedAt": "2026-10-26T15:00:00Z"
+        },
+        {
+          "name": "Σταυρός του Νότου - Plus",
+          "url": "https://stn.gr/plus/#event_8307",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
         }
       ],
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/xristos-dantis-eurydiki-on-fire-2-stauros-tou-notou-plus/?evId=959318",
@@ -29590,6 +29632,12 @@
           "url": "https://www.more.com/gr-el/venues/stayros/",
           "kind": "ticket",
           "lastCheckedAt": "2026-10-26T15:00:00Z"
+        },
+        {
+          "name": "Σταυρός του Νότου - Plus",
+          "url": "https://stn.gr/plus/#event_8302",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
         }
       ],
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/nefeli-fasouli-stauros-tou-notou-plus-1/?evId=961217",
@@ -30335,7 +30383,13 @@
         "url": "https://www.athinorama.gr/music/gig/nine_below_zero-10058532/",
         "result": "no-future-dated-event"
       },
-      "phone": "2103458898"
+      "phone": "2103458898",
+      "poster": {
+        "url": "https://rockoverdose.gr/wp-content/uploads/2026/04/NINE-BELOW-ZERO.jpg",
+        "kind": "production-photo",
+        "authority": "publisher",
+        "sourceUrl": "https://rockoverdose.gr/nine-below-zero-new-date/"
+      }
     },
     {
       "id": "music-10083380",
@@ -35653,11 +35707,27 @@
       "description": "Ο πιανίστας και συνθέτης Γιώργος Τσώλης, με το κουαρτέτο του, συναντά τους Εύη Σιαμαντά, Σπύρο Κλείσσα και Ελένη Πέτα, ενώ στη σκηνή θα βρεθούν ως καλεσμένοι ο Βασίλης Λέκκας, ο Τάσης Χριστογιαννόπουλος και η Ανδριάνα Μπάμπαλη. Αγαπημένα τραγούδια του σπουδαίου συνθέτη, από το «Ένας ουρανός μ’ αστέρια» μέχρι το «Θα πιω απόψε το φεγγάρι», επιστρέφουν μέσα από νέες ενορχηστρώσεις που συνδέουν την ελληνική jazz παράδοση με το σήμερα.",
       "season": "2026–2027",
       "start": "2026-11-06",
-      "end": "2026-11-06",
+      "end": "2027-01-11",
       "dates": [
         {
           "date": "2026-11-06",
           "time": "22:00"
+        },
+        {
+          "date": "2027-01-08",
+          "time": "22:00"
+        },
+        {
+          "date": "2027-01-09",
+          "time": "22:00"
+        },
+        {
+          "date": "2027-01-10",
+          "time": "21:30"
+        },
+        {
+          "date": "2027-01-11",
+          "time": "21:30"
         }
       ],
       "scheduleKnown": true,
@@ -35669,6 +35739,30 @@
           "url": "https://www.athinorama.gr/music/gig/the_jazz_side_of_mimis_plessas_-_georgios_tsolis_quartet-11000179/",
           "kind": "publisher",
           "lastCheckedAt": "2026-12-04T07:58:48.794Z"
+        },
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/the-jazz-side-of-mimis-plessas-georgios-tsolis-quartet/2027-01-08/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/the-jazz-side-of-mimis-plessas-georgios-tsolis-quartet/2027-01-09/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/the-jazz-side-of-mimis-plessas-georgios-tsolis-quartet/2027-01-10/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/the-jazz-side-of-mimis-plessas-georgios-tsolis-quartet/2027-01-11/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
         }
       ],
       "reviews": [],
@@ -35862,12 +35956,16 @@
       "description": "<p>EZHEL ΠΑΡΑΣΚΕΥΗ 20 ΝΟΕΜΒΡΙΟΥ 2026 | ΑΘΗΝΑ | FUZZ LIVE MUSIC CLUB Την Παρασκευή 20 Νοεμβρίου, ο Ezhel θα εμφανιστεί ζωντανά στο Fuzz στην Αθήνα, για μια εκρηκτική συναυλία που [&hellip;]</p>\\n",
       "season": "2026–2027",
       "start": "2026-11-20",
-      "end": "2026-11-20",
+      "end": "2027-05-15",
       "dates": [
         {
           "date": "2026-11-20",
           "time": "20:00",
           "soldOut": false
+        },
+        {
+          "date": "2027-05-15",
+          "time": "20:00"
         }
       ],
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/ezhel-live-in-europe-2026/",
@@ -45887,7 +45985,13 @@
           "lastCheckedAt": "2026-12-04T10:28:39.033Z"
         }
       ],
-      "reviews": []
+      "reviews": [],
+      "poster": {
+        "url": "https://dynamicmedia.livenationinternational.com/r/x/s/42e26579-7d8a-45ba-9f0f-ba1322cdd317.jpeg?format=webp&width=1920&quality=75",
+        "kind": "poster",
+        "authority": "official",
+        "sourceUrl": "https://www.livenation.com.gr/events/alexandra-c%C4%83pit%C4%83nescu-athens-tickets-edp1702841"
+      }
     },
     {
       "id": "kadinelia-anakate-dounia-plyfa-20261204",
@@ -45917,7 +46021,2790 @@
           "lastCheckedAt": "2026-12-04T10:28:39.035Z"
         }
       ],
-      "reviews": []
+      "reviews": [],
+      "poster": {
+        "url": "https://plyfa.space/wp-content/uploads/fly-images/5845/plyfa-RED-scaled-1200x630-c.png",
+        "kind": "poster",
+        "authority": "official",
+        "sourceUrl": "https://plyfa.space/en/event/kadinelia-w-anakate-dounia-live/"
+      }
+    },
+    {
+      "id": "venue-076f70ccfbebb9f1",
+      "title": "STAVROS LANTSIAS PIANO TRIO+ Special guest: Μπάμπης Τυρόπουλος",
+      "venue": "Half Note Jazz Club",
+      "area": "Μετς",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/stavros-lantsias-piano-trio/2026-12-04/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/stavros-lantsias-piano-trio/2026-12-05/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/stavros-lantsias-piano-trio/2026-12-06/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "time": "22:00"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "22:00"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "21:30"
+        }
+      ],
+      "start": "2026-12-04",
+      "end": "2026-12-06",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://www.halfnote.gr/wp-content/uploads/2026/10/more2-6.jpg",
+        "sourceUrl": "https://www.halfnote.gr/event/stavros-lantsias-piano-trio/2026-12-04/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-5599e921f5cc4658",
+      "title": "ANDRONIKOS QUARTET ‘SHORT STORIES’",
+      "venue": "Half Note Jazz Club",
+      "area": "Μετς",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/andronikos-quartet-short-stories/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-07",
+          "time": "21:30"
+        }
+      ],
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://www.halfnote.gr/wp-content/uploads/2026/11/ANDRONIKOS-816X465.jpg",
+        "sourceUrl": "https://www.halfnote.gr/event/andronikos-quartet-short-stories/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-63ec5ad6c2368434",
+      "title": "ΜΙΡΕΛΑ ΠΑΧΟΥ & ΑΔΑΜ ΤΣΑΡΟΥΧΗΣ “ΚΑΙ ΑΥΤΑ ΤΑ ΧΡΙΣΤΟΥΓΕΝΝΑ ΜΑΖΙ ΣΟΥ”",
+      "venue": "Half Note Jazz Club",
+      "area": "Μετς",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/mirela-pachou-adam-tsarouchis/2026-12-09/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/mirela-pachou-adam-tsarouchis/2026-12-16/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-09",
+          "time": "21:30"
+        },
+        {
+          "date": "2026-12-16",
+          "time": "21:30"
+        }
+      ],
+      "start": "2026-12-09",
+      "end": "2026-12-16",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://www.halfnote.gr/wp-content/uploads/2026/11/mirela-adam-816x465-1.png",
+        "sourceUrl": "https://www.halfnote.gr/event/mirela-pachou-adam-tsarouchis/2026-12-09/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-2f1dd2e51e7a1365",
+      "title": "ELENI sings THE BEATLES",
+      "venue": "Half Note Jazz Club",
+      "area": "Μετς",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/eleni-sings-the-beatles/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-10",
+          "time": "21:30"
+        }
+      ],
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://www.halfnote.gr/wp-content/uploads/2026/11/816x465-1-scaled.jpg",
+        "sourceUrl": "https://www.halfnote.gr/event/eleni-sings-the-beatles/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-215dd3329581b0aa",
+      "title": "KAZ HAWKINS & THE HOPE EXPERIMENT",
+      "venue": "Half Note Jazz Club",
+      "area": "Μετς",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/kaz-hawkins-the-hope-experiment/2026-12-11/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/kaz-hawkins-the-hope-experiment/2026-12-12/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/kaz-hawkins-the-hope-experiment/2026-12-13/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/kaz-hawkins-the-hope-experiment/2026-12-14/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-11",
+          "time": "22:00"
+        },
+        {
+          "date": "2026-12-12",
+          "time": "22:00"
+        },
+        {
+          "date": "2026-12-13",
+          "time": "21:30"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "21:30"
+        }
+      ],
+      "start": "2026-12-11",
+      "end": "2026-12-14",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://www.halfnote.gr/wp-content/uploads/2026/11/Bold-Jazz-Club-Poster-with-White-Date.png",
+        "sourceUrl": "https://www.halfnote.gr/event/kaz-hawkins-the-hope-experiment/2026-12-11/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-ddcbc73430df6aec",
+      "title": "Jeepers Creepers Live",
+      "venue": "Half Note Jazz Club",
+      "area": "Μετς",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/jeepers-creepers-live/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-17",
+          "time": "21:30"
+        }
+      ],
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://www.halfnote.gr/wp-content/uploads/2026/11/JEEPERS-816χ465.jpg",
+        "sourceUrl": "https://www.halfnote.gr/event/jeepers-creepers-live/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-1f9f9ce97e2834df",
+      "title": "Andreas Polyzogopoulos Quartet – Album Premiere ‘HAWK TALES’",
+      "venue": "Half Note Jazz Club",
+      "area": "Μετς",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/andreas-polyzogopoulos-quartet/2026-12-18/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/andreas-polyzogopoulos-quartet/2026-12-19/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/andreas-polyzogopoulos-quartet/2026-12-20/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-18",
+          "time": "22:00"
+        },
+        {
+          "date": "2026-12-19",
+          "time": "22:00"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "21:30"
+        }
+      ],
+      "start": "2026-12-18",
+      "end": "2026-12-20",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://www.halfnote.gr/wp-content/uploads/2026/11/more2-3.jpg",
+        "sourceUrl": "https://www.halfnote.gr/event/andreas-polyzogopoulos-quartet/2026-12-18/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-aa9d24bae781fdd6",
+      "title": "ALLAN HARRIS QUINTET sings NAT KING COLE CHRISTMAS & MORE",
+      "venue": "Half Note Jazz Club",
+      "area": "Μετς",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/allan-harris-quintet/2026-12-21/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/allan-harris-quintet/2026-12-22/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/allan-harris-quintet/2026-12-23/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/allan-harris-quintet/2026-12-24/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/allan-harris-quintet/2026-12-25/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/allan-harris-quintet/2026-12-26/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/allan-harris-quintet/2026-12-27/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-21",
+          "time": "21:30"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "21:30"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "21:30"
+        },
+        {
+          "date": "2026-12-24",
+          "time": "22:00"
+        },
+        {
+          "date": "2026-12-25",
+          "time": "22:30"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "22:30"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "21:30"
+        }
+      ],
+      "start": "2026-12-21",
+      "end": "2026-12-27",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://www.halfnote.gr/wp-content/uploads/2026/10/more2-4.jpg",
+        "sourceUrl": "https://www.halfnote.gr/event/allan-harris-quintet/2026-12-21/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-74ba1f1314eeb3ac",
+      "title": "JUMPIN’ UP – THE ULTIMATE BAND FOR NEW YEAR’s SWING & JIVE MADNESS !!!",
+      "venue": "Half Note Jazz Club",
+      "area": "Μετς",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/jumpin-up-3/2026-12-28/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/jumpin-up-3/2026-12-29/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/jumpin-up-3/2026-12-30/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/jumpin-up-3/2026-12-31/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/jumpin-up-3/2027-01-01/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/jumpin-up-3/2027-01-02/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/jumpin-up-3/2027-01-03/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/jumpin-up-3/2027-01-04/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "time": "21:30"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "21:30"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "21:30"
+        },
+        {
+          "date": "2026-12-31",
+          "time": "23:00"
+        },
+        {
+          "date": "2027-01-01",
+          "time": "22:00"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "22:00"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "21:30"
+        },
+        {
+          "date": "2027-01-04",
+          "time": "21:30"
+        }
+      ],
+      "start": "2026-12-28",
+      "end": "2027-01-04",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://www.halfnote.gr/wp-content/uploads/2026/10/more2-3.jpg",
+        "sourceUrl": "https://www.halfnote.gr/event/jumpin-up-3/2026-12-28/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-eff2a321eb5f1867",
+      "title": "QUAD PIANO TRIO",
+      "venue": "Half Note Jazz Club",
+      "area": "Μετς",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/quad-piano-trio-5/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2027-01-13",
+          "time": "21:30"
+        }
+      ],
+      "start": "2027-01-13",
+      "end": "2027-01-13",
+      "scheduleKnown": true,
+      "season": "2027",
+      "poster": {
+        "url": "https://www.halfnote.gr/wp-content/uploads/2026/12/QUAD-PIANO-816X465.jpg",
+        "sourceUrl": "https://www.halfnote.gr/event/quad-piano-trio-5/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-cfb077b03f11a7f8",
+      "title": "OPERA CHAOTIQUE – THE COMEBACK",
+      "venue": "Half Note Jazz Club",
+      "area": "Μετς",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Half Note Jazz Club",
+          "url": "https://www.halfnote.gr/event/opera-chaotique-the-comeback/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2027-01-14",
+          "time": "21:30"
+        }
+      ],
+      "start": "2027-01-14",
+      "end": "2027-01-14",
+      "scheduleKnown": true,
+      "season": "2027",
+      "poster": {
+        "url": "https://www.halfnote.gr/wp-content/uploads/2026/12/opera-816x465-1.png",
+        "sourceUrl": "https://www.halfnote.gr/event/opera-chaotique-the-comeback/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-75770629a91e1858",
+      "title": "ATC COCO",
+      "venue": "Gagarin 205",
+      "area": "Αθήνα",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/atc-coco/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-05"
+        }
+      ],
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/10/atc-coco.jpg",
+        "sourceUrl": "https://gagarin205.gr/event/atc-coco/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-0b0a692121b86607",
+      "title": "ΤΟ ΠΑΡΤΥ ΤΟΥ ΣΕΗ",
+      "venue": "Gagarin 205",
+      "area": "Αθήνα",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/to-party-tou-sei/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-09"
+        }
+      ],
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/11/PARTY-SEH.jpg",
+        "sourceUrl": "https://gagarin205.gr/event/to-party-tou-sei/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-260761c8a4df9b5f",
+      "title": "VODKA JUNIORS",
+      "venue": "Gagarin 205",
+      "area": "Αθήνα",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/vodka-juniors-3/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-12"
+        }
+      ],
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/10/VODKA-JUNIORS.jpg",
+        "sourceUrl": "https://gagarin205.gr/event/vodka-juniors-3/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-7d0b7fef7ae138ae",
+      "title": "ΜΙΧΑΛΗΣ ΣΕΒΑΣΤΕΡΗΣ “ΤΑ ΚΑΛΥΤΕΡΑ” – 13/12",
+      "venue": "Gagarin 205",
+      "area": "Αθήνα",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/michalis-sevasteris-ta-kalytera-13-12/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-13"
+        }
+      ],
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/11/SEVASTERIS-EXTRA-DATES.jpg",
+        "sourceUrl": "https://gagarin205.gr/event/michalis-sevasteris-ta-kalytera-13-12/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-29d3bea812c14ea1",
+      "title": "OLD MAN’S CHILD",
+      "venue": "Gagarin 205",
+      "area": "Αθήνα",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/old-mans-child/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-18"
+        }
+      ],
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/06/OLD-MANS-CHILD.jpg",
+        "sourceUrl": "https://gagarin205.gr/event/old-mans-child/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-d53e958b368d3339",
+      "title": "JAMESON CONNECTS \\\\ GOD IS AN ASTRONAUT",
+      "venue": "Gagarin 205",
+      "area": "Αθήνα",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/jameson-connects-god-is-an-astronaut/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-19"
+        }
+      ],
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/07/GOD-IS-AN-ASTRONAUT-NO_CLEAR_MIND.jpg",
+        "sourceUrl": "https://gagarin205.gr/event/jameson-connects-god-is-an-astronaut/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-dd5ecb0ad535059e",
+      "title": "Dukys x Billy Sio",
+      "venue": "Gagarin 205",
+      "area": "Αθήνα",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/dukys-x-billy-sio/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-20"
+        }
+      ],
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/11/Dukys-x-Billy-Sio.png",
+        "sourceUrl": "https://gagarin205.gr/event/dukys-x-billy-sio/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-e0338016d2e007b4",
+      "title": "TANG-RAM",
+      "venue": "Gagarin 205",
+      "area": "Αθήνα",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/tang-ram/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-27"
+        }
+      ],
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/11/TANG-RAM.jpg",
+        "sourceUrl": "https://gagarin205.gr/event/tang-ram/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-8fec0ff4435db20e",
+      "title": "ΜΙΧΑΛΗΣ ΣΕΒΑΣΤΕΡΗΣ “ΤΑ ΚΑΛΥΤΕΡΑ” – 30/12",
+      "venue": "Gagarin 205",
+      "area": "Αθήνα",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/michalis-sevasteris-ta-kalytera-30-12/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-30"
+        }
+      ],
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/11/SEVASTERIS-DEC_JAN.jpg",
+        "sourceUrl": "https://gagarin205.gr/event/michalis-sevasteris-ta-kalytera-30-12/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-47df6a03c012242d",
+      "title": "Anorimoi “Γυροβύζιον” live",
+      "venue": "Gagarin 205",
+      "area": "Αθήνα",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/anorimoi-gyrovyzion-live/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2027-01-09"
+        }
+      ],
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "scheduleKnown": true,
+      "season": "2027",
+      "poster": {
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/10/ANORIMOI.png",
+        "sourceUrl": "https://gagarin205.gr/event/anorimoi-gyrovyzion-live/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-72d62578af9e71b6",
+      "title": "ΜΙΧΑΛΗΣ ΣΕΒΑΣΤΕΡΗΣ “ΤΑ ΚΑΛΥΤΕΡΑ” – 10/1",
+      "venue": "Gagarin 205",
+      "area": "Αθήνα",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/michalis-sevasteris-ta-kalytera-10-1/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2027-01-10"
+        }
+      ],
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "scheduleKnown": true,
+      "season": "2027",
+      "poster": {
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/11/SEVASTERIS-DEC_JAN.jpg",
+        "sourceUrl": "https://gagarin205.gr/event/michalis-sevasteris-ta-kalytera-10-1/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-bb4fb264d0a26b45",
+      "title": "XRS",
+      "venue": "Gagarin 205",
+      "area": "Αθήνα",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/xrs/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2027-01-16"
+        }
+      ],
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "scheduleKnown": true,
+      "season": "2027",
+      "poster": {
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/11/XRS-ath-live.jpg",
+        "sourceUrl": "https://gagarin205.gr/event/xrs/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-83526683ca0244b2",
+      "title": "ΜΙΧΑΛΗΣ ΣΕΒΑΣΤΕΡΗΣ “ΤΑ ΚΑΛΥΤΕΡΑ” – 17/1",
+      "venue": "Gagarin 205",
+      "area": "Αθήνα",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/michalis-sevasteris-ta-kalytera-17-1/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2027-01-17"
+        }
+      ],
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "scheduleKnown": true,
+      "season": "2027",
+      "poster": {
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/11/SEVASTERIS-DEC_JAN.jpg",
+        "sourceUrl": "https://gagarin205.gr/event/michalis-sevasteris-ta-kalytera-17-1/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-294e8d4cee0ca4a9",
+      "title": "BLAKAUT | ΣΗΜΕΙΟ ΜΗΔΕΝ – ΕΤΟΣ ΔΕΚΑ",
+      "venue": "Gagarin 205",
+      "area": "Αθήνα",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/blakaut-simeio-miden-etos-deka/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2027-01-30"
+        }
+      ],
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "scheduleKnown": true,
+      "season": "2027",
+      "poster": {
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/10/BLAKAUT.jpg",
+        "sourceUrl": "https://gagarin205.gr/event/blakaut-simeio-miden-etos-deka/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-02ef516c7a97ddfe",
+      "title": "ΑΕΟΝ – «Η ΚΥΡΙΑ ΘΕΛΕΙ»",
+      "venue": "Gagarin 205",
+      "area": "Αθήνα",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/aeon-i-kyria-thelei/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2027-02-05"
+        }
+      ],
+      "start": "2027-02-05",
+      "end": "2027-02-05",
+      "scheduleKnown": true,
+      "season": "2027",
+      "poster": {
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/12/H-KYRIA-THELEI.jpg",
+        "sourceUrl": "https://gagarin205.gr/event/aeon-i-kyria-thelei/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-18b278968f713ca3",
+      "title": "Rory Gallagher – Band of Friends",
+      "venue": "Gagarin 205",
+      "area": "Αθήνα",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/rory-gallagher-band-of-friends-4/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2027-02-06"
+        }
+      ],
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "scheduleKnown": true,
+      "season": "2027",
+      "poster": {
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/10/RORY-GALLAGHER-BAND_OF_FRIENDS-2027.jpg",
+        "sourceUrl": "https://gagarin205.gr/event/rory-gallagher-band-of-friends-4/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-db69cec03289b4a1",
+      "title": "ΡΑΜΜΕΝΟΣ ΑΣΣΟΣ",
+      "venue": "Gagarin 205",
+      "area": "Αθήνα",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/rammenos-assos/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2027-02-13"
+        }
+      ],
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "scheduleKnown": true,
+      "season": "2027",
+      "poster": {
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/11/RAMMENOS_ASSOS.jpg",
+        "sourceUrl": "https://gagarin205.gr/event/rammenos-assos/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-e90b688fa2c21f7f",
+      "title": "GRANDSON",
+      "venue": "Gagarin 205",
+      "area": "Αθήνα",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/grandson-2/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2027-02-14"
+        }
+      ],
+      "start": "2027-02-14",
+      "end": "2027-02-14",
+      "scheduleKnown": true,
+      "season": "2027",
+      "poster": {
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/12/GRANDSON-jameson-connects.jpg",
+        "sourceUrl": "https://gagarin205.gr/event/grandson-2/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-a9765397b513f129",
+      "title": "SCANNING THE SCENE FESTIVAL",
+      "venue": "Gagarin 205",
+      "area": "Αθήνα",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/scanning-the-scene-festival/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2027-02-20"
+        }
+      ],
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "scheduleKnown": true,
+      "season": "2027",
+      "poster": {
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/11/SCANNING-THE-SCENE-FESTIVAL.jpg",
+        "sourceUrl": "https://gagarin205.gr/event/scanning-the-scene-festival/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-c24b6e775eecda90",
+      "title": "UP THE HAMMERS XXI",
+      "venue": "Gagarin 205",
+      "area": "Αθήνα",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/up-the-hammers-xxi/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2027-03-04",
+          "time": "08:00"
+        }
+      ],
+      "start": "2027-03-04",
+      "end": "2027-03-04",
+      "scheduleKnown": true,
+      "season": "2027",
+      "poster": {
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/09/UP-THE-HAMMERS-XXI.jpg",
+        "sourceUrl": "https://gagarin205.gr/event/up-the-hammers-xxi/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-bdf6a69c83954ab4",
+      "title": "DELTA GOODREM",
+      "venue": "Gagarin 205",
+      "area": "Αθήνα",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/delta-goodrem/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2027-03-18"
+        }
+      ],
+      "start": "2027-03-18",
+      "end": "2027-03-18",
+      "scheduleKnown": true,
+      "season": "2027",
+      "poster": {
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/07/DELTA-GOODREM.jpg",
+        "sourceUrl": "https://gagarin205.gr/event/delta-goodrem/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-a3b8b534a35d158a",
+      "title": "TARJA",
+      "venue": "Gagarin 205",
+      "area": "Αθήνα",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/tarja/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2027-03-19"
+        }
+      ],
+      "start": "2027-03-19",
+      "end": "2027-03-19",
+      "scheduleKnown": true,
+      "season": "2027",
+      "poster": {
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/10/TARIA_Ath.jpg",
+        "sourceUrl": "https://gagarin205.gr/event/tarja/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-88cfbb9f7e8b8258",
+      "title": "IGORRR",
+      "venue": "Gagarin 205",
+      "area": "Αθήνα",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/igorrr/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2027-03-20"
+        }
+      ],
+      "start": "2027-03-20",
+      "end": "2027-03-20",
+      "scheduleKnown": true,
+      "season": "2027",
+      "poster": {
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/10/Igorrr_ath.jpg",
+        "sourceUrl": "https://gagarin205.gr/event/igorrr/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-76508aff7a397009",
+      "title": "MOONSPELL +IOTUNN +TODOMAL",
+      "venue": "Gagarin 205",
+      "area": "Αθήνα",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/moonspell-iotunn-todomal/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2027-03-31"
+        }
+      ],
+      "start": "2027-03-31",
+      "end": "2027-03-31",
+      "scheduleKnown": true,
+      "season": "2027",
+      "poster": {
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/11/MoonspellIotunnTodomal.jpg",
+        "sourceUrl": "https://gagarin205.gr/event/moonspell-iotunn-todomal/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-2491abd15d7815a1",
+      "title": "FLORENCE ROAD",
+      "venue": "Gagarin 205",
+      "area": "Αθήνα",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/florence-road/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2027-04-02"
+        }
+      ],
+      "start": "2027-04-02",
+      "end": "2027-04-02",
+      "scheduleKnown": true,
+      "season": "2027",
+      "poster": {
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/11/FLORENCE-ROAD.jpg",
+        "sourceUrl": "https://gagarin205.gr/event/florence-road/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-3c432bc8cf5caf07",
+      "title": "AS I LAY DYING",
+      "venue": "Gagarin 205",
+      "area": "Αθήνα",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/as-i-lay-dying-2/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2027-05-07"
+        }
+      ],
+      "start": "2027-05-07",
+      "end": "2027-05-07",
+      "scheduleKnown": true,
+      "season": "2027",
+      "poster": {
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/11/AS-I-LAY-DYING.jpg",
+        "sourceUrl": "https://gagarin205.gr/event/as-i-lay-dying-2/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-8438c9f8f10e8cbc",
+      "title": "VED BUENS ENDE",
+      "venue": "Gagarin 205",
+      "area": "Αθήνα",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/ved-buens-ende/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2027-05-21"
+        }
+      ],
+      "start": "2027-05-21",
+      "end": "2027-05-21",
+      "scheduleKnown": true,
+      "season": "2027",
+      "poster": {
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/12/Ved-Buens-Ende.jpg",
+        "sourceUrl": "https://gagarin205.gr/event/ved-buens-ende/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-83d5166a51b2d817",
+      "title": "NEVEMORE",
+      "venue": "Gagarin 205",
+      "area": "Αθήνα",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/nevemore/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/nevemore-day2/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2027-05-24"
+        },
+        {
+          "date": "2027-05-25"
+        }
+      ],
+      "start": "2027-05-24",
+      "end": "2027-05-25",
+      "scheduleKnown": true,
+      "season": "2027",
+      "poster": {
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/09/NEVERMORE.jpg",
+        "sourceUrl": "https://gagarin205.gr/event/nevemore/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-99a686e941e8b467",
+      "title": "KARNIVOOL",
+      "venue": "Gagarin 205",
+      "area": "Αθήνα",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Gagarin 205",
+          "url": "https://gagarin205.gr/event/karnivool/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2027-09-13"
+        }
+      ],
+      "start": "2027-09-13",
+      "end": "2027-09-13",
+      "scheduleKnown": true,
+      "season": "2027",
+      "poster": {
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/11/KARNIVOOL.jpg",
+        "sourceUrl": "https://gagarin205.gr/event/karnivool/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-2426758f5fb5ad5b",
+      "title": "Discharge",
+      "venue": "Fuzz Club",
+      "area": "Ταύρος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Fuzz Club",
+          "url": "https://www.fuzzclub.gr/event/discharge/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-11",
+          "time": "08:00"
+        }
+      ],
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://www.fuzzclub.gr/wp-content/uploads/2026/10/cropped-image-1-3.jpg",
+        "sourceUrl": "https://www.fuzzclub.gr/event/discharge/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-1ec547ed95ad08b5",
+      "title": "PAGAN live at Fuzz Club",
+      "venue": "Fuzz Club",
+      "area": "Ταύρος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Fuzz Club",
+          "url": "https://www.fuzzclub.gr/event/pagan-live-at-fuzz-club/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-18",
+          "time": "08:00"
+        }
+      ],
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://www.fuzzclub.gr/wp-content/uploads/2026/10/cropped-image-1-6-1.jpg",
+        "sourceUrl": "https://www.fuzzclub.gr/event/pagan-live-at-fuzz-club/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-0f78b749bd64c198",
+      "title": "Trashformers – XMAS edition",
+      "venue": "Fuzz Club",
+      "area": "Ταύρος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Fuzz Club",
+          "url": "https://www.fuzzclub.gr/event/trashformers-xmas-edition-2/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        },
+        {
+          "name": "Fuzz Club",
+          "url": "https://www.fuzzclub.gr/event/trashformers-14/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-25",
+          "time": "23:00"
+        },
+        {
+          "date": "2027-02-06",
+          "time": "23:00"
+        }
+      ],
+      "start": "2026-12-25",
+      "end": "2027-02-06",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://www.fuzzclub.gr/wp-content/uploads/2024/04/trash01.jpg",
+        "sourceUrl": "https://www.fuzzclub.gr/event/trashformers-xmas-edition-2/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-7332168cb937dc61",
+      "title": "Laibach",
+      "venue": "Fuzz Club",
+      "area": "Ταύρος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Fuzz Club",
+          "url": "https://www.fuzzclub.gr/event/laibach-2/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2027-02-25",
+          "time": "20:00"
+        }
+      ],
+      "start": "2027-02-25",
+      "end": "2027-02-25",
+      "scheduleKnown": true,
+      "season": "2027",
+      "poster": {
+        "url": "https://www.fuzzclub.gr/wp-content/uploads/2026/10/cropped-image-1-2.jpg",
+        "sourceUrl": "https://www.fuzzclub.gr/event/laibach-2/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-b3b9c2f58018ec56",
+      "title": "ΘΥΓΑΤΕΡΕΣ PROJECT",
+      "venue": "Fuzz Club",
+      "area": "Ταύρος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Fuzz Club",
+          "url": "https://www.fuzzclub.gr/event/thigateres-project/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2027-03-05",
+          "time": "20:00"
+        }
+      ],
+      "start": "2027-03-05",
+      "end": "2027-03-05",
+      "scheduleKnown": true,
+      "season": "2027",
+      "poster": {
+        "url": "https://www.fuzzclub.gr/wp-content/uploads/2026/10/cropped-image-1-6.jpg",
+        "sourceUrl": "https://www.fuzzclub.gr/event/thigateres-project/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-f5bbf0956f6042e9",
+      "title": "Trashformers – Carnival edition",
+      "venue": "Fuzz Club",
+      "area": "Ταύρος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Fuzz Club",
+          "url": "https://www.fuzzclub.gr/event/trashformers-carnival-edition-2/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2027-03-06",
+          "time": "23:00"
+        }
+      ],
+      "start": "2027-03-06",
+      "end": "2027-03-06",
+      "scheduleKnown": true,
+      "season": "2027",
+      "poster": {
+        "url": "https://www.fuzzclub.gr/wp-content/uploads/2026/09/2026-11-07-Trashformers-Teaser-MORE-816.jpg",
+        "sourceUrl": "https://www.fuzzclub.gr/event/trashformers-carnival-edition-2/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-e0393283a1663a13",
+      "title": "CARCASS",
+      "venue": "Fuzz Club",
+      "area": "Ταύρος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Fuzz Club",
+          "url": "https://www.fuzzclub.gr/event/carcass/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2027-03-17",
+          "time": "19:00"
+        }
+      ],
+      "start": "2027-03-17",
+      "end": "2027-03-17",
+      "scheduleKnown": true,
+      "season": "2027",
+      "poster": {
+        "url": "https://www.fuzzclub.gr/wp-content/uploads/2026/11/carcass.jpg",
+        "sourceUrl": "https://www.fuzzclub.gr/event/carcass/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-005f86df891fc2c9",
+      "title": "GAEREA",
+      "venue": "Fuzz Club",
+      "area": "Ταύρος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Fuzz Club",
+          "url": "https://www.fuzzclub.gr/event/gaerea/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2027-04-09",
+          "time": "20:00"
+        }
+      ],
+      "start": "2027-04-09",
+      "end": "2027-04-09",
+      "scheduleKnown": true,
+      "season": "2027",
+      "poster": {
+        "url": "https://www.fuzzclub.gr/wp-content/uploads/2026/12/cropped-image-2.jpg",
+        "sourceUrl": "https://www.fuzzclub.gr/event/gaerea/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-2e36169fc7d70cfa",
+      "title": "Asphyx & Suicidal Angels",
+      "venue": "Fuzz Club",
+      "area": "Ταύρος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Fuzz Club",
+          "url": "https://www.fuzzclub.gr/event/asphyx-suicidal-angels/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2027-04-10",
+          "time": "20:00"
+        }
+      ],
+      "start": "2027-04-10",
+      "end": "2027-04-10",
+      "scheduleKnown": true,
+      "season": "2027",
+      "poster": {
+        "url": "https://www.fuzzclub.gr/wp-content/uploads/2026/11/cropped-image-1-1.jpg",
+        "sourceUrl": "https://www.fuzzclub.gr/event/asphyx-suicidal-angels/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-acac9f1f36850aa8",
+      "title": "INNERWISH + special guests WARDRUM",
+      "venue": "Fuzz Club",
+      "area": "Ταύρος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Fuzz Club",
+          "url": "https://www.fuzzclub.gr/event/innerwish/",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2027-04-24",
+          "time": "20:00"
+        }
+      ],
+      "start": "2027-04-24",
+      "end": "2027-04-24",
+      "scheduleKnown": true,
+      "season": "2027",
+      "poster": {
+        "url": "https://www.fuzzclub.gr/wp-content/uploads/2026/07/IW_1920x1011_FB_EventCover.jpg",
+        "sourceUrl": "https://www.fuzzclub.gr/event/innerwish/",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-65a03a3250476378",
+      "title": "ΣΡΑΤΑΚΗΔΕΣ",
+      "venue": "Σταυρός του Νότου - Club",
+      "area": "Νέος Κόσμος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Σταυρός του Νότου - Club",
+          "url": "https://stn.gr/club/#event_8402",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "time": "22:00"
+        }
+      ],
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://stn.gr/wp-content/uploads/Post-STN-Stratakides.jpg",
+        "sourceUrl": "https://stn.gr/club/#event_8402",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-296ec67605290224",
+      "title": "ΛΕΩΝΙΔΑΣ ΜΠΑΛΑΦΑΣ",
+      "venue": "Σταυρός του Νότου - Club",
+      "area": "Νέος Κόσμος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Σταυρός του Νότου - Club",
+          "url": "https://stn.gr/club/#event_8319",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "time": "22:00"
+        },
+        {
+          "date": "2026-12-12",
+          "time": "22:00"
+        },
+        {
+          "date": "2026-12-19",
+          "time": "22:00"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "22:00"
+        }
+      ],
+      "start": "2026-12-05",
+      "end": "2026-12-26",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://stn.gr/wp-content/uploads/Balafas_50x70cm_v2.jpg",
+        "sourceUrl": "https://stn.gr/club/#event_8319",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-d57be3c526b7bd89",
+      "title": "ΑΛΕΞΑΝΔΡΟΣ ΚΤΙΣΤΑΚΗΣ | ΓΙΑΝΝΗΣ ΜΑΛΑΜΑΣ",
+      "venue": "Σταυρός του Νότου - Club",
+      "area": "Νέος Κόσμος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Σταυρός του Νότου - Club",
+          "url": "https://stn.gr/club/#event_8422",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-07",
+          "time": "21:00"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "21:00"
+        }
+      ],
+      "start": "2026-12-07",
+      "end": "2026-12-21",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://stn.gr/wp-content/uploads/malamasktistakis-26-ΣΤΝ_1080Χ1350.jpg",
+        "sourceUrl": "https://stn.gr/club/#event_8422",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-c6e4da17df77c2e3",
+      "title": "ΠΑΝΤΕΛΗΣ ΚΑΛΑΜΑΚΗΣ",
+      "venue": "Σταυρός του Νότου - Club",
+      "area": "Νέος Κόσμος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Σταυρός του Νότου - Club",
+          "url": "https://stn.gr/club/#event_8411",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-09",
+          "time": "21:00"
+        }
+      ],
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://stn.gr/wp-content/uploads/pantelis.png",
+        "sourceUrl": "https://stn.gr/club/#event_8411",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-790d1f0628551352",
+      "title": "ΔΗΜΗΤΡΗΣ ΖΕΡΒΟΥΔΑΚΗΣ",
+      "venue": "Σταυρός του Νότου - Club",
+      "area": "Νέος Κόσμος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Σταυρός του Νότου - Club",
+          "url": "https://stn.gr/club/#event_8187",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-11",
+          "time": "21:30"
+        }
+      ],
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://stn.gr/wp-content/uploads/Dimitris-Zervoudakis-concert-poster-December-11.png",
+        "sourceUrl": "https://stn.gr/club/#event_8187",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-528a782dfa5dec65",
+      "title": "ΣΤΕΛΙΟΣ ΚΟΤΙΔΗΣ & ΔΗΜΗΤΡΑ ΜΩΡΑΪΤΗ",
+      "venue": "Σταυρός του Νότου - Club",
+      "area": "Νέος Κόσμος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Σταυρός του Νότου - Club",
+          "url": "https://stn.gr/club/#event_8472",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-17",
+          "time": "21:00"
+        }
+      ],
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://stn.gr/wp-content/uploads/kotidismoraiti-web-newdate_post.jpg",
+        "sourceUrl": "https://stn.gr/club/#event_8472",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-8e4c77f8c44d17a6",
+      "title": "ΓΙΩΡΓΟΣ ΝΙΚΗΦΟΡΟΥ ΖΕΡΒΑΚΗΣ",
+      "venue": "Σταυρός του Νότου - Club",
+      "area": "Νέος Κόσμος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Σταυρός του Νότου - Club",
+          "url": "https://stn.gr/club/#event_8231",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-18",
+          "time": "21:30"
+        }
+      ],
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://stn.gr/wp-content/uploads/Greek-portrait-concert-poster-with-December-date.png",
+        "sourceUrl": "https://stn.gr/club/#event_8231",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-14455e8bf8f3b9c9",
+      "title": "ΝΙΚΟΣ ΧΡΙΣΤΟΠΟΥΛΟΣ & POLITE BLUE",
+      "venue": "Σταυρός του Νότου - Club",
+      "area": "Νέος Κόσμος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Σταυρός του Νότου - Club",
+          "url": "https://stn.gr/club/#event_8476",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-23",
+          "time": "21:00"
+        }
+      ],
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://stn.gr/wp-content/uploads/MORE-SHARE-500-x-500.jpg",
+        "sourceUrl": "https://stn.gr/club/#event_8476",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-1960c2f6fe526053",
+      "title": "ΓΙΩΡΓΟΣ ΠΑΠΑΓΕΩΡΓΙΟΥ ΚΑΙ ΟΙ POLKAR",
+      "venue": "Σταυρός του Νότου - Club",
+      "area": "Νέος Κόσμος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Σταυρός του Νότου - Club",
+          "url": "https://stn.gr/club/#event_8369",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-24",
+          "time": "21:30"
+        }
+      ],
+      "start": "2026-12-24",
+      "end": "2026-12-24",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://stn.gr/wp-content/uploads/POLKAR_INSTA_1080x1350.jpg",
+        "sourceUrl": "https://stn.gr/club/#event_8369",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-68e192c16752efd4",
+      "title": "ΠΑΛΚΟ",
+      "venue": "Σταυρός του Νότου - Club",
+      "area": "Νέος Κόσμος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Σταυρός του Νότου - Club",
+          "url": "https://stn.gr/club/#event_8428",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-25",
+          "time": "21:30"
+        }
+      ],
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://stn.gr/wp-content/uploads/Πάλκο_A4_Christmas_26.jpg",
+        "sourceUrl": "https://stn.gr/club/#event_8428",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-71e1659e5098ffa9",
+      "title": "DALKANCE",
+      "venue": "Σταυρός του Νότου - Club",
+      "area": "Νέος Κόσμος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Σταυρός του Νότου - Club",
+          "url": "https://stn.gr/club/#event_8385",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-29",
+          "time": "20:30"
+        }
+      ],
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://stn.gr/wp-content/uploads/DALKANCE_2026_1080x1350-1.jpg",
+        "sourceUrl": "https://stn.gr/club/#event_8385",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-b078b452426df577",
+      "title": "ΓΙΑΝΝΗΣ ΚΟΤΣΙΡΑΣ 30 Χρόνια",
+      "venue": "Σταυρός του Νότου - Κεντρική Σκηνή",
+      "area": "Νέος Κόσμος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Σταυρός του Νότου - Κεντρική Σκηνή",
+          "url": "https://stn.gr/main/#event_8288",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "time": "21:00"
+        },
+        {
+          "date": "2026-12-06",
+          "time": "20:00"
+        },
+        {
+          "date": "2026-12-12",
+          "time": "21:00"
+        },
+        {
+          "date": "2026-12-13",
+          "time": "20:00"
+        },
+        {
+          "date": "2026-12-19",
+          "time": "21:00"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "20:00"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "21:00"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "20:00"
+        }
+      ],
+      "start": "2026-12-05",
+      "end": "2026-12-27",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://stn.gr/wp-content/uploads/Kotsiras-ΣΤΝ-Χειμώνας-2026-post.jpg",
+        "sourceUrl": "https://stn.gr/main/#event_8288",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-f48373181a674202",
+      "title": "ΑΠΟΣΤΟΛΗΣ ΜΠΑΡΜΠΑΓΙΑΝΝΗΣ Τσολιάς εν δε Τσόλια Μπαντ «Μπουρδόλοτζι»",
+      "venue": "Σταυρός του Νότου - Κεντρική Σκηνή",
+      "area": "Νέος Κόσμος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Σταυρός του Νότου - Κεντρική Σκηνή",
+          "url": "https://stn.gr/main/#event_8261",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-09",
+          "time": "20:30"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "20:30"
+        }
+      ],
+      "start": "2026-12-09",
+      "end": "2026-12-23",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://stn.gr/wp-content/uploads/unnamed-12.jpg",
+        "sourceUrl": "https://stn.gr/main/#event_8261",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-688081d870ed4e57",
+      "title": "PAPAZÓ «ΧΩΡΙΣ ΦΤΕΡΑ»",
+      "venue": "Σταυρός του Νότου - Plus",
+      "area": "Νέος Κόσμος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Σταυρός του Νότου - Plus",
+          "url": "https://stn.gr/plus/#event_8390",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-07",
+          "time": "20:30"
+        }
+      ],
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://stn.gr/wp-content/uploads/1.jpg",
+        "sourceUrl": "https://stn.gr/plus/#event_8390",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-958ee864d2bd7bcf",
+      "title": "ΚΑΛΟΓΕΡΑΚΙΑ",
+      "venue": "Σταυρός του Νότου - Plus",
+      "area": "Νέος Κόσμος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Σταυρός του Νότου - Plus",
+          "url": "https://stn.gr/plus/#event_8433",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-10",
+          "time": "21:00"
+        }
+      ],
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://stn.gr/wp-content/uploads/post1080x1350a.jpg",
+        "sourceUrl": "https://stn.gr/plus/#event_8433",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-1e45a385c452dc34",
+      "title": "ΑΝ ΑΚΟΥΣΕΙΣ ΤΑ ΠΑΙΔΙΑ",
+      "venue": "Σταυρός του Νότου - Plus",
+      "area": "Νέος Κόσμος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Σταυρός του Νότου - Plus",
+          "url": "https://stn.gr/plus/#event_8404",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-13",
+          "time": "00:00"
+        }
+      ],
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://stn.gr/wp-content/uploads/Α3.jpg",
+        "sourceUrl": "https://stn.gr/plus/#event_8404",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-ac7e28c800d4d0b6",
+      "title": "ΜΠΑΜΠΗΣ ΤΖΑΝΙΔΑΚΗΣ",
+      "venue": "Σταυρός του Νότου - Plus",
+      "area": "Νέος Κόσμος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Σταυρός του Νότου - Plus",
+          "url": "https://stn.gr/plus/#event_8327",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-13",
+          "time": "21:00"
+        }
+      ],
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://stn.gr/wp-content/uploads/50x70Poster.jpg",
+        "sourceUrl": "https://stn.gr/plus/#event_8327",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-356936c994add35d",
+      "title": "ΧΡΗΣΤΟΣ ΘΗΒΑΙΟΣ",
+      "venue": "Σταυρός του Νότου - Plus",
+      "area": "Νέος Κόσμος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Σταυρός του Νότου - Plus",
+          "url": "https://stn.gr/plus/#event_8166",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-16",
+          "time": "20:30"
+        },
+        {
+          "date": "2026-12-17",
+          "time": "21:00"
+        }
+      ],
+      "start": "2026-12-16",
+      "end": "2026-12-17",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://stn.gr/wp-content/uploads/THIVAIOS.jpg",
+        "sourceUrl": "https://stn.gr/plus/#event_8166",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-1aed90e559d09a23",
+      "title": "ΜΟΥΣΙΚΟΘΕΑΤΡΙΚΗ ΠΑΡΑΣΤΑΣΗ ΤΗΣ ΡΙΤΑΣ ΑΝΤΩΝΟΠΟΥΛΟΥ",
+      "venue": "Σταυρός του Νότου - Plus",
+      "area": "Νέος Κόσμος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Σταυρός του Νότου - Plus",
+          "url": "https://stn.gr/plus/#event_8192",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-20",
+          "time": "20:00"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "20:00"
+        }
+      ],
+      "start": "2026-12-20",
+      "end": "2026-12-27",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://stn.gr/wp-content/uploads/webPOSTER-1.jpg",
+        "sourceUrl": "https://stn.gr/plus/#event_8192",
+        "authority": "official",
+        "kind": "poster"
+      }
+    },
+    {
+      "id": "venue-ba4225ab19d4ea64",
+      "title": "ΓΙΑΓΚΙΝΗΔΕΣ",
+      "venue": "Σταυρός του Νότου - Plus",
+      "area": "Νέος Κόσμος",
+      "address": "",
+      "category": "concert",
+      "genre": "Live μουσική",
+      "cast": [],
+      "reviews": [],
+      "sources": [
+        {
+          "name": "Σταυρός του Νότου - Plus",
+          "url": "https://stn.gr/plus/#event_8438",
+          "kind": "official",
+          "lastCheckedAt": "2026-12-04T10:33:14.850Z"
+        }
+      ],
+      "description": "",
+      "dates": [
+        {
+          "date": "2026-12-24",
+          "time": "21:00"
+        }
+      ],
+      "start": "2026-12-24",
+      "end": "2026-12-24",
+      "scheduleKnown": true,
+      "season": "2026",
+      "poster": {
+        "url": "https://stn.gr/wp-content/uploads/Giagkinides_1080x1350_Post_Xmas.jpg",
+        "sourceUrl": "https://stn.gr/plus/#event_8438",
+        "authority": "official",
+        "kind": "poster"
+      }
     }
   ],
   "coverage": {
