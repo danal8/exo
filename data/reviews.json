@@ -168,6 +168,18 @@
     ],
     "theofilos-lazaridou-mini131-2026": [
       {
+        "author": "Τόνια Τσαμούρη",
+        "publishedAt": "2026-12-05",
+        "url": "https://www.athinorama.gr/theatre/theatre-reviews/3081878/theofilos-sold-tou-samson-raka/",
+        "source": "athinorama.gr",
+        "summary": "Η Όλια Λαζαρίδου έστησε μια παράσταση για τον ζωγράφο Θεόφιλο που θυμίζει γλυκιά ανάμνηση.…",
+        "score": 4,
+        "scale": 5,
+        "id": "review-2ca919fd1d722134",
+        "type": "editorial",
+        "checkedAt": "2026-12-05T08:24:26.931Z"
+      },
+      {
         "author": "Γρηγόρη Ιωαννίδη",
         "publishedAt": "2026-11-09",
         "url": "https://greektheatrecritics.gr/kritikes/theofilos-sold-tou-samson-raka-se-skinothesia-olias-lazaridou-sto-mini-peiraios-131/",
@@ -345,5 +357,5 @@
       }
     ]
   },
-  "checkedAt": "2026-12-04T21:10:51.242Z"
+  "checkedAt": "2026-12-05T08:24:26.931Z"
 }
