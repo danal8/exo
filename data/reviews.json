@@ -355,7 +355,21 @@
         "type": "editorial",
         "checkedAt": "2026-12-01T03:07:45.752Z"
       }
+    ],
+    "ath-10091254": [
+      {
+        "author": "Τόνια Τσαμούρη",
+        "publishedAt": "2026-12-08",
+        "url": "https://www.athinorama.gr/theatre/theatre-reviews/3082184/theatre-theatre-reviews-makmpeth-tou-william-shakespeare/",
+        "source": "athinorama.gr",
+        "summary": "Η Κατερίνα Ευαγγελάτου έκανε μια συνεπή, σκηνικά ενδιαφέρουσα και μεστή ανάγνωση του σαιξπηρικού έργου και το αποτέλεσμα την αντάμειψε απόλυτα.…",
+        "score": 4.5,
+        "scale": 5,
+        "id": "review-fa866de904f1c609",
+        "type": "editorial",
+        "checkedAt": "2026-12-08T19:01:29.346Z"
+      }
     ]
   },
-  "checkedAt": "2026-12-08T02:32:56.645Z"
+  "checkedAt": "2026-12-08T19:01:29.346Z"
 }
