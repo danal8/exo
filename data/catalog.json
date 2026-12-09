@@ -342,8 +342,8 @@
       "audienceCheckedAt": "2026-10-26",
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/ioulietta_i-10091817/#UserRreviews",
       "poster": {
-        "url": "https://www.athinorama.gr/lmnts/events/theatre/10091817/list.jpg",
-        "sourceUrl": "https://www.athinorama.gr/theatre/performance/ioulietta_i-10091817/",
+        "url": "https://www.monopoli.gr/wp-content/uploads/2026/09/ioulietta-i-me-ti-thalassini-vostantzoglou-sto-theatro-mets.jpg",
+        "sourceUrl": "https://www.monopoli.gr/2026/09/10/showtimes/theatre/985799/ioulietta-i-i-saikspiriki-iroida-allios-se-enan-monologo-sto-theatro-mets/",
         "authority": "publisher",
         "kind": "production-photo"
       },
@@ -2576,11 +2576,11 @@
         "checkedAt": "2026-12-09T11:34:12.952Z"
       },
       "poster": {
-        "url": "https://www.more.com/getattachment/D8A980F6-404B-4A6E-877B-B551872F24BD/evg_sophiamanousake-erakleio_1644_5567.png?width=300",
+        "url": "https://www.more.com/site/images/blank.png",
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-05T13:49:48.363Z"
+        "checkedAt": "2026-12-09T18:30:30.329Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-09T11:34:12.952Z",
@@ -13465,7 +13465,7 @@
       "reviews": [],
       "sourceProductionId": "10091886",
       "poster": {
-        "url": "https://www.athinorama.gr/lmnts/events/theatre/10091886/list.jpg",
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/b0/b0573c4c9ce023d8f9bc36c91f9e87fc_received_1297220468424679.jpeg?quality=81&404=default&v=4",
         "sourceUrl": "https://www.athinorama.gr/theatre/performance/kuanopogonas-10091886/",
         "authority": "publisher",
         "kind": "production-photo"
@@ -13798,7 +13798,7 @@
       "reviews": [],
       "sourceProductionId": "10091922",
       "poster": {
-        "url": "https://www.athinorama.gr/lmnts/events/theatre/10091922/list.jpg",
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/90/90878ba5ecf8a1e0ee66b8c8e28ebc27_%CE%9B%CE%B1%CF%87%CF%84%CE%AC%CF%81%CE%B1%20%CE%B3%CE%B9%CE%B1%20%CE%BA%CE%B5%CF%81%CE%AC%CF%83%CE%B9%CE%B1%20(1).jpg?quality=81&404=default&v=4",
         "sourceUrl": "https://www.athinorama.gr/theatre/performance/laxtara_gia_kerasia-10091922/",
         "authority": "publisher",
         "kind": "production-photo"
@@ -15511,7 +15511,7 @@
       "reviews": [],
       "sourceProductionId": "10091904",
       "poster": {
-        "url": "https://www.athinorama.gr/lmnts/events/theatre/10091904/list.jpg",
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/b0/b09345d884225b46262af34b0617d43d_Mexri-Kathe-Avrio-2.jpeg?quality=81&404=default&v=4",
         "sourceUrl": "https://www.athinorama.gr/theatre/performance/mexri_kathe_aurio-10091904/",
         "authority": "publisher",
         "kind": "production-photo"
@@ -18837,8 +18837,8 @@
       "reviews": [],
       "sourceProductionId": "10091787",
       "poster": {
-        "url": "https://www.athinorama.gr/lmnts/events/theatre/10090736/list.jpg",
-        "sourceUrl": "https://www.athinorama.gr/theatre/performance/o_pinakas-10090736/",
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/e2/e284808820e52c72e43f8cea17da3b37_%CE%9F%20%CE%A0%CE%99%CE%9D%CE%91%CE%9A%CE%91%CE%A3%20site1920%CE%A71080-2.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/o_pinakas-10091787/",
         "authority": "publisher",
         "kind": "production-photo"
       },
@@ -30378,10 +30378,11 @@
       "ticketUrl": "https://tickets.public.gr/gr-el/tickets/music/nightkill/secular-upheaval/vicious-void-sto-ilion-plus/?evId=937900",
       "reviews": [],
       "poster": {
-        "url": "https://tickets.public.gr/getattachment/4513c1c7-ff49-40b2-86a7-c9ec5b555445/play_image.png",
-        "sourceUrl": "https://tickets.public.gr/gr-el/venues/ilion-plus/",
+        "url": "https://www.more.com/getattachment/4513C1C7-FF49-40B2-86A7-C9EC5B555445/evg_nightkill/secularupheaval_0818_5031.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "authority": "ticket",
         "kind": "poster",
-        "authority": "ticket"
+        "checkedAt": "2026-12-09T18:30:30.329Z"
       },
       "start": "2027-01-02",
       "end": "2027-01-02"
@@ -30416,10 +30417,11 @@
       "ticketUrl": "https://tickets.public.gr/gr-el/tickets/music/mpez-epoxes-retro-ilion-plus/?evId=958595",
       "reviews": [],
       "poster": {
-        "url": "https://tickets.public.gr/getattachment/0ed45af8-6cbf-47dd-bcb5-28fe566e2f06/play_image.png",
-        "sourceUrl": "https://tickets.public.gr/gr-el/venues/ilion-plus/",
+        "url": "https://www.more.com/getattachment/0ED45AF8-6CBF-47DD-BCB5-28FE566E2F06/evg_mpezepokhesretroilionplus_2133_5031.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "authority": "ticket",
         "kind": "poster",
-        "authority": "ticket"
+        "checkedAt": "2026-12-09T18:30:30.329Z"
       },
       "start": "2027-01-03",
       "end": "2027-01-03"
@@ -30454,10 +30456,11 @@
       "ticketUrl": "https://tickets.public.gr/gr-el/tickets/music/david-shaw-and-the-beat-live/?evId=923977",
       "reviews": [],
       "poster": {
-        "url": "https://tickets.public.gr/getattachment/5e3b070f-4d79-4690-9a8d-3c3e5cf30e57/play_image.png",
-        "sourceUrl": "https://tickets.public.gr/gr-el/venues/ilion-plus/",
+        "url": "https://www.more.com/getattachment/5E3B070F-4D79-4690-9A8D-3C3E5CF30E57/evg_davidshawandthebeatlive_2044_4970.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "authority": "ticket",
         "kind": "poster",
-        "authority": "ticket"
+        "checkedAt": "2026-12-09T18:30:30.329Z"
       },
       "start": "2027-01-15",
       "end": "2027-01-15"
@@ -31756,7 +31759,7 @@
       "cast": [
         "Organization"
       ],
-      "description": "<p>O Mareux έρχεται στην Αθήνα για το πρώτο του show στη χώρα μας, την Τρίτη 3 Νοεμβρίου, στο Floyd Live Music Venue. Ο Αμερικανός, ιρανικής καταγωγής, Aryan Ashtiani ηγείται του νέου darkwave και synth-pop κύματος [&hellip;]</p>\\n",
+      "description": "Ο Αμερικανός, ιρανικής καταγωγής, Aryan Ashtiani ηγείται του νέου darkwave και synth-pop κύματος που αναζωπύρωσε το ενδιαφέρον μιας νέας γενιάς ακροατών, εισχωρώντας παράλληλα σε κοινά πολύ διαφορετικών μουσικών ειδών.",
       "season": "2026–2027",
       "start": "2026-11-03",
       "end": "2026-11-03",
@@ -31804,10 +31807,10 @@
       ],
       "reviews": [],
       "descriptionSource": {
-        "url": "https://www.floyd.gr/event/mareux/",
         "kind": "source-excerpt",
-        "authority": "official",
-        "checkedAt": "2026-12-09T11:34:12.952Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/mareux-11000013/",
+        "checkedAt": "2026-12-09T18:26:06.964Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-09T11:34:12.952Z",
@@ -33395,7 +33398,7 @@
       "cast": [
         "Organization"
       ],
-      "description": "<p>DA TI ΠΑΡΑΣΚΕΥΗ 30 ΟΚΤΩΒΡΙΟΥ 2026 FUZZ CLUB «Ο DA TI για πρώτη φορά live στην Ελλάδα!» Ο DA TI, ο ανερχόμενος pop καλλιτέχνης πίσω από το viral hit “Take [&hellip;]</p>\\n",
+      "description": "Ο ανερχόμενος pop καλλιτέχνης DA TI, που ξεχώρισε μέσα από το viral hit \"Take Me There\", έρχεται για πρώτη φορά στην Ελλάδα.",
       "season": "2026–2027",
       "start": "2026-10-30",
       "end": "2026-10-30",
@@ -33454,10 +33457,10 @@
       ],
       "reviews": [],
       "descriptionSource": {
-        "url": "https://www.fuzzclub.gr/event/da-ti/",
         "kind": "source-excerpt",
-        "authority": "official",
-        "checkedAt": "2026-12-09T11:34:12.952Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/da_ti-11000091/",
+        "checkedAt": "2026-12-09T18:26:06.964Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-09T11:34:12.952Z",
@@ -35893,7 +35896,7 @@
       "cast": [
         "Organization"
       ],
-      "description": "<p>ΕΙΣΙΤΗΡΙA   The Jazz Side of Mimis Plessas -  Georgios Tsolis Quartet Ερμηνεύουν η Εύη Σιαμαντά & ο Σπύρος Κλείσσας Συμμετέχει η Ελένη Πέτα Καλεσμένη...</p>\\n",
+      "description": "Ο πιανίστας και συνθέτης Γιώργος Τσώλης, με το κουαρτέτο του, συναντά τους Εύη Σιαμαντά, Σπύρο Κλείσσα και Ελένη Πέτα, ενώ στη σκηνή θα βρεθούν ως καλεσμένοι ο Βασίλης Λέκκας, ο Τάσης Χριστογιαννόπουλος και η Ανδριάνα Μπάμπαλη. Αγαπημένα τραγούδια του σπουδαίου συνθέτη, από το «Ένας ουρανός μ’ αστέρια» μέχρι το «Θα πιω απόψε το φεγγάρι», επιστρέφουν μέσα από νέες ενορχηστρώσεις που συνδέουν την ελληνική jazz παράδοση με το σήμερα.",
       "season": "2026–2027",
       "start": "2027-01-08",
       "end": "2027-01-11",
@@ -35953,10 +35956,10 @@
       ],
       "reviews": [],
       "descriptionSource": {
-        "url": "https://www.halfnote.gr/event/the-jazz-side-of-mimis-plessas-georgios-tsolis-quartet/2027-01-11/",
         "kind": "source-excerpt",
-        "authority": "official",
-        "checkedAt": "2026-12-09T11:34:12.952Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/the_jazz_side_of_mimis_plessas_-_georgios_tsolis_quartet-11000179/",
+        "checkedAt": "2026-12-09T18:26:06.964Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-09T11:34:12.952Z",
@@ -37283,7 +37286,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/chelsea-wolfe2026/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-07T16:22:59.768Z"
+        "checkedAt": "2026-12-09T18:30:30.329Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -37339,7 +37342,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/1000mods-12-2026",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-06T14:02:16.294Z"
+        "checkedAt": "2026-12-09T18:30:30.329Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -37451,7 +37454,7 @@
         "sourceUrl": "https://www.more.com/gr-el/standupcomedy/dylan-moran-looking-for-trouble-in-athens/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-05T13:49:48.363Z"
+        "checkedAt": "2026-12-09T18:30:30.329Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -39239,7 +39242,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/eagle-eye-cherry-live-in-greece/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-08T16:01:06.138Z"
+        "checkedAt": "2026-12-09T18:30:30.329Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -40073,7 +40076,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/dio-miden-dio-miden-floyd/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-07T16:22:59.768Z"
+        "checkedAt": "2026-12-09T18:30:30.329Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -42761,7 +42764,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/villagers-of-ioannina-city/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-08T16:01:06.138Z"
+        "checkedAt": "2026-12-09T18:30:30.329Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -46014,7 +46017,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/skiadareses-fuzz-club/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-07T16:22:59.768Z"
+        "checkedAt": "2026-12-09T18:30:30.329Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -46374,7 +46377,7 @@
           "lastCheckedAt": "2026-12-09T11:34:12.952Z"
         }
       ],
-      "description": "<p>ΕΙΣΙΤΗΡΙA   Ο Έλληνας πιανίστας και συνθέτης Andronikos, με έδρα τη Βαρκελώνη, παρουσιάζει το πρώτο προσωπικό του album «Short Stories» στη σκηνή του Half Note...</p>\\n",
+      "description": "Μαζί με το κουαρτέτο του, μεταφέρει στην Αθήνα μικρές μουσικές ιστορίες που συνδέουν τη σύγχρονη jazz με το blues, το rock και την κλασική μουσική.",
       "dates": [
         {
           "date": "2026-12-07",
@@ -46394,10 +46397,10 @@
         "checkedAt": "2026-12-07T16:22:59.768Z"
       },
       "descriptionSource": {
-        "url": "https://www.halfnote.gr/event/andronikos-quartet-short-stories/",
         "kind": "source-excerpt",
-        "authority": "official",
-        "checkedAt": "2026-12-09T11:34:12.952Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/andronikos_quartet_short_stories-11000670/",
+        "checkedAt": "2026-12-09T18:26:06.964Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -46468,7 +46471,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/mirela-paxou-adam-tsarouxis-kai-auta-ta-xristougenna-mazi-sou/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-06T14:02:16.294Z"
+        "checkedAt": "2026-12-09T18:30:30.329Z"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/mirela-pachou-adam-tsarouchis/2026-12-16/",
@@ -52066,10 +52069,11 @@
       "end": "2026-12-14",
       "season": "2026",
       "poster": {
-        "url": "https://tickets.public.gr/getattachment/6df97ec2-54c0-41b2-a734-e3f496c1e608/play_image.png",
-        "sourceUrl": "https://tickets.public.gr/gr-el/venues/gazarte/",
+        "url": "https://www.more.com/getattachment/6df97ec2-54c0-41b2-a734-e3f496c1e608",
+        "sourceUrl": "https://www.more.com/gr-el/music/alkistis-protopsalti-nikos-portokaloglou/",
         "authority": "ticket",
-        "kind": "production-photo"
+        "kind": "poster",
+        "checkedAt": "2026-12-09T18:30:30.329Z"
       },
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/alkistis-protopsalti-nikos-portokaloglou/",
       "scheduleKnown": true,
@@ -55566,7 +55570,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-08T16:01:06.138Z"
+        "checkedAt": "2026-12-09T18:30:30.329Z"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/kassandra-charalampi-quintet/2026-12-13/",
@@ -56169,10 +56173,11 @@
       "scheduleKnown": true,
       "season": "2026",
       "poster": {
-        "url": "https://www.halfnote.gr/wp-content/uploads/2026/12/gilad-816x465-1.png",
-        "sourceUrl": "https://www.halfnote.gr/event/gilad-atzmon-potamos/",
-        "authority": "official",
-        "kind": "poster"
+        "url": "https://www.more.com/getattachment/D514E62B-EF6E-40E5-A4C4-DD035042E3DE/evg_giladatzmonpotamos_1113_899.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "authority": "ticket",
+        "kind": "poster",
+        "checkedAt": "2026-12-09T18:30:30.329Z"
       }
     },
     {
