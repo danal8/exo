@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T19:01:29.346Z",
+  "checkedAt": "2026-12-09T11:57:16.975Z",
   "sources": [
     {
       "url": "https://greektheatrecritics.gr/reviews-filtered/",
@@ -15,15 +15,7 @@
     }
   ],
   "articlesChecked": 47,
-  "added": [
-    {
-      "id": "ath-10091254",
-      "title": "Μακμπέθ",
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3082184/theatre-theatre-reviews-makmpeth-tou-william-shakespeare/",
-      "author": "Τόνια Τσαμούρη",
-      "publishedAt": "2026-12-08"
-    }
-  ],
+  "added": [],
   "updated": [],
   "candidates": [
     {
@@ -37,13 +29,18 @@
       "reason": "production-not-confirmed"
     },
     {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3076096/3076096-troades/",
+      "title": "Τρωάδες",
+      "reason": "production-not-confirmed"
+    },
+    {
       "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075869/3075869-alkistis/",
       "title": "Άλκηστις",
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075151/3075151-bakxes/",
-      "title": "Βάκχες",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075539/3075539-o-alekos-bgike-ap-ton-paradeiso/",
+      "title": "Ο Αλέκος βγήκε απ' τον παράδεισο",
       "reason": "production-not-confirmed"
     },
     {
@@ -57,13 +54,23 @@
       "reason": "production-not-confirmed"
     },
     {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3065203/3065203-ai-gumnistai/",
+      "title": "Αι γυμνισταί",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3074433/3074433-ekabi---sti-skia-tis-politeias/",
+      "title": "Εκάβη - Στη σκιά της Πολιτείας",
+      "reason": "production-not-confirmed"
+    },
+    {
       "url": "https://www.athinorama.gr/theatre/theatre-reviews/3073261/3073261-i-epitheorisi---ego-tha-sas-ta-po/",
       "title": "Η επιθεώρηση - Εγώ θα σας τα πω!",
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075539/3075539-o-alekos-bgike-ap-ton-paradeiso/",
-      "title": "Ο Αλέκος βγήκε απ' τον παράδεισο",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075151/3075151-bakxes/",
+      "title": "Βάκχες",
       "reason": "production-not-confirmed"
     },
     {
@@ -77,18 +84,18 @@
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3074433/3074433-ekabi---sti-skia-tis-politeias/",
-      "title": "Εκάβη - Στη σκιά της Πολιτείας",
+      "url": "https://greektheatrecritics.gr/kritikes/o-makmpeth-tairiazei-stin-katerina-eyaggelatoy/",
+      "title": "Ο «Μακμπέθ» ταιριάζει στην Κατερίνα Ευαγγελάτου",
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3076096/3076096-troades/",
-      "title": "Τρωάδες",
+      "url": "https://greektheatrecritics.gr/kritikes/enas-makmpeth-poy-anadeiknyei-poiitika-ton-iliggo-toy-tragikoy/",
+      "title": "Ενας Μακμπέθ που αναδεικνύει ποιητικά τον ίλιγγο του τραγικού",
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3065203/3065203-ai-gumnistai/",
-      "title": "Αι γυμνισταί",
+      "url": "https://greektheatrecritics.gr/kritikes/thaymastos-kainoyrios-kosmos-toy-xaxlei-se-skinothesia-aikaterinis-papageorgioy/",
+      "title": "«Θαυμαστός Καινούριος Κόσμος» του Χάξλεϊ σε σκηνοθεσία Αικατερίνης Παπαγεωργίου",
       "reason": "production-not-confirmed"
     },
     {
@@ -449,6 +456,21 @@
     {
       "url": "https://greektheatrecritics.gr/kritikes/eidame-tin-parastasi-i-mana-mou-me-petaxe-sti-thalassa/",
       "title": "Είδαμε την παράσταση «Η μάνα μου με πέταξε στη θάλασσα»",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/o-makmpeth-tairiazei-stin-katerina-eyaggelatoy/",
+      "title": "Ο «Μακμπέθ» ταιριάζει στην Κατερίνα Ευαγγελάτου",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/enas-makmpeth-poy-anadeiknyei-poiitika-ton-iliggo-toy-tragikoy/",
+      "title": "Ενας Μακμπέθ που αναδεικνύει ποιητικά τον ίλιγγο του τραγικού",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/thaymastos-kainoyrios-kosmos-toy-xaxlei-se-skinothesia-aikaterinis-papageorgioy/",
+      "title": "«Θαυμαστός Καινούριος Κόσμος» του Χάξλεϊ σε σκηνοθεσία Αικατερίνης Παπαγεωργίου",
       "reason": "production-not-confirmed"
     },
     {
