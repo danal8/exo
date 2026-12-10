@@ -342,8 +342,8 @@
       "audienceCheckedAt": "2026-10-26",
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/ioulietta_i-10091817/#UserRreviews",
       "poster": {
-        "url": "https://www.athinorama.gr/lmnts/events/theatre/10091817/list.jpg",
-        "sourceUrl": "https://www.athinorama.gr/theatre/performance/ioulietta_i-10091817/",
+        "url": "https://www.monopoli.gr/wp-content/uploads/2026/09/ioulietta-i-me-ti-thalassini-vostantzoglou-sto-theatro-mets.jpg",
+        "sourceUrl": "https://www.monopoli.gr/2026/09/10/showtimes/theatre/985799/ioulietta-i-i-saikspiriki-iroida-allios-se-enan-monologo-sto-theatro-mets/",
         "authority": "publisher",
         "kind": "production-photo"
       },
@@ -18837,8 +18837,8 @@
       "reviews": [],
       "sourceProductionId": "10091787",
       "poster": {
-        "url": "https://www.athinorama.gr/lmnts/events/theatre/10090736/list.jpg",
-        "sourceUrl": "https://www.athinorama.gr/theatre/performance/o_pinakas-10090736/",
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/e2/e284808820e52c72e43f8cea17da3b37_%CE%9F%20%CE%A0%CE%99%CE%9D%CE%91%CE%9A%CE%91%CE%A3%20site1920%CE%A71080-2.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/o_pinakas-10091787/",
         "authority": "publisher",
         "kind": "production-photo"
       },
@@ -31794,7 +31794,7 @@
       "cast": [
         "Organization"
       ],
-      "description": "<p>O Mareux έρχεται στην Αθήνα για το πρώτο του show στη χώρα μας, την Τρίτη 3 Νοεμβρίου, στο Floyd Live Music Venue. Ο Αμερικανός, ιρανικής καταγωγής, Aryan Ashtiani ηγείται του νέου darkwave και synth-pop κύματος [&hellip;]</p>\\n",
+      "description": "Ο Αμερικανός, ιρανικής καταγωγής, Aryan Ashtiani ηγείται του νέου darkwave και synth-pop κύματος που αναζωπύρωσε το ενδιαφέρον μιας νέας γενιάς ακροατών, εισχωρώντας παράλληλα σε κοινά πολύ διαφορετικών μουσικών ειδών.",
       "season": "2026–2027",
       "start": "2026-11-03",
       "end": "2026-11-03",
@@ -31842,10 +31842,10 @@
       ],
       "reviews": [],
       "descriptionSource": {
-        "url": "https://www.floyd.gr/event/mareux/",
         "kind": "source-excerpt",
-        "authority": "official",
-        "checkedAt": "2026-12-10T03:12:24.741Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/mareux-11000013/",
+        "checkedAt": "2026-12-10T20:13:07.158Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-10T03:12:24.741Z",
@@ -33433,7 +33433,7 @@
       "cast": [
         "Organization"
       ],
-      "description": "<p>DA TI ΠΑΡΑΣΚΕΥΗ 30 ΟΚΤΩΒΡΙΟΥ 2026 FUZZ CLUB «Ο DA TI για πρώτη φορά live στην Ελλάδα!» Ο DA TI, ο ανερχόμενος pop καλλιτέχνης πίσω από το viral hit “Take [&hellip;]</p>\\n",
+      "description": "Ο ανερχόμενος pop καλλιτέχνης DA TI, που ξεχώρισε μέσα από το viral hit \"Take Me There\", έρχεται για πρώτη φορά στην Ελλάδα.",
       "season": "2026–2027",
       "start": "2026-10-30",
       "end": "2026-10-30",
@@ -33492,10 +33492,10 @@
       ],
       "reviews": [],
       "descriptionSource": {
-        "url": "https://www.fuzzclub.gr/event/da-ti/",
         "kind": "source-excerpt",
-        "authority": "official",
-        "checkedAt": "2026-12-10T03:12:24.741Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/da_ti-11000091/",
+        "checkedAt": "2026-12-10T20:13:07.158Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-10T03:12:24.741Z",
@@ -36006,7 +36006,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-05T13:49:48.363Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -37321,7 +37321,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/chelsea-wolfe2026/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-09T18:30:30.329Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -37377,7 +37377,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/1000mods-12-2026",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-09T18:30:30.329Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -37433,7 +37433,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/black-veil-brides2027",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-05T13:49:48.363Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -37489,7 +37489,7 @@
         "sourceUrl": "https://www.more.com/gr-el/standupcomedy/dylan-moran-looking-for-trouble-in-athens/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-09T18:30:30.329Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -37545,7 +37545,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/soen/2027",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-07T16:22:59.768Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -38713,7 +38713,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/planet-of-zeus-athens/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-08T16:01:06.138Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -39277,7 +39277,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/eagle-eye-cherry-live-in-greece/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-09T18:30:30.329Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -40111,7 +40111,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/dio-miden-dio-miden-floyd/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-09T18:30:30.329Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -42799,7 +42799,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/villagers-of-ioannina-city/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-09T18:30:30.329Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -44294,7 +44294,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/stratovarius-visions-30th-anniv-in-athens/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-05T13:49:48.363Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -45551,7 +45551,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/offer/alkinoos-ioannidis-floyd-live-music-venue/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-08T16:01:06.138Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -46052,7 +46052,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/skiadareses-fuzz-club/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-09T18:30:30.329Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -46425,11 +46425,10 @@
       "scheduleKnown": true,
       "season": "2026",
       "poster": {
-        "url": "https://www.more.com/getattachment/92534c29-65b6-46bd-824b-f01c7ac093ac",
-        "sourceUrl": "https://www.more.com/gr-el/music/andronikos-quartet-short-stories/",
-        "authority": "ticket",
-        "kind": "poster",
-        "checkedAt": "2026-12-07T16:22:59.768Z"
+        "url": "https://www.halfnote.gr/wp-content/uploads/2026/11/ANDRONIKOS-816X465.jpg",
+        "sourceUrl": "https://www.halfnote.gr/event/andronikos-quartet-short-stories/",
+        "authority": "official",
+        "kind": "production-photo"
       },
       "descriptionSource": {
         "url": "https://www.athinorama.gr/music/gig/andronikos_quartet_short_stories-11000670/",
@@ -46506,7 +46505,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/mirela-paxou-adam-tsarouxis-kai-auta-ta-xristougenna-mazi-sou/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-09T18:30:30.329Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/mirela-pachou-adam-tsarouchis/2026-12-16/",
@@ -46567,7 +46566,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-05T13:49:48.363Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/eleni-sings-the-beatles/",
@@ -46719,7 +46718,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-06T14:02:16.294Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/jeepers-creepers-live/",
@@ -46794,7 +46793,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-05T13:49:48.363Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/andreas-polyzogopoulos-quartet/2026-12-20/",
@@ -46909,7 +46908,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-05T13:49:48.363Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/allan-harris-quintet/2026-12-27/",
@@ -47034,7 +47033,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-05T13:49:48.363Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/jumpin-up-3/2027-01-04/",
@@ -47089,7 +47088,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-05T13:49:48.363Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/quad-piano-trio-5/",
@@ -47144,7 +47143,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-07T16:22:59.768Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/opera-chaotique-the-comeback/",
@@ -47312,7 +47311,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-05T13:49:48.363Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "descriptionSource": {
         "url": "https://gagarin205.gr/event/vodka-juniors-3/",
@@ -47421,7 +47420,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-05T13:49:48.363Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "descriptionSource": {
         "url": "https://gagarin205.gr/event/old-mans-child/",
@@ -47476,7 +47475,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-05T13:49:48.363Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "descriptionSource": {
         "url": "https://gagarin205.gr/event/jameson-connects-god-is-an-astronaut/",
@@ -48650,7 +48649,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-07T16:22:59.768Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "descriptionSource": {
         "url": "https://www.fuzzclub.gr/events/2026-12-11/",
@@ -48711,7 +48710,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-05T13:49:48.363Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "descriptionSource": {
         "url": "https://www.fuzzclub.gr/events/2026-12-18/",
@@ -48830,7 +48829,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-05T13:49:48.363Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "descriptionSource": {
         "url": "https://www.fuzzclub.gr/event/laibach-2/",
@@ -48993,7 +48992,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-05T13:49:48.363Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "descriptionSource": {
         "url": "https://www.fuzzclub.gr/event/carcass/",
@@ -49048,7 +49047,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-05T13:49:48.363Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "descriptionSource": {
         "url": "https://www.fuzzclub.gr/event/gaerea/",
@@ -49103,7 +49102,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-05T13:49:48.363Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "descriptionSource": {
         "url": "https://www.fuzzclub.gr/event/asphyx-suicidal-angels/",
@@ -49995,7 +49994,7 @@
           "lastCheckedAt": "2026-12-10T03:20:58.363Z"
         }
       ],
-      "description": "",
+      "description": "Ο τραγουδοποιός και ηθοποιός υπόσχεται ένα ταξίδι από τον έρωτα έως το χωρισμό μέσα από τα τραγούδια του νέου του άλμπουμ «Το έπος του χωρισμού μου θα έπρεπε να διδάσκεται στα σχολεία», αλλά και προηγούμενα τραγούδια του και απρόσμενες διασκευές. Το έπος των απανταχού χωρισμένων παίρνει σάρκα και οστά στη σκηνή του Σταυρού του Νότου Club.",
       "dates": [
         {
           "date": "2026-12-16",
@@ -50013,7 +50012,13 @@
         "kind": "poster",
         "checkedAt": "2026-12-05T13:49:48.363Z"
       },
-      "ticketUrl": "https://www.more.com/gr-el/tickets/music/dimitris-samolis-live-3/"
+      "ticketUrl": "https://www.more.com/gr-el/tickets/music/dimitris-samolis-live-3/",
+      "descriptionSource": {
+        "kind": "source-excerpt",
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/dimitris_samolis-10087698/",
+        "checkedAt": "2026-12-10T20:13:07.158Z"
+      }
     },
     {
       "id": "music-11000675",
@@ -53107,7 +53112,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-05T13:49:48.363Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       }
     },
     {
@@ -53420,7 +53425,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-08T16:01:06.138Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/datfunkband/",
@@ -53990,10 +53995,10 @@
       "end": "2026-12-11",
       "season": "2026",
       "poster": {
-        "url": "https://www.more.com/getattachment/36CA0903-4480-4548-8D02-7D64A1F0030F/evg_monsieurminimallive_1241_1881.png?width=300",
-        "sourceUrl": "https://www.more.com/gr-el/tickets/music/monsieur-minimal-live/",
+        "url": "https://tickets.public.gr/getattachment/36ca0903-4480-4548-8d02-7d64a1f0030f/play_image.png",
+        "sourceUrl": "https://tickets.public.gr/gr-el/venues/gazarte/",
         "authority": "ticket",
-        "kind": "poster"
+        "kind": "production-photo"
       },
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/monsieur-minimal-live/",
       "scheduleKnown": true,
@@ -55621,7 +55626,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-09T18:30:30.329Z"
+        "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/kassandra-charalampi-quintet/2026-12-13/",
@@ -56192,6 +56197,12 @@
         "url": "https://www.floyd.gr/event/%cf%87%cf%81%cf%85%cf%83%ce%b7%ce%b9%ce%b4%ce%b1-%ce%b3%ce%ba%ce%b1%ce%b3%ce%ba%ce%bf%cf%85%cf%84%ce%b7-christmas-show-extra-date/",
         "kind": "official",
         "evidence": "future-dated-event"
+      },
+      "poster": {
+        "url": "https://www.floyd.gr/wp-content/uploads/2026/12/More-kentriko-ATH.jpg",
+        "sourceUrl": "https://www.floyd.gr/event/%cf%87%cf%81%cf%85%cf%83%ce%b7%ce%b9%ce%b4%ce%b1-%ce%b3%ce%ba%ce%b1%ce%b3%ce%ba%ce%bf%cf%85%cf%84%ce%b7-christmas-show-extra-date/",
+        "authority": "official",
+        "kind": "production-photo"
       }
     },
     {
