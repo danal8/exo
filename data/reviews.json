@@ -246,6 +246,18 @@
     ],
     "ath-10090735": [
       {
+        "author": "Γιώργου Παπαγιαννάκη",
+        "publishedAt": "2026-12-09",
+        "url": "https://greektheatrecritics.gr/kritikes/enas-ypiretis-dyo-afentika-tou-ritsarnt-mpin-se-skinothesia-thanou-tokaki-sto-theatro-ilisia-papagiannaki/",
+        "source": "Greek Theatre Critics",
+        "summary": "Παρουσίαση και αξιολόγηση της συγκεκριμένης σκηνικής παραγωγής από την υπογράφουσα κριτικό ή τον υπογράφοντα κριτικό.",
+        "score": null,
+        "scale": null,
+        "id": "review-70a5e688513b56b7",
+        "type": "editorial",
+        "checkedAt": "2026-12-10T03:36:39.953Z"
+      },
+      {
         "author": "Ιωάννας Μπλάτσου",
         "publishedAt": "2026-11-13",
         "url": "https://greektheatrecritics.gr/kritikes/enas-ypiretis-dyo-afentika-tou-ritsarnt-mpin-se-skinothesia-thanou-tokaki-sto-theatro-ilisia/",
@@ -369,7 +381,21 @@
         "type": "editorial",
         "checkedAt": "2026-12-08T19:01:29.346Z"
       }
+    ],
+    "ath-11000056": [
+      {
+        "author": "Μαρία Κρύου",
+        "publishedAt": "2026-12-10",
+        "url": "https://www.athinorama.gr/theatre/theatre-reviews/3082266/thaumastos-kainourgios-kosmos-tou-alntous-xaxlei/",
+        "source": "athinorama.gr",
+        "summary": "Με όχημα το σώμα και μια ποπ, σχεδόν κόμικ αισθητική, η Αικατερίνη Παπαγεωργίου μεταφέρει στη σκηνή του θεάτρου Δίπυλον τον…",
+        "score": 4,
+        "scale": 5,
+        "id": "review-a437062b7bfec3c3",
+        "type": "editorial",
+        "checkedAt": "2026-12-10T03:36:39.953Z"
+      }
     ]
   },
-  "checkedAt": "2026-12-09T11:57:16.975Z"
+  "checkedAt": "2026-12-10T03:36:39.953Z"
 }
