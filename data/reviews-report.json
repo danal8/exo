@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T03:36:39.953Z",
+  "checkedAt": "2026-12-10T23:30:21.621Z",
   "sources": [
     {
       "url": "https://greektheatrecritics.gr/reviews-filtered/",
@@ -14,33 +14,31 @@
       "status": "ok"
     }
   ],
-  "articlesChecked": 47,
+  "articlesChecked": 48,
   "added": [
     {
-      "id": "ath-11000056",
-      "title": "Θαυμαστός καινούργιος κόσμος",
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3082266/thaumastos-kainourgios-kosmos-tou-alntous-xaxlei/",
-      "author": "Μαρία Κρύου",
+      "id": "ath-10091782",
+      "title": "Ο έμπορος της Βενετίας",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3082205/o-emporos-tis-benetias-tou-william-shakespeare/",
+      "author": "Τόνια Τσαμούρη",
       "publishedAt": "2026-12-10"
-    },
-    {
-      "id": "ath-10090735",
-      "title": "Ένας υπηρέτης, δύο αφεντικά",
-      "url": "https://greektheatrecritics.gr/kritikes/enas-ypiretis-dyo-afentika-tou-ritsarnt-mpin-se-skinothesia-thanou-tokaki-sto-theatro-ilisia-papagiannaki/",
-      "author": "Γιώργου Παπαγιαννάκη",
-      "publishedAt": "2026-12-09"
     }
   ],
   "updated": [],
   "candidates": [
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3077257/3077257-mideia/",
+      "title": "Μήδεια",
+      "reason": "production-not-confirmed"
+    },
     {
       "url": "https://www.athinorama.gr/theatre/theatre-reviews/3077975/kritiki-o-glaros-tou-tsexofallios/",
       "title": "Ο Γλάρος",
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3076096/3076096-troades/",
-      "title": "Τρωάδες",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3077257/3077257-mideia/",
+      "title": "Μήδεια",
       "reason": "production-not-confirmed"
     },
     {
@@ -49,8 +47,8 @@
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075539/3075539-o-alekos-bgike-ap-ton-paradeiso/",
-      "title": "Ο Αλέκος βγήκε απ' τον παράδεισο",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3076096/3076096-troades/",
+      "title": "Τρωάδες",
       "reason": "production-not-confirmed"
     },
     {
@@ -59,28 +57,18 @@
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3059639/3059639-xasame-ti-theia-stop/",
-      "title": "Χάσαμε τη θεία Στοπ",
-      "reason": "production-not-confirmed"
-    },
-    {
       "url": "https://www.athinorama.gr/theatre/theatre-reviews/3073261/3073261-i-epitheorisi---ego-tha-sas-ta-po/",
       "title": "Η επιθεώρηση - Εγώ θα σας τα πω!",
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3044855/mia-zoi---o-monologos-mias-modistras/",
-      "title": "Μια ζωή - Ο μονόλογος μιας μοδίστρας",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3059639/3059639-xasame-ti-theia-stop/",
+      "title": "Χάσαμε τη θεία Στοπ",
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3047855/3047855-o-upiretis-duo-afentadon/",
-      "title": "Ο υπηρέτης δύο αφεντάδων",
-      "reason": "production-not-confirmed"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3074433/3074433-ekabi---sti-skia-tis-politeias/",
-      "title": "Εκάβη - Στη σκιά της Πολιτείας",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075539/3075539-o-alekos-bgike-ap-ton-paradeiso/",
+      "title": "Ο Αλέκος βγήκε απ' τον παράδεισο",
       "reason": "production-not-confirmed"
     },
     {
@@ -94,8 +82,28 @@
       "reason": "production-not-confirmed"
     },
     {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3047855/3047855-o-upiretis-duo-afentadon/",
+      "title": "Ο υπηρέτης δύο αφεντάδων",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3044855/mia-zoi---o-monologos-mias-modistras/",
+      "title": "Μια ζωή - Ο μονόλογος μιας μοδίστρας",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3074433/3074433-ekabi---sti-skia-tis-politeias/",
+      "title": "Εκάβη - Στη σκιά της Πολιτείας",
+      "reason": "production-not-confirmed"
+    },
+    {
       "url": "https://www.athinorama.gr/theatre/theatre-reviews/3065203/3065203-ai-gumnistai/",
       "title": "Αι γυμνισταί",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/eidame-people-places-things-tou-d-macmillan-se-skinothesia-g-koutli-skliros-kosmos-kai-mia-spoudaia-ermineia/",
+      "title": "Είδαμε: “People, Places & Things” του D. Macmillan, σε σκηνοθεσία Γ. Κουτλή // Σκληρός κόσμος και μια σπουδαία ερμηνεία",
       "reason": "production-not-confirmed"
     },
     {
@@ -476,6 +484,11 @@
     {
       "url": "https://greektheatrecritics.gr/kritikes/eidame-tin-parastasi-i-mana-mou-me-petaxe-sti-thalassa/",
       "title": "Είδαμε την παράσταση «Η μάνα μου με πέταξε στη θάλασσα»",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/eidame-people-places-things-tou-d-macmillan-se-skinothesia-g-koutli-skliros-kosmos-kai-mia-spoudaia-ermineia/",
+      "title": "Είδαμε: “People, Places & Things” του D. Macmillan, σε σκηνοθεσία Γ. Κουτλή // Σκληρός κόσμος και μια σπουδαία ερμηνεία",
       "reason": "production-not-confirmed"
     },
     {
@@ -860,5 +873,5 @@
     }
   ],
   "failures": [],
-  "total": 29
+  "total": 30
 }

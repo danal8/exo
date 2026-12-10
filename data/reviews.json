@@ -342,6 +342,18 @@
     ],
     "ath-10091782": [
       {
+        "author": "Τόνια Τσαμούρη",
+        "publishedAt": "2026-12-10",
+        "url": "https://www.athinorama.gr/theatre/theatre-reviews/3082205/o-emporos-tis-benetias-tou-william-shakespeare/",
+        "source": "athinorama.gr",
+        "summary": "Ο Γιάννης Μπέζος σκηνοθέτησε μια παράσταση γεμάτη φρεσκάδα, χάρη, ζωντάνια και ωραία μουσική, προβάλλοντας τους σαιξπηρικούς προβληματισμούς μέσα από το…",
+        "score": 3.5,
+        "scale": 5,
+        "id": "review-b7c372a405ac1846",
+        "type": "editorial",
+        "checkedAt": "2026-12-10T23:30:21.621Z"
+      },
+      {
         "author": "Γιώργου Παπαγιαννάκη",
         "publishedAt": "2026-11-27",
         "url": "https://greektheatrecritics.gr/kritikes/o-emporos-tis-venetias-tou-ouilliam-saixpir-se-skinothesia-gianni-mpezou-sto-theatro-alkyonis/",
@@ -397,5 +409,5 @@
       }
     ]
   },
-  "checkedAt": "2026-12-10T03:36:39.953Z"
+  "checkedAt": "2026-12-10T23:30:21.621Z"
 }
