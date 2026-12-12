@@ -29258,10 +29258,10 @@
       "ticketUrl": "https://www.more.com/gr-el/tickets/standupcomedy/xalasmata-ston-stauro-tou-notou/?evId=961168",
       "reviews": [],
       "poster": {
-        "url": "https://www.more.com/getattachment/96a648e9-21d7-4f8c-99f4-9b6d710df005/play_image.png",
-        "sourceUrl": "https://www.more.com/gr-el/venues/stayros/",
-        "kind": "poster",
-        "authority": "ticket"
+        "url": "https://www.more.com/getattachment/96a648e9-21d7-4f8c-99f4-9b6d710df005",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/standupcomedy/xalasmata-ston-stauro-tou-notou/?evId=961168",
+        "authority": "ticket",
+        "kind": "production-photo"
       },
       "start": "2026-11-22",
       "end": "2026-11-22"
@@ -37227,10 +37227,11 @@
         "checkedAt": "2026-12-11T15:15:38.923Z"
       },
       "poster": {
-        "url": "https://www.floyd.gr/wp-content/uploads/2026/09/slider.jpg",
-        "sourceUrl": "https://www.floyd.gr/event/eddie-dark/",
-        "authority": "official",
-        "kind": "production-photo"
+        "url": "https://www.more.com/getattachment/2F803122-C94C-40F2-851F-227B5B8A3545/evg_eddiedarkpigskaputatklakaz_1154_5944.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "authority": "ticket",
+        "kind": "poster",
+        "checkedAt": "2026-12-12T20:12:15.856Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -37351,7 +37352,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/chelsea-wolfe2026/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-10T20:18:33.737Z"
+        "checkedAt": "2026-12-12T20:12:15.856Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -37407,7 +37408,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/1000mods-12-2026",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-10T20:18:33.737Z"
+        "checkedAt": "2026-12-12T20:12:15.856Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -37463,7 +37464,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/black-veil-brides2027",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-10T20:18:33.737Z"
+        "checkedAt": "2026-12-12T20:12:15.856Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -37519,7 +37520,7 @@
         "sourceUrl": "https://www.more.com/gr-el/standupcomedy/dylan-moran-looking-for-trouble-in-athens/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-10T20:18:33.737Z"
+        "checkedAt": "2026-12-12T20:12:15.856Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -37575,7 +37576,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/soen/2027",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-10T20:18:33.737Z"
+        "checkedAt": "2026-12-12T20:12:15.856Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -40141,7 +40142,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/dio-miden-dio-miden-floyd/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-10T20:18:33.737Z"
+        "checkedAt": "2026-12-12T20:12:15.856Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -44325,7 +44326,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/stratovarius-visions-30th-anniv-in-athens/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-11T21:30:33.109Z"
+        "checkedAt": "2026-12-12T20:12:15.856Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -46083,7 +46084,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/skiadareses-fuzz-club/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-11T21:30:33.109Z"
+        "checkedAt": "2026-12-12T20:12:15.856Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -46528,11 +46529,11 @@
       "scheduleKnown": true,
       "season": "2026",
       "poster": {
-        "url": "https://www.more.com/getattachment/764ABFA6-9499-459B-A984-B2CA45E64D1F/evg_mirelapakhouadamtsaroukhes_1512_899.png?width=300",
-        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "url": "https://www.more.com/getattachment/764abfa6-9499-459b-a984-b2ca45e64d1f",
+        "sourceUrl": "https://www.more.com/gr-el/music/mirela-paxou-adam-tsarouxis-kai-auta-ta-xristougenna-mazi-sou/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-11T21:30:33.109Z"
+        "checkedAt": "2026-12-12T20:12:15.856Z"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/mirela-pachou-adam-tsarouchis/2026-12-16/",
@@ -46752,11 +46753,11 @@
       "scheduleKnown": true,
       "season": "2026",
       "poster": {
-        "url": "https://www.more.com/getattachment/55422A69-9B90-415E-A9D6-7AEFF9A24F65/evg_jeeperscreeperslive_1654_899.png?width=300",
-        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "url": "https://www.more.com/getattachment/55422a69-9b90-415e-a9d6-7aeff9a24f65",
+        "sourceUrl": "https://www.more.com/gr-el/music/jeepers-creepers-live/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-10T20:18:33.737Z"
+        "checkedAt": "2026-12-12T20:12:15.856Z"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/jeepers-creepers-live/",
@@ -46837,7 +46838,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-11T21:30:33.109Z"
+        "checkedAt": "2026-12-12T20:12:15.856Z"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/andreas-polyzogopoulos-quartet/2026-12-20/",
@@ -46952,7 +46953,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-10T20:18:33.737Z"
+        "checkedAt": "2026-12-12T20:12:15.856Z"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/allan-harris-quintet/2026-12-27/",
@@ -47077,7 +47078,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-10T20:18:33.737Z"
+        "checkedAt": "2026-12-12T20:12:15.856Z"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/jumpin-up-3/2027-01-04/",
@@ -49033,7 +49034,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-11T21:30:33.109Z"
+        "checkedAt": "2026-12-12T20:12:15.856Z"
       },
       "descriptionSource": {
         "url": "https://www.fuzzclub.gr/event/laibach-2/",
@@ -49251,7 +49252,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-10T20:18:33.737Z"
+        "checkedAt": "2026-12-12T20:12:15.856Z"
       },
       "descriptionSource": {
         "url": "https://www.fuzzclub.gr/event/gaerea/",
@@ -57021,7 +57022,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-11T21:30:33.109Z"
+        "checkedAt": "2026-12-12T20:12:15.856Z"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/voodoo-groove/",
@@ -57409,7 +57410,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-11T21:30:33.109Z"
+        "checkedAt": "2026-12-12T20:12:15.856Z"
       }
     },
     {
