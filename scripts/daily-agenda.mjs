@@ -15,10 +15,13 @@ for(let offset=0;offset<7;offset++){
 async function load(url){
  for(let attempt=0;;attempt++){
   try{const response=await fetch(url,{signal:AbortSignal.timeout(20000)});if(!response.ok)throw Error('HTTP '+response.status);return await response.text();}
-  catch(error){if(attempt)throw error;}
+  catch(error){if(attempt||/^HTTP 40[134]/.test(error.message))throw error;}
  }
 }
-const entries=new Map(), html=await load(guide);
+const entries=new Map(), initial=catalog.events.length;
+let guideIssue=null;
+try{
+const html=await load(guide);
 for(const [,list] of html.matchAll(/<ul\b[^>]*class=["']panel-guide-list["'][^>]*>([\s\S]*?)<\/ul>/gi)){
  const heading=list.match(/<li class="title">([\s\S]*?)<\/li>/)?.[1];
  const date=dates.get(normalize(text(heading||'')));if(!date)continue;
@@ -29,11 +32,15 @@ for(const [,list] of html.matchAll(/<ul\b[^>]*class=["']panel-guide-list["'][^>]
  }
 }
 if(!entries.size)throw Error('No dated concert groups found in Athens agenda');
+ }catch(error){
+ entries.clear();guideIssue=error.message;
+ console.warn('::warning::Athinorama music unavailable: '+guideIssue);
+}
 const stageRows=[];
 try{
  const api=new URL('https://stagenews.gr/wp-json/tribe/events/v1/events');
  api.search=new URLSearchParams({start_date:today,end_date:[...dates.values()].at(-1)+' 23:59:59',per_page:50});
- for(let page=1;;page++){
+ for(let page=1;page<=10;page++){
   api.searchParams.set('page',page);
   const data=JSON.parse(await load(api));
   stageRows.push(...data.events.filter(e=>e.categories?.some(c=>normalize(c.name)===normalize('Συναυλίες Αθήνα'))));
@@ -111,8 +118,32 @@ for(const [url,{label,days}] of entries){
  }
  event.dates.sort((a,b)=>a.date.localeCompare(b.date));event.scheduleKnown=true;
 }
-for(const event of catalog.events){
- event.dates=event.dates?.filter(d=>!d.agendaUrl||![...dates.values()].includes(d.date)||entries.get(d.agendaUrl)?.days.has(d.date));
+// A missing listing is not evidence of cancellation. Only reconcile dates
+// for productions actually parsed above.
+let imported=0;
+const week=new Set(dates.values());
+for(const row of stageRows){
+ const date=row.start_date?.slice(0,10), url=row.url;
+ const title=text(row.title||'').trim(),venue=text(row.venue?.venue||'').trim();
+ if(!week.has(date)||!title||!venue||!/^https:\/\/(www\.)?stagenews\.gr\//i.test(url)||!/^\d+$/.test(row.id)||row.status!=='publish'||row.event_status==='canceled')continue;
+ const id='stage-'+row.id, name=normalize(title),place=normalize(venue);
+ if(!name||!place||catalog.events.some(e=>e.id===id||e.sources.some(s=>s.url===url)))continue;
+ const overlap=catalog.events.some(e=>e.category==='concert'&&e.start<=date&&date<=e.end&&
+  (sameSpelling(normalize(e.title),name)||includesName(name,normalize(e.title))||includesName(normalize(e.title),name)||
+  normalize(e.venue)===place));
+ if(overlap)continue;
+ const time=!row.all_day&&row.start_date.match(/ ([01]\d|2[0-3]):[0-5]\d/)?.[0].trim();
+ catalog.events.push({id,title,venue,category:'concert',genre:'Live μουσική',area:text(row.venue.city||'Αθήνα'),address:text(row.venue.address||''),
+ description:'',cast:[],reviews:[],sources:[{name:'Stage News',url,kind:'publisher',lastCheckedAt:now}],
+ dates:[{date,...(time&&time!=='00:00'?{time}:{})}],start:date,end:date,season:date.slice(0,4),scheduleKnown:true,
+ ...(/^https:\/\//.test(row.image?.url)?{poster:{url:row.image.url,sourceUrl:url,authority:'publisher',kind:'production-photo'}}:{})});
+ imported++;
 }
+const reportFile=new URL('../data/refresh-report.json',import.meta.url);
+const report=JSON.parse(await readFile(reportFile,'utf8'));
+const previous=report.previousGuideOutage; delete report.previousGuideOutage;
+report.agenda={at:now,guideIssue,unavailableSince:guideIssue?(previous||now):null,athinorama:entries.size,stageRows:stageRows.length,stageAdded:imported,moreCards:ticketCards.length,added:catalog.events.length-initial};
+console.log('Agenda summary',JSON.stringify(report.agenda));
+await writeFile(reportFile,JSON.stringify(report,null,2)+'\n');
 console.log('Agenda productions',entries.size,'exceptions',JSON.stringify(issues));
 await writeFile(file,JSON.stringify(catalog,null,2)+'\n');
