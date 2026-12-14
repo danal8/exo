@@ -36,13 +36,14 @@ if(!entries.size)throw Error('No dated concert groups found in Athens agenda');
  entries.clear();guideIssue=error.message;
  console.warn('::warning::Athinorama music unavailable: '+guideIssue);
 }
-const stageRows=[];
+const stageRows=[],plays=[];
 try{
  const api=new URL('https://stagenews.gr/wp-json/tribe/events/v1/events');
  api.search=new URLSearchParams({start_date:today,end_date:[...dates.values()].at(-1)+' 23:59:59',per_page:50});
  for(let page=1;page<=10;page++){
   api.searchParams.set('page',page);
   const data=JSON.parse(await load(api));
+  plays.push(...data.events.filter(e=>e.categories?.some(c=>normalize(c.name)===normalize('Παραστάσεις Αθήνα'))));
   stageRows.push(...data.events.filter(e=>e.categories?.some(c=>normalize(c.name)===normalize('Συναυλίες Αθήνα'))));
   if(page>=data.total_pages||!data.events.length)break;
  }
@@ -122,27 +123,40 @@ for(const [url,{label,days}] of entries){
 // for productions actually parsed above.
 let imported=0;
 const week=new Set(dates.values());
-for(const row of stageRows){
+let playsAdded=0;
+for(const row of [...stageRows,...plays]){
+ const theatre=plays.includes(row), category=theatre?'theatre':'concert';
  const date=row.start_date?.slice(0,10), url=row.url;
  const title=text(row.title||'').trim(),venue=text(row.venue?.venue||'').trim();
  if(!week.has(date)||!title||!venue||!/^https:\/\/(www\.)?stagenews\.gr\//i.test(url)||!/^\d+$/.test(row.id)||row.status!=='publish'||row.event_status==='canceled')continue;
  const id='stage-'+row.id, name=normalize(title),place=normalize(venue);
  if(!name||!place||catalog.events.some(e=>e.id===id||e.sources.some(s=>s.url===url)))continue;
- const overlap=catalog.events.some(e=>e.category==='concert'&&e.start<=date&&date<=e.end&&
+ const time=!row.all_day&&row.start_date.match(/ ([01]\d|2[0-3]):[0-5]\d/)?.[0].trim();
+ const slot={date,...(time&&time!=='00:00'?{time}:{})};
+ const source={name:'Stage News',url,kind:'publisher',lastCheckedAt:now};
+ const series=catalog.events.find(e=>e.id.startsWith('stage-')&&e.category===category&&normalize(e.title)===name&&normalize(e.venue)===place&&e.start.slice(0,4)===date.slice(0,4)&&Array.isArray(e.dates)&&!e.officialSchedule);
+ if(series){
+  if(!series.dates.some(d=>d.date===date&&(!slot.time||!d.time||d.time===slot.time))){
+   series.dates.push(slot);series.dates.sort((a,b)=>a.date.localeCompare(b.date));
+   if(date<series.start)series.start=date;if(date>series.end)series.end=date;
+  }
+  series.sources.push(source);continue;
+ }
+ const overlap=catalog.events.some(e=>e.category===category&&e.start<=date&&date<=e.end&&
   (sameSpelling(normalize(e.title),name)||includesName(name,normalize(e.title))||includesName(normalize(e.title),name)||
   normalize(e.venue)===place));
  if(overlap)continue;
- const time=!row.all_day&&row.start_date.match(/ ([01]\d|2[0-3]):[0-5]\d/)?.[0].trim();
- catalog.events.push({id,title,venue,category:'concert',genre:'Live μουσική',area:text(row.venue.city||'Αθήνα'),address:text(row.venue.address||''),
- description:'',cast:[],reviews:[],sources:[{name:'Stage News',url,kind:'publisher',lastCheckedAt:now}],
- dates:[{date,...(time&&time!=='00:00'?{time}:{})}],start:date,end:date,season:date.slice(0,4),scheduleKnown:true,
+ if(theatre)playsAdded++;
+ catalog.events.push({id,title,venue,category,genre:theatre?'Θέατρο':'Live μουσική',area:text(row.venue.city||'Αθήνα'),address:text(row.venue.address||''),
+ description:'',cast:[],reviews:[],sources:[source],
+ dates:[slot],start:date,end:date,season:date.slice(0,4),scheduleKnown:true,
  ...(/^https:\/\//.test(row.image?.url)?{poster:{url:row.image.url,sourceUrl:url,authority:'publisher',kind:'production-photo'}}:{})});
  imported++;
 }
 const reportFile=new URL('../data/refresh-report.json',import.meta.url);
 const report=JSON.parse(await readFile(reportFile,'utf8'));
 const previous=report.previousGuideOutage; delete report.previousGuideOutage;
-report.agenda={at:now,guideIssue,unavailableSince:guideIssue?(previous||now):null,athinorama:entries.size,stageRows:stageRows.length,stageAdded:imported,moreCards:ticketCards.length,added:catalog.events.length-initial};
+report.agenda={at:now,guideIssue,unavailableSince:guideIssue?(previous||now):null,athinorama:entries.size,stageRows:stageRows.length+plays.length,playsRead:plays.length,playsAdded,stageAdded:imported,moreCards:ticketCards.length,added:catalog.events.length-initial};
 console.log('Agenda summary',JSON.stringify(report.agenda));
 await writeFile(reportFile,JSON.stringify(report,null,2)+'\n');
 console.log('Agenda productions',entries.size,'exceptions',JSON.stringify(issues));
