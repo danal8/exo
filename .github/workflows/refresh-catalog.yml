@@ -25,14 +25,54 @@ jobs:
       - name: Discover and refresh source pages
         run: node scripts/refresh-catalog.mjs
       - name: Import official venue calendars and artwork
+        id: venue-calendars
+        continue-on-error: true
         run: node scripts/venue-calendars.mjs
       - name: Import dated Athens concert agenda
+        id: daily-agenda
+        continue-on-error: true
         run: node scripts/daily-agenda.mjs
       - name: Import Apanemia programme
+        id: apanemia
+        continue-on-error: true
         run: node scripts/apanemia.mjs
       - name: Refresh venue poster thumbnails
         continue-on-error: true
         run: node scripts/cache-stage-posters.mjs
+      - name: Assess source coverage
+        env:
+          VENUES: ${{ steps.venue-calendars.outcome }}
+          AGENDA: ${{ steps.daily-agenda.outcome }}
+          APANEMIA: ${{ steps.apanemia.outcome }}
+        run: |
+          node <<'NODE'
+          const fs=require('node:fs'), {execFileSync}=require('node:child_process');
+          const prior=p=>JSON.parse(execFileSync('git',['show','HEAD:data/'+p+'.json'],{maxBuffer:64*1024*1024}));
+          const old=prior('refresh-report'), report=require('./data/refresh-report.json');
+          const catalog=require('./data/catalog.json'), ids=new Set(prior('catalog').events.map(e=>e.id));
+          const added=catalog.events.filter(e=>!ids.has(e.id)).length;
+          const outages={}, now=Date.now();
+          for(const [name,failed] of Object.entries({
+            venues:process.env.VENUES!=='success',apanemia:process.env.APANEMIA!=='success',
+            agenda:process.env.AGENDA!=='success',athinorama:!!report.agenda?.guideIssue,
+            stage:report.agenda?.stageRows===0,
+            noUpdates:!added&&!report.verified&&!report.enriched
+          })){
+            if(!failed)continue;
+            outages[name]=old.outages?.[name]||new Date(now).toISOString();
+            const hours=Math.floor((now-Date.parse(outages[name]))/3600000);
+            console.warn('::warning::'+name+' unavailable or empty for '+hours+'h');
+            if(hours>=24&&!old.alerted?.includes(name))fs.appendFileSync(process.env.GITHUB_ENV,'SOURCE_ALERT=true\n');
+          }
+          report.outages=outages;
+          report.alerted=Object.keys(outages).filter(k=>now-Date.parse(outages[k])>=86400000);
+          if(report.agenda)report.agenda.unavailableSince=outages.athinorama||null;
+          report.finalTotal=catalog.events.length;report.finalAdded=added;
+          catalog.refresh.total=report.finalTotal;
+          console.log({added,total:report.finalTotal,outages});
+          fs.writeFileSync('data/catalog.json',JSON.stringify(catalog,null,2)+'\n');
+          fs.writeFileSync('data/refresh-report.json',JSON.stringify(report,null,2)+'\n');
+          NODE
       - name: Validate catalogue
         run: node --test tests/catalog-integrity.test.mjs
       - name: Publish refreshed data
@@ -44,6 +84,11 @@ jobs:
           git commit -m "Refresh source information, programme evidence and discovery report"
           git pull --rebase origin main
           git push
+      - name: Notify once after 24 hours of reduced coverage
+        if: env.SOURCE_ALERT == 'true'
+        run: |
+          echo "::error::Reduced coverage for 24 hours. Valid catalogue updates published. See coverage report."
+          exit 1
       - uses: actions/upload-artifact@v4
         if: always()
         with:
