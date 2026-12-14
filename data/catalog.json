@@ -30774,7 +30774,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-03T04:23:58.107Z"
+        "checkedAt": "2026-12-14T21:44:00.925Z"
       }
     },
     {
@@ -36142,7 +36142,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-10T20:18:33.737Z"
+        "checkedAt": "2026-12-14T21:44:00.925Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -37526,7 +37526,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/1000mods-12-2026",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-13T19:36:03.575Z"
+        "checkedAt": "2026-12-14T21:44:00.925Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -37582,7 +37582,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/black-veil-brides2027",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-12T20:12:15.856Z"
+        "checkedAt": "2026-12-14T21:44:00.925Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -37638,7 +37638,7 @@
         "sourceUrl": "https://www.more.com/gr-el/standupcomedy/dylan-moran-looking-for-trouble-in-athens/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-13T19:36:03.575Z"
+        "checkedAt": "2026-12-14T21:44:00.925Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -37694,7 +37694,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/soen/2027",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-13T19:36:03.575Z"
+        "checkedAt": "2026-12-14T21:44:00.925Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -38862,7 +38862,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/planet-of-zeus-athens/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-13T19:36:03.575Z"
+        "checkedAt": "2026-12-14T21:44:00.925Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -42949,7 +42949,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/villagers-of-ioannina-city/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-11T21:30:33.109Z"
+        "checkedAt": "2026-12-14T21:44:00.925Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -47070,7 +47070,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-13T19:36:03.575Z"
+        "checkedAt": "2026-12-14T21:44:00.925Z"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/allan-harris-quintet/2026-12-27/",
@@ -47250,7 +47250,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-13T19:36:03.575Z"
+        "checkedAt": "2026-12-14T21:44:00.925Z"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/quad-piano-trio-5/",
@@ -47305,7 +47305,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-13T19:36:03.575Z"
+        "checkedAt": "2026-12-14T21:44:00.925Z"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/opera-chaotique-the-comeback/",
@@ -47474,11 +47474,10 @@
       "scheduleKnown": true,
       "season": "2026",
       "poster": {
-        "url": "https://www.more.com/getattachment/9D283C3E-9EF2-4A68-A747-B4C53D32BB7C/evg_vodkajuniorsliveinathensf_1234_2006.png?width=300",
-        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
-        "authority": "ticket",
-        "kind": "poster",
-        "checkedAt": "2026-12-10T20:18:33.737Z"
+        "url": "https://gagarin205.gr/wp-content/uploads/2026/10/VODKA-JUNIORS.jpg",
+        "sourceUrl": "https://gagarin205.gr/event/vodka-juniors-3/",
+        "authority": "official",
+        "kind": "production-photo"
       },
       "descriptionSource": {
         "url": "https://gagarin205.gr/event/vodka-juniors-3/",
@@ -48309,7 +48308,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-05T13:49:48.363Z"
+        "checkedAt": "2026-12-14T21:44:00.925Z"
       },
       "descriptionSource": {
         "url": "https://gagarin205.gr/event/grandson-2/",
@@ -49487,7 +49486,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-11T21:30:33.109Z"
+        "checkedAt": "2026-12-14T21:44:00.925Z"
       },
       "descriptionSource": {
         "url": "https://www.fuzzclub.gr/event/asphyx-suicidal-angels/",
@@ -52514,11 +52513,10 @@
       "end": "2026-12-14",
       "season": "2026",
       "poster": {
-        "url": "https://www.more.com/getattachment/6df97ec2-54c0-41b2-a734-e3f496c1e608",
-        "sourceUrl": "https://www.more.com/gr-el/music/alkistis-protopsalti-nikos-portokaloglou/",
+        "url": "https://tickets.public.gr/getattachment/6df97ec2-54c0-41b2-a734-e3f496c1e608/play_image.png",
+        "sourceUrl": "https://tickets.public.gr/gr-el/venues/gazarte/",
         "authority": "ticket",
-        "kind": "poster",
-        "checkedAt": "2026-12-09T18:30:30.329Z"
+        "kind": "production-photo"
       },
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/alkistis-protopsalti-nikos-portokaloglou/",
       "scheduleKnown": true,
@@ -56075,11 +56073,10 @@
       "scheduleKnown": true,
       "season": "2026",
       "poster": {
-        "url": "https://www.more.com/getattachment/58ECD335-03EA-4733-9609-12D6B05A2CCC/evg_kassandracharalampiquintet_1816_899.png?width=300",
-        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
-        "authority": "ticket",
-        "kind": "poster",
-        "checkedAt": "2026-12-10T20:18:33.737Z"
+        "url": "https://www.halfnote.gr/wp-content/uploads/2026/12/KASSANDRA-816x465-1.png",
+        "sourceUrl": "https://www.halfnote.gr/event/kassandra-charalampi-quintet/2026-12-11/",
+        "authority": "official",
+        "kind": "production-photo"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/kassandra-charalampi-quintet/2026-12-13/",
@@ -56711,7 +56708,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-13T19:36:03.575Z"
+        "checkedAt": "2026-12-14T21:44:00.925Z"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/gilad-atzmon-potamos/",
@@ -57810,11 +57807,13 @@
       "scheduleKnown": true,
       "season": "2026",
       "poster": {
-        "url": "https://stn.gr/wp-content/uploads/Χαλάσματα_-Comedy-Music-Show.png",
-        "sourceUrl": "https://stn.gr/club/#event_8502",
-        "authority": "official",
-        "kind": "poster"
-      }
+        "url": "https://stream.ticketservices.gr/www.ticketservices.gr/pictures/original/b_67890_or_posttt.jpg",
+        "sourceUrl": "https://www.ticketservices.gr/event/baumstrasse-anamesa-se-xalasmata/?lang=el",
+        "authority": "publisher",
+        "kind": "poster",
+        "checkedAt": "2026-12-14T21:44:00.925Z"
+      },
+      "ticketUrl": "https://www.ticketservices.gr/event/baumstrasse-anamesa-se-xalasmata/?lang=el"
     },
     {
       "id": "stage-10014006",
@@ -57898,10 +57897,11 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/12/kato-apo-to-dentro.webp",
-        "sourceUrl": "https://stagenews.gr/event/kato-apo-to-dentro-roots-n-blues/",
-        "authority": "publisher",
-        "kind": "production-photo"
+        "url": "https://www.more.com/getattachment/83A04C3B-9679-4DCE-B5BA-CE12D8604B3F/evg_katoapotodentro_1436_5243.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "authority": "ticket",
+        "kind": "poster",
+        "checkedAt": "2026-12-14T21:44:00.925Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/kato-apo-to-dentro-roots-n-blues/",
@@ -57997,10 +57997,11 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/12/playgrounded.webp",
-        "sourceUrl": "https://stagenews.gr/event/playgrounded-2/",
-        "authority": "publisher",
-        "kind": "production-photo"
+        "url": "https://www.more.com/getattachment/4320A19F-615C-4798-B3F3-34CA2299425E/evg_playgroundedliveingreece_1442_4551.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "authority": "ticket",
+        "kind": "poster",
+        "checkedAt": "2026-12-14T21:44:00.925Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/playgrounded-2/",
@@ -58047,10 +58048,11 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/11/gadlles.webp",
-        "sourceUrl": "https://stagenews.gr/event/gadless-foyer-sessions/",
-        "authority": "publisher",
-        "kind": "production-photo"
+        "url": "https://www.more.com/getattachment/D7F9B712-BABF-4120-B68E-14FB768C8AB9/evg_gadlessfoyersessions_1228_5209.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "authority": "ticket",
+        "kind": "poster",
+        "checkedAt": "2026-12-14T21:44:00.925Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/gadless-foyer-sessions/",
@@ -58147,10 +58149,11 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/12/Gustav-Rodo-toy-Anemoy.jpg",
-        "sourceUrl": "https://stagenews.gr/event/rodo-tou-anemou/2026-12-18/",
+        "url": "https://stream.ticketservices.gr/www.ticketservices.gr/pictures/original/b_68788_or_Gustav%20-%20Rodo%20toy%20Anemoy%20-%20banner%20851x315.jpg",
+        "sourceUrl": "https://www.ticketservices.gr/event/rodo-tou-anemou/?lang=el",
         "authority": "publisher",
-        "kind": "production-photo"
+        "kind": "poster",
+        "checkedAt": "2026-12-14T21:44:00.925Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/rodo-tou-anemou/2026-12-18/",
@@ -58163,7 +58166,8 @@
         "checkedAt": "2026-12-14T14:19:03.859Z",
         "url": "https://stagenews.gr/event/rodo-tou-anemou/2026-12-18/",
         "result": "no-future-dated-event"
-      }
+      },
+      "ticketUrl": "https://www.ticketservices.gr/event/rodo-tou-anemou/?lang=el"
     },
     {
       "id": "stage-10014158",
@@ -58247,10 +58251,11 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/10/mpouzoukiastinpista-768x233.webp",
-        "sourceUrl": "https://stagenews.gr/event/bouzoukia-stin-pista-4/2026-12-18/",
+        "url": "https://stream.ticketservices.gr/www.ticketservices.gr/pictures/original/b_69334_or_bouzoukia-crete-xmas-banner.jpg",
+        "sourceUrl": "https://www.ticketservices.gr/event/bouzoukia-stin-pista-xmas-2026-crete/?lang=el",
         "authority": "publisher",
-        "kind": "production-photo"
+        "kind": "poster",
+        "checkedAt": "2026-12-14T21:44:00.925Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/bouzoukia-stin-pista-4/2026-12-18/",
@@ -58263,7 +58268,8 @@
         "checkedAt": "2026-12-14T14:19:03.859Z",
         "url": "https://stagenews.gr/event/bouzoukia-stin-pista-4/2026-12-18/",
         "result": "no-future-dated-event"
-      }
+      },
+      "ticketUrl": "https://www.ticketservices.gr/event/bouzoukia-stin-pista-xmas-2026-crete/?lang=el"
     },
     {
       "id": "stage-92025",
@@ -58345,10 +58351,11 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/12/loulou-768x403.webp",
-        "sourceUrl": "https://stagenews.gr/event/kiki-music-loulou-project-piraeus-academy-athina-dekemvrios-2026/2026-12-19/",
-        "authority": "publisher",
-        "kind": "production-photo"
+        "url": "https://www.more.com/getattachment/4420EE86-C9B9-4258-87FE-45EB6FA05A0C/evg_loulouprojectpresentskiki_1609_3751.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "authority": "ticket",
+        "kind": "poster",
+        "checkedAt": "2026-12-14T21:44:00.925Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/kiki-music-loulou-project-piraeus-academy-athina-dekemvrios-2026/2026-12-19/",
@@ -58445,10 +58452,11 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/09/fan.jpg",
-        "sourceUrl": "https://stagenews.gr/event/fann-tour-2026-3/",
-        "authority": "publisher",
-        "kind": "production-photo"
+        "url": "https://www.more.com/getattachment/BCFA97C9-1AF5-40DA-9B1E-9BC4452A1175/evg_fanntour2026_1820_4594.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "authority": "ticket",
+        "kind": "poster",
+        "checkedAt": "2026-12-14T21:44:00.925Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/fann-tour-2026-3/",
@@ -58655,10 +58663,11 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/12/mungos.webp",
-        "sourceUrl": "https://stagenews.gr/event/mungos-hi-fi-athens-dub-club-vol-2-irie-action-sound-system-arch-club-dekemvrios-2026/",
-        "authority": "publisher",
-        "kind": "production-photo"
+        "url": "https://www.more.com/getattachment/944FE5DE-F91C-4191-85B7-6A5273C7AC00/evg_mungoshifiuk-athensdubclu_1632_4963.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "authority": "ticket",
+        "kind": "poster",
+        "checkedAt": "2026-12-14T21:44:00.925Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/mungos-hi-fi-athens-dub-club-vol-2-irie-action-sound-system-arch-club-dekemvrios-2026/",
@@ -58805,10 +58814,11 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/10/mpouzoukiastinpista-768x233.webp",
-        "sourceUrl": "https://stagenews.gr/event/bouzoukia-stin-pista-4/2026-12-19/",
+        "url": "https://stream.ticketservices.gr/www.ticketservices.gr/pictures/original/b_69334_or_bouzoukia-crete-xmas-banner.jpg",
+        "sourceUrl": "https://www.ticketservices.gr/event/bouzoukia-stin-pista-xmas-2026-crete/?lang=el",
         "authority": "publisher",
-        "kind": "production-photo"
+        "kind": "poster",
+        "checkedAt": "2026-12-14T21:44:00.925Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/bouzoukia-stin-pista-4/2026-12-19/",
@@ -58821,7 +58831,8 @@
         "checkedAt": "2026-12-14T14:19:03.859Z",
         "url": "https://stagenews.gr/event/bouzoukia-stin-pista-4/2026-12-19/",
         "result": "no-future-dated-event"
-      }
+      },
+      "ticketUrl": "https://www.ticketservices.gr/event/bouzoukia-stin-pista-xmas-2026-crete/?lang=el"
     },
     {
       "id": "stage-10014905",
@@ -59005,10 +59016,11 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/11/Gymna_Kalodia.webp",
-        "sourceUrl": "https://stagenews.gr/event/gymna-kalodia-2/",
-        "authority": "publisher",
-        "kind": "production-photo"
+        "url": "https://www.more.com/getattachment/E14D9E0C-87C7-48BD-B531-D766C7FB6B93/evg_gumnakalodialiveesunantes_2206_3608.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "authority": "ticket",
+        "kind": "poster",
+        "checkedAt": "2026-12-14T21:44:00.925Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/gymna-kalodia-2/",
@@ -59105,10 +59117,11 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/12/voutsikakis-768x233.webp",
-        "sourceUrl": "https://stagenews.gr/event/thodoris-voutsikakis-lina-nikolakopoulou-ta-fota-tis-giortis-gazarte-roof-stage-dekemvrios-2026/2026-12-20/",
+        "url": "https://stream.ticketservices.gr/www.ticketservices.gr/pictures/original/b_68929_or_Tragoydisths%20katw%20apo%20kokkina%20fwta-1.jpg",
+        "sourceUrl": "https://www.ticketservices.gr/event/ta-fota-tis-giortis-dimos-volou/?lang=el",
         "authority": "publisher",
-        "kind": "production-photo"
+        "kind": "poster",
+        "checkedAt": "2026-12-14T21:44:00.925Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/thodoris-voutsikakis-lina-nikolakopoulou-ta-fota-tis-giortis-gazarte-roof-stage-dekemvrios-2026/2026-12-20/",
@@ -59121,7 +59134,8 @@
         "checkedAt": "2026-12-14T14:19:03.859Z",
         "url": "https://stagenews.gr/event/thodoris-voutsikakis-lina-nikolakopoulou-ta-fota-tis-giortis-gazarte-roof-stage-dekemvrios-2026/2026-12-20/",
         "result": "no-future-dated-event"
-      }
+      },
+      "ticketUrl": "https://www.ticketservices.gr/event/ta-fota-tis-giortis-dimos-volou/?lang=el"
     },
     {
       "id": "stage-10013556",
@@ -59155,10 +59169,11 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/10/koufoudakis.webp",
-        "sourceUrl": "https://stagenews.gr/event/anamesa-se-chalasmata/2026-12-20/",
+        "url": "https://stream.ticketservices.gr/www.ticketservices.gr/pictures/original/b_67890_or_posttt.jpg",
+        "sourceUrl": "https://www.ticketservices.gr/event/baumstrasse-anamesa-se-xalasmata/?lang=el",
         "authority": "publisher",
-        "kind": "production-photo"
+        "kind": "poster",
+        "checkedAt": "2026-12-14T21:44:00.925Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/anamesa-se-chalasmata/2026-12-20/",
@@ -59171,7 +59186,8 @@
         "checkedAt": "2026-12-14T14:19:03.859Z",
         "url": "https://stagenews.gr/event/anamesa-se-chalasmata/2026-12-20/",
         "result": "no-future-dated-event"
-      }
+      },
+      "ticketUrl": "https://www.ticketservices.gr/event/baumstrasse-anamesa-se-xalasmata/?lang=el"
     },
     {
       "id": "stage-10014087",
