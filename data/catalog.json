@@ -2609,11 +2609,11 @@
         "checkedAt": "2026-12-15T14:00:22.696Z"
       },
       "poster": {
-        "url": "https://www.more.com/site/images/blank.png",
+        "url": "https://www.more.com/getattachment/42DCC97F-A275-4CF7-BCEF-AB02697FC298/evg_sophiamanousake-gazarte_1246_5567.png?width=300",
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-09T18:30:30.329Z"
+        "checkedAt": "2026-12-16T00:49:50.167Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-15T14:00:22.696Z",
@@ -36623,11 +36623,10 @@
       ],
       "reviews": [],
       "poster": {
-        "url": "https://www.more.com/getattachment/ec64cd3e-48e0-47d0-86bf-fe8f9ce0269c",
-        "sourceUrl": "https://www.more.com/gr-el/music/nouvelle-vague-2/",
-        "authority": "ticket",
-        "kind": "poster",
-        "checkedAt": "2026-12-07T16:22:59.768Z"
+        "url": "https://www.fuzzclub.gr/wp-content/uploads/2026/10/13-NV-Alonya-Nika-%C2%A9Valentine-Gautier.jpg",
+        "sourceUrl": "https://www.fuzzclub.gr/event/nouvelle-vague-2026/",
+        "authority": "official",
+        "kind": "production-photo"
       },
       "descriptionSource": {
         "url": "https://www.fuzzclub.gr/events/2026-12-12/",
@@ -44449,7 +44448,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/stratovarius-visions-30th-anniv-in-athens/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-13T19:36:03.575Z"
+        "checkedAt": "2026-12-16T00:49:50.167Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -45706,7 +45705,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/offer/alkinoos-ioannidis-floyd-live-music-venue/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-13T19:36:03.575Z"
+        "checkedAt": "2026-12-16T00:49:50.167Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -52518,10 +52517,11 @@
       "end": "2026-12-14",
       "season": "2026",
       "poster": {
-        "url": "https://tickets.public.gr/getattachment/6df97ec2-54c0-41b2-a734-e3f496c1e608/play_image.png",
-        "sourceUrl": "https://tickets.public.gr/gr-el/venues/gazarte/",
+        "url": "https://www.more.com/getattachment/6df97ec2-54c0-41b2-a734-e3f496c1e608",
+        "sourceUrl": "https://www.more.com/gr-el/music/alkistis-protopsalti-nikos-portokaloglou/",
         "authority": "ticket",
-        "kind": "production-photo"
+        "kind": "poster",
+        "checkedAt": "2026-12-16T00:49:50.167Z"
       },
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/alkistis-protopsalti-nikos-portokaloglou/",
       "scheduleKnown": true,
@@ -58174,10 +58174,11 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/12/Gustav-Rodo-toy-Anemoy.jpg",
-        "sourceUrl": "https://stagenews.gr/event/rodo-tou-anemou/2026-12-18/",
+        "url": "https://stream.ticketservices.gr/www.ticketservices.gr/pictures/original/b_68788_or_Gustav%20-%20Rodo%20toy%20Anemoy%20-%20banner%20851x315.jpg",
+        "sourceUrl": "https://www.ticketservices.gr/event/rodo-tou-anemou/?lang=el",
         "authority": "publisher",
-        "kind": "production-photo"
+        "kind": "poster",
+        "checkedAt": "2026-12-16T00:49:50.167Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/rodo-tou-anemou/2026-12-18/",
@@ -58275,10 +58276,11 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/10/mpouzoukiastinpista-768x233.webp",
-        "sourceUrl": "https://stagenews.gr/event/bouzoukia-stin-pista-4/2026-12-18/",
+        "url": "https://stream.ticketservices.gr/www.ticketservices.gr/pictures/original/b_69334_or_bouzoukia-crete-xmas-banner.jpg",
+        "sourceUrl": "https://www.ticketservices.gr/event/bouzoukia-stin-pista-xmas-2026-crete/?lang=el",
         "authority": "publisher",
-        "kind": "production-photo"
+        "kind": "poster",
+        "checkedAt": "2026-12-16T00:49:50.167Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/bouzoukia-stin-pista-4/2026-12-18/",
@@ -58837,10 +58839,11 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/10/mpouzoukiastinpista-768x233.webp",
-        "sourceUrl": "https://stagenews.gr/event/bouzoukia-stin-pista-4/2026-12-19/",
+        "url": "https://stream.ticketservices.gr/www.ticketservices.gr/pictures/original/b_69334_or_bouzoukia-crete-xmas-banner.jpg",
+        "sourceUrl": "https://www.ticketservices.gr/event/bouzoukia-stin-pista-xmas-2026-crete/?lang=el",
         "authority": "publisher",
-        "kind": "production-photo"
+        "kind": "poster",
+        "checkedAt": "2026-12-16T00:49:50.167Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/bouzoukia-stin-pista-4/2026-12-19/",
@@ -59139,10 +59142,11 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/12/voutsikakis-768x233.webp",
-        "sourceUrl": "https://stagenews.gr/event/thodoris-voutsikakis-lina-nikolakopoulou-ta-fota-tis-giortis-gazarte-roof-stage-dekemvrios-2026/2026-12-20/",
+        "url": "https://stream.ticketservices.gr/www.ticketservices.gr/pictures/original/b_68929_or_Tragoydisths%20katw%20apo%20kokkina%20fwta-1.jpg",
+        "sourceUrl": "https://www.ticketservices.gr/event/ta-fota-tis-giortis-dimos-volou/?lang=el",
         "authority": "publisher",
-        "kind": "production-photo"
+        "kind": "poster",
+        "checkedAt": "2026-12-16T00:49:50.167Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/thodoris-voutsikakis-lina-nikolakopoulou-ta-fota-tis-giortis-gazarte-roof-stage-dekemvrios-2026/2026-12-20/",
@@ -59190,10 +59194,11 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/10/koufoudakis.webp",
-        "sourceUrl": "https://stagenews.gr/event/anamesa-se-chalasmata/2026-12-20/",
+        "url": "https://stream.ticketservices.gr/www.ticketservices.gr/pictures/original/b_67890_or_posttt.jpg",
+        "sourceUrl": "https://www.ticketservices.gr/event/baumstrasse-anamesa-se-xalasmata/?lang=el",
         "authority": "publisher",
-        "kind": "production-photo"
+        "kind": "poster",
+        "checkedAt": "2026-12-16T00:49:50.167Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/anamesa-se-chalasmata/2026-12-20/",
@@ -59771,7 +59776,7 @@
       "genre": "Live μουσική",
       "area": "Γκάζι",
       "address": "Βουτάδων 34",
-      "description": "",
+      "description": "<p>ΑΛΚΗΣΤΙΣ ΠΡΩΤΟΨΑΛΤΗ - ΝΙΚΟΣ ΠΟΡΤΟΚΑΛΟΓΛΟΥ ΔΕΥΤΕΡΑ 23 ΝΟΕΜΒΡΙΟΥ ΚΑΙ ΚΑΘΕ ΔΕΥΤΕΡΑ | gazarte origin stage 20 χρόνια gazarte. Κι όμως, τώρα ξεκινάμε.",
       "cast": [],
       "reviews": [],
       "sources": [
@@ -59793,10 +59798,17 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/10/20xroniagazarte.webp",
-        "sourceUrl": "https://stagenews.gr/event/alkistis-protopsalti-nikos-portokaloglou/2026-12-21/",
+        "url": "https://www.more.com/getattachment/6DF97EC2-54C0-41B2-A734-E3F496C1E608/evg_alkistisprotopsalte-nikos_1838_1881.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "authority": "ticket",
+        "kind": "poster",
+        "checkedAt": "2026-12-16T00:49:50.167Z"
+      },
+      "descriptionSource": {
+        "kind": "source-excerpt",
         "authority": "publisher",
-        "kind": "production-photo"
+        "url": "https://stagenews.gr/event/alkistis-protopsalti-nikos-portokaloglou/2026-12-21/",
+        "checkedAt": "2026-12-16T00:45:03.872Z"
       }
     },
     {
