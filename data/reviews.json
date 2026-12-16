@@ -407,7 +407,21 @@
         "type": "editorial",
         "checkedAt": "2026-12-10T03:36:39.953Z"
       }
+    ],
+    "ath-10091903": [
+      {
+        "author": "Τόνια Τσαμούρη",
+        "publishedAt": "2026-12-14",
+        "url": "https://www.athinorama.gr/theatre/theatre-reviews/3082552/kritiki-mantepse-poso-s-agapo/",
+        "source": "athinorama.gr",
+        "summary": "Ο Σωτήρης Τσαφούλιας επέλεξε να σκηνοθετήσει ένα τρυφερό έργο το οποίο όμως ασχολείται με ένα πολύ δύσκολο θέμα.…",
+        "score": 3.5,
+        "scale": 5,
+        "id": "review-f74fd9c50ab0f725",
+        "type": "editorial",
+        "checkedAt": "2026-12-16T21:22:37.527Z"
+      }
     ]
   },
-  "checkedAt": "2026-12-16T08:48:52.911Z"
+  "checkedAt": "2026-12-16T21:22:37.527Z"
 }
