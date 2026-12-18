@@ -355,8 +355,8 @@
       "audienceCheckedAt": "2026-10-26",
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/ioulietta_i-10091817/#UserRreviews",
       "poster": {
-        "url": "https://www.athinorama.gr/lmnts/events/theatre/10091817/list.jpg",
-        "sourceUrl": "https://www.athinorama.gr/theatre/performance/ioulietta_i-10091817/",
+        "url": "https://www.monopoli.gr/wp-content/uploads/2026/09/ioulietta-i-me-ti-thalassini-vostantzoglou-sto-theatro-mets.jpg",
+        "sourceUrl": "https://www.monopoli.gr/2026/09/10/showtimes/theatre/985799/ioulietta-i-i-saikspiriki-iroida-allios-se-enan-monologo-sto-theatro-mets/",
         "authority": "publisher",
         "kind": "production-photo"
       },
@@ -2608,10 +2608,11 @@
         "checkedAt": "2026-12-18T05:30:02.355Z"
       },
       "poster": {
-        "url": "https://tickets.public.gr/getattachment/42dcc97f-a275-4cf7-bcef-ab02697fc298/play_image.png",
-        "sourceUrl": "https://tickets.public.gr/gr-el/venues/gazarte/",
+        "url": "https://www.more.com/getattachment/42DCC97F-A275-4CF7-BCEF-AB02697FC298/evg_sophiamanousake-gazarte_1246_5567.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
-        "kind": "production-photo"
+        "kind": "poster",
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-18T05:30:02.355Z",
@@ -18902,8 +18903,8 @@
       "reviews": [],
       "sourceProductionId": "10091787",
       "poster": {
-        "url": "https://www.athinorama.gr/lmnts/events/theatre/10090736/list.jpg",
-        "sourceUrl": "https://www.athinorama.gr/theatre/performance/o_pinakas-10090736/",
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/e2/e284808820e52c72e43f8cea17da3b37_%CE%9F%20%CE%A0%CE%99%CE%9D%CE%91%CE%9A%CE%91%CE%A3%20site1920%CE%A71080-2.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/o_pinakas-10091787/",
         "authority": "publisher",
         "kind": "production-photo"
       },
@@ -31881,7 +31882,7 @@
       "cast": [
         "Organization"
       ],
-      "description": "<p>O Mareux έρχεται στην Αθήνα για το πρώτο του show στη χώρα μας, την Τρίτη 3 Νοεμβρίου, στο Floyd Live Music Venue. Ο Αμερικανός, ιρανικής καταγωγής, Aryan Ashtiani ηγείται του νέου darkwave και synth-pop κύματος [&hellip;]</p>\\n",
+      "description": "Ο Αμερικανός, ιρανικής καταγωγής, Aryan Ashtiani ηγείται του νέου darkwave και synth-pop κύματος που αναζωπύρωσε το ενδιαφέρον μιας νέας γενιάς ακροατών, εισχωρώντας παράλληλα σε κοινά πολύ διαφορετικών μουσικών ειδών.",
       "season": "2026–2027",
       "start": "2026-11-03",
       "end": "2026-11-03",
@@ -31929,10 +31930,10 @@
       ],
       "reviews": [],
       "descriptionSource": {
-        "url": "https://www.floyd.gr/event/mareux/",
         "kind": "source-excerpt",
-        "authority": "official",
-        "checkedAt": "2026-12-18T05:30:02.355Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/mareux-11000013/",
+        "checkedAt": "2026-12-18T10:47:39.190Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-18T05:30:02.355Z",
@@ -33540,7 +33541,7 @@
       "cast": [
         "Organization"
       ],
-      "description": "<p>DA TI ΠΑΡΑΣΚΕΥΗ 30 ΟΚΤΩΒΡΙΟΥ 2026 FUZZ CLUB «Ο DA TI για πρώτη φορά live στην Ελλάδα!» Ο DA TI, ο ανερχόμενος pop καλλιτέχνης πίσω από το viral hit “Take [&hellip;]</p>\\n",
+      "description": "Ο ανερχόμενος pop καλλιτέχνης DA TI, που ξεχώρισε μέσα από το viral hit \"Take Me There\", έρχεται για πρώτη φορά στην Ελλάδα.",
       "season": "2026–2027",
       "start": "2026-10-30",
       "end": "2026-10-30",
@@ -33599,10 +33600,10 @@
       ],
       "reviews": [],
       "descriptionSource": {
-        "url": "https://www.fuzzclub.gr/event/da-ti/",
         "kind": "source-excerpt",
-        "authority": "official",
-        "checkedAt": "2026-12-18T05:30:02.355Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/da_ti-11000091/",
+        "checkedAt": "2026-12-18T10:47:39.190Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-18T05:30:02.355Z",
@@ -36120,7 +36121,7 @@
       "cast": [
         "Organization"
       ],
-      "description": "<p>ΕΙΣΙΤΗΡΙA   The Jazz Side of Mimis Plessas -  Georgios Tsolis Quartet Ερμηνεύουν η Εύη Σιαμαντά & ο Σπύρος Κλείσσας Συμμετέχει η Ελένη Πέτα Καλεσμένη...</p>\\n",
+      "description": "Ο πιανίστας και συνθέτης Γιώργος Τσώλης, με το κουαρτέτο του, συναντά τους Εύη Σιαμαντά, Σπύρο Κλείσσα και Ελένη Πέτα, ενώ στη σκηνή θα βρεθούν ως καλεσμένοι ο Βασίλης Λέκκας, ο Τάσης Χριστογιαννόπουλος και η Ανδριάνα Μπάμπαλη. Αγαπημένα τραγούδια του σπουδαίου συνθέτη, από το «Ένας ουρανός μ’ αστέρια» μέχρι το «Θα πιω απόψε το φεγγάρι», επιστρέφουν μέσα από νέες ενορχηστρώσεις που συνδέουν την ελληνική jazz παράδοση με το σήμερα.",
       "season": "2026–2027",
       "start": "2027-01-08",
       "end": "2027-01-11",
@@ -36180,10 +36181,10 @@
       ],
       "reviews": [],
       "descriptionSource": {
-        "url": "https://www.halfnote.gr/event/the-jazz-side-of-mimis-plessas-georgios-tsolis-quartet/2027-01-11/",
         "kind": "source-excerpt",
-        "authority": "official",
-        "checkedAt": "2026-12-18T05:30:02.355Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/the_jazz_side_of_mimis_plessas_-_georgios_tsolis_quartet-11000179/",
+        "checkedAt": "2026-12-18T10:47:39.190Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-18T05:30:02.355Z",
@@ -37397,10 +37398,11 @@
         "checkedAt": "2026-12-18T05:30:02.355Z"
       },
       "poster": {
-        "url": "https://www.floyd.gr/wp-content/uploads/2026/09/slider.jpg",
-        "sourceUrl": "https://www.floyd.gr/event/eddie-dark/",
-        "authority": "official",
-        "kind": "production-photo"
+        "url": "https://www.more.com/getattachment/2F803122-C94C-40F2-851F-227B5B8A3545/evg_eddiedarkpigskaputatklakaz_1154_5944.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "authority": "ticket",
+        "kind": "poster",
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -37489,7 +37491,7 @@
       "cast": [
         "Organization"
       ],
-      "description": "<p>Chelsea Wolfe | Σάββατο 19 /12 | Floyd Live Music Venue Special guest: A.A. Williams.",
+      "description": "Η καθηλωτική Αμερικανίδα τραγουδίστρια, συνθέτρια και μουσικός παραμένει μοναδική στη δημιουργία εμβυθιστικών κόσμων, εκεί όπου το σκοτάδι και η ομορφιά συνυπάρχουν αξεχώριστα.",
       "start": "2026-12-19",
       "end": "2026-12-19",
       "dates": [
@@ -37517,10 +37519,10 @@
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/chelsea-wolfe2026/",
       "season": "2026–2027",
       "descriptionSource": {
-        "url": "https://www.floyd.gr/event/chelsea-wolfe/",
         "kind": "source-excerpt",
-        "authority": "official",
-        "checkedAt": "2026-12-18T05:30:02.355Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/chelsea_wolfe-11000879/",
+        "checkedAt": "2026-12-18T10:47:39.190Z"
       },
       "poster": {
         "url": "https://www.more.com/getattachment/5bed9637-98e6-45d4-9cb3-d80e18547cd8",
@@ -37644,7 +37646,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/black-veil-brides2027",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-17T11:19:53.183Z"
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -37700,7 +37702,7 @@
         "sourceUrl": "https://www.more.com/gr-el/standupcomedy/dylan-moran-looking-for-trouble-in-athens/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-14T21:44:00.925Z"
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -37752,11 +37754,11 @@
         "checkedAt": "2026-12-18T05:30:02.355Z"
       },
       "poster": {
-        "url": "https://www.more.com/getattachment/29FB6AC3-1A08-4826-86E6-662784FB6520/evg_soen_1232_750.png?width=300",
-        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "url": "https://www.more.com/getattachment/29fb6ac3-1a08-4826-86e6-662784fb6520",
+        "sourceUrl": "https://www.more.com/gr-el/music/soen/2027",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-17T11:19:53.183Z"
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -40318,10 +40320,11 @@
         "checkedAt": "2026-12-18T05:30:02.355Z"
       },
       "poster": {
-        "url": "https://www.floyd.gr/wp-content/uploads/2026/11/cropped-image-1-8.jpg",
-        "sourceUrl": "https://www.floyd.gr/event/dio-miden-dio-miden-floyd/",
-        "authority": "official",
-        "kind": "production-photo"
+        "url": "https://www.more.com/getattachment/9750fc5a-0752-4ac5-a517-7587bf3f674c",
+        "sourceUrl": "https://www.more.com/gr-el/music/dio-miden-dio-miden-floyd/",
+        "authority": "ticket",
+        "kind": "poster",
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -43010,7 +43013,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/villagers-of-ioannina-city/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-17T11:19:53.183Z"
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -45762,7 +45765,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/offer/alkinoos-ioannidis-floyd-live-music-venue/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-16T15:43:18.799Z"
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -46263,7 +46266,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/skiadareses-fuzz-club/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-16T15:43:18.799Z"
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -46623,7 +46626,7 @@
           "lastCheckedAt": "2026-12-18T05:30:02.355Z"
         }
       ],
-      "description": "<p>ΕΙΣΙΤΗΡΙA   Ο Έλληνας πιανίστας και συνθέτης Andronikos, με έδρα τη Βαρκελώνη, παρουσιάζει το πρώτο προσωπικό του album «Short Stories» στη σκηνή του Half Note...</p>\\n",
+      "description": "Μαζί με το κουαρτέτο του, μεταφέρει στην Αθήνα μικρές μουσικές ιστορίες που συνδέουν τη σύγχρονη jazz με το blues, το rock και την κλασική μουσική.",
       "dates": [
         {
           "date": "2026-12-07",
@@ -46642,10 +46645,10 @@
         "kind": "production-photo"
       },
       "descriptionSource": {
-        "url": "https://www.halfnote.gr/event/andronikos-quartet-short-stories/",
         "kind": "source-excerpt",
-        "authority": "official",
-        "checkedAt": "2026-12-18T05:30:02.355Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/andronikos_quartet_short_stories-11000670/",
+        "checkedAt": "2026-12-18T10:47:39.190Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -46917,7 +46920,7 @@
           "lastCheckedAt": "2026-12-18T05:30:02.355Z"
         }
       ],
-      "description": "<p>ΕΙΣΙΤΗΡΙA   Οι Jeepers Creepers Band έρχονται στο Half Note Jazz Club, την Πέμπτη 17 Δεκεμβρίου, για μια βραδιά με γιορτινή διάθεση, ζωηρό swing και...</p>\\n",
+      "description": "Παρουσιάζουν μεγάλες επιτυχίες της εποχής του swing σε δικές τους ενορχηστρώσεις αλλά και πρωτότυπες συνθέσεις. Mαζί τους ο Andrew Stephens στην τρομπέτα από τη Νέα Υόρκη.",
       "dates": [
         {
           "date": "2026-12-17",
@@ -46937,10 +46940,10 @@
         "checkedAt": "2026-12-17T11:19:53.183Z"
       },
       "descriptionSource": {
-        "url": "https://www.halfnote.gr/event/jeepers-creepers-live/",
         "kind": "source-excerpt",
-        "authority": "official",
-        "checkedAt": "2026-12-18T05:30:02.355Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/jeepers_creepers-10084484/",
+        "checkedAt": "2026-12-18T10:47:39.190Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -47144,10 +47147,11 @@
       "scheduleKnown": true,
       "season": "2026",
       "poster": {
-        "url": "https://www.halfnote.gr/wp-content/uploads/2026/10/more2-4.jpg",
-        "sourceUrl": "https://www.halfnote.gr/event/allan-harris-quintet/2026-12-27/",
-        "authority": "official",
-        "kind": "production-photo"
+        "url": "https://www.more.com/getattachment/9842f6ea-5680-4de9-9833-3dbfdf1447fd",
+        "sourceUrl": "https://www.more.com/gr-el/music/allan-harris-quintet-singsnat-king-cole-christmas-more/",
+        "authority": "ticket",
+        "kind": "poster",
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/allan-harris-quintet/2026-12-27/",
@@ -47274,10 +47278,11 @@
       "scheduleKnown": true,
       "season": "2026",
       "poster": {
-        "url": "https://www.halfnote.gr/wp-content/uploads/2026/10/more2-3.jpg",
-        "sourceUrl": "https://www.halfnote.gr/event/jumpin-up-3/2027-01-04/",
-        "authority": "official",
-        "kind": "production-photo"
+        "url": "https://www.more.com/getattachment/1D4F6672-79C1-404C-9AEA-ECE3D89DFF6C/evg_jumpinup_1231_899.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "authority": "ticket",
+        "kind": "poster",
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/jumpin-up-3/2027-01-04/",
@@ -47332,7 +47337,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-14T21:44:00.925Z"
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/quad-piano-trio-5/",
@@ -47387,7 +47392,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-14T21:44:00.925Z"
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/opera-chaotique-the-comeback/",
@@ -47668,7 +47673,7 @@
           "lastCheckedAt": "2026-12-18T05:30:02.355Z"
         }
       ],
-      "description": "<p>Pie In The Sky Proudly PresentsOld Man’s Child - Για πρώτη φορά στην Αθήνα!Σάββατο 18 ΔεκεμβρίουGagarin205Special guests : Yoth IriaOpening Act : DecipherΤιμές εισιτηρίων :Limited Early Bird : 37€General Presale&hellip;</p>\\n",
+      "description": "Ένα από τα πιο επιδραστικά ονόματα του νορβηγικού black metal με επικεφαλής τον Galder, παρουσιάζουν για πρώτη φορά live στην Αθήνα τη σκοτεινή, συμφωνική και ατμοσφαιρική πλευρά της δισκογραφίας τους.",
       "dates": [
         {
           "date": "2026-12-18",
@@ -47688,10 +47693,10 @@
         "checkedAt": "2026-12-10T20:18:33.737Z"
       },
       "descriptionSource": {
-        "url": "https://gagarin205.gr/event/old-mans-child/",
         "kind": "source-excerpt",
-        "authority": "official",
-        "checkedAt": "2026-12-18T05:30:02.355Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/old_mans_child-11000882/",
+        "checkedAt": "2026-12-18T10:47:39.190Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -47742,10 +47747,11 @@
       "scheduleKnown": true,
       "season": "2026",
       "poster": {
-        "url": "https://gagarin205.gr/wp-content/uploads/2026/07/GOD-IS-AN-ASTRONAUT-NO_CLEAR_MIND.jpg",
-        "sourceUrl": "https://gagarin205.gr/event/jameson-connects-god-is-an-astronaut/",
-        "authority": "official",
-        "kind": "production-photo"
+        "url": "https://www.more.com/getattachment/2E14EF20-66AB-48A1-94BE-BB93103A5F51/evg_jamesonconnectsgodisanast_1509_854.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "authority": "ticket",
+        "kind": "poster",
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "descriptionSource": {
         "url": "https://gagarin205.gr/event/jameson-connects-god-is-an-astronaut/",
@@ -47851,10 +47857,11 @@
       "scheduleKnown": true,
       "season": "2026",
       "poster": {
-        "url": "https://gagarin205.gr/wp-content/uploads/2026/11/TANG-RAM.jpg",
-        "sourceUrl": "https://gagarin205.gr/event/tang-ram/",
-        "authority": "official",
-        "kind": "production-photo"
+        "url": "https://www.more.com/getattachment/7EC09B7A-46D4-461E-87C9-519158DCC2D0/evg_tang-ram27yearsanniversar_1822_4594.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "authority": "ticket",
+        "kind": "poster",
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "descriptionSource": {
         "url": "https://gagarin205.gr/event/tang-ram/",
@@ -48341,10 +48348,11 @@
       "scheduleKnown": true,
       "season": "2027",
       "poster": {
-        "url": "https://gagarin205.gr/wp-content/uploads/2026/11/RAMMENOS_ASSOS.jpg",
-        "sourceUrl": "https://gagarin205.gr/event/rammenos-assos/",
-        "authority": "official",
-        "kind": "production-photo"
+        "url": "https://stream.ticketservices.gr/www.ticketservices.gr/pictures/original/b_69932_or_EVENT_ALL_VW2.jpg",
+        "sourceUrl": "https://www.ticketservices.gr/event/rammenos-assos-tour-2027/?lang=el",
+        "authority": "publisher",
+        "kind": "poster",
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "ticketUrl": "https://www.ticketservices.gr/event/rammenos-assos-tour-2027/?lang=el",
       "descriptionSource": {
@@ -48396,10 +48404,11 @@
       "scheduleKnown": true,
       "season": "2027",
       "poster": {
-        "url": "https://gagarin205.gr/wp-content/uploads/2026/12/GRANDSON-jameson-connects.jpg",
-        "sourceUrl": "https://gagarin205.gr/event/grandson-2/",
-        "authority": "official",
-        "kind": "production-photo"
+        "url": "https://www.more.com/getattachment/C605A7ED-319D-4171-9BAE-5BCA051013FC/evg_jamesonconnectsgrandson_1328_854.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "authority": "ticket",
+        "kind": "poster",
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "descriptionSource": {
         "url": "https://gagarin205.gr/event/grandson-2/",
@@ -49525,7 +49534,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-12T20:12:15.856Z"
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "descriptionSource": {
         "url": "https://www.fuzzclub.gr/event/gaerea/",
@@ -57449,7 +57458,7 @@
         "sourceUrl": "https://www.more.com/gr-el/standupcomedy/iliza-shlesinger-free-nights-weekends/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-11T21:30:33.109Z"
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -58174,7 +58183,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-17T11:19:53.183Z"
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/kato-apo-to-dentro-roots-n-blues/",
@@ -58284,7 +58293,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-14T21:44:00.925Z"
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/playgrounded-2/",
@@ -58335,7 +58344,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-14T21:44:00.925Z"
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/gadless-foyer-sessions/",
@@ -58432,10 +58441,11 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/12/Gustav-Rodo-toy-Anemoy.jpg",
-        "sourceUrl": "https://stagenews.gr/event/rodo-tou-anemou/2026-12-18/",
+        "url": "https://stream.ticketservices.gr/www.ticketservices.gr/pictures/original/b_68788_or_Gustav%20-%20Rodo%20toy%20Anemoy%20-%20banner%20851x315.jpg",
+        "sourceUrl": "https://www.ticketservices.gr/event/rodo-tou-anemou/?lang=el",
         "authority": "publisher",
-        "kind": "production-photo"
+        "kind": "poster",
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/rodo-tou-anemou/2026-12-18/",
@@ -58533,10 +58543,11 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/10/mpouzoukiastinpista-768x233.webp",
-        "sourceUrl": "https://stagenews.gr/event/bouzoukia-stin-pista-4/2026-12-18/",
+        "url": "https://stream.ticketservices.gr/www.ticketservices.gr/pictures/original/b_69334_or_bouzoukia-crete-xmas-banner.jpg",
+        "sourceUrl": "https://www.ticketservices.gr/event/bouzoukia-stin-pista-xmas-2026-crete/?lang=el",
         "authority": "publisher",
-        "kind": "production-photo"
+        "kind": "poster",
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/bouzoukia-stin-pista-4/2026-12-18/",
@@ -58636,7 +58647,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-17T11:19:53.183Z"
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/kiki-music-loulou-project-piraeus-academy-athina-dekemvrios-2026/2026-12-19/",
@@ -58737,7 +58748,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-14T21:44:00.925Z"
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/fann-tour-2026-3/",
@@ -58954,7 +58965,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-17T11:19:53.183Z"
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "descriptionSource": {
         "url": "https://www.athinorama.gr/music/gig/mungos_hi_fi-11000887/",
@@ -59101,10 +59112,11 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/10/mpouzoukiastinpista-768x233.webp",
-        "sourceUrl": "https://stagenews.gr/event/bouzoukia-stin-pista-4/2026-12-19/",
+        "url": "https://stream.ticketservices.gr/www.ticketservices.gr/pictures/original/b_69334_or_bouzoukia-crete-xmas-banner.jpg",
+        "sourceUrl": "https://www.ticketservices.gr/event/bouzoukia-stin-pista-xmas-2026-crete/?lang=el",
         "authority": "publisher",
-        "kind": "production-photo"
+        "kind": "poster",
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/bouzoukia-stin-pista-4/2026-12-19/",
@@ -59318,7 +59330,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/gymna-kalodia-live-i-synantisi-tou-xeimona/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-17T11:19:53.183Z"
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "descriptionSource": {
         "url": "https://www.athinorama.gr/music/gig/gumna_kalodia-10020514/",
@@ -59422,10 +59434,11 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/12/voutsikakis-768x233.webp",
-        "sourceUrl": "https://stagenews.gr/event/thodoris-voutsikakis-lina-nikolakopoulou-ta-fota-tis-giortis-gazarte-roof-stage-dekemvrios-2026/2026-12-20/",
+        "url": "https://stream.ticketservices.gr/www.ticketservices.gr/pictures/original/b_68929_or_Tragoydisths%20katw%20apo%20kokkina%20fwta-1.jpg",
+        "sourceUrl": "https://www.ticketservices.gr/event/ta-fota-tis-giortis-dimos-volou/?lang=el",
         "authority": "publisher",
-        "kind": "production-photo"
+        "kind": "poster",
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "descriptionSource": {
         "url": "https://www.athinorama.gr/music/gig/thodoris_boutsikakis_-_lina_nikolakopoulou-11000881/",
@@ -59473,10 +59486,11 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/10/koufoudakis.webp",
-        "sourceUrl": "https://stagenews.gr/event/anamesa-se-chalasmata/2026-12-20/",
+        "url": "https://stream.ticketservices.gr/www.ticketservices.gr/pictures/original/b_67890_or_posttt.jpg",
+        "sourceUrl": "https://www.ticketservices.gr/event/baumstrasse-anamesa-se-xalasmata/?lang=el",
         "authority": "publisher",
-        "kind": "production-photo"
+        "kind": "poster",
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/anamesa-se-chalasmata/2026-12-20/",
@@ -60343,11 +60357,11 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://www.more.com/getattachment/0086B380-E452-4ABA-A2C6-1819FB0B5040/evg_ghostfacekillahliveinathe_1352_1881.png?width=300",
-        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "url": "https://www.more.com/getattachment/0086b380-e452-4aba-a2c6-1819fb0b5040",
+        "sourceUrl": "https://www.more.com/gr-el/music/ghostface-killah-live-in-athens/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-17T11:19:53.183Z"
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "descriptionSource": {
         "url": "https://www.athinorama.gr/music/gig/ghostface_killah-11000890/",
@@ -60401,11 +60415,11 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://www.more.com/getattachment/D9E6AE52-C2D7-4481-9DBF-3326341012FF/evg_aggeliketoumpanakekukloik_1950_3608.png?width=300",
-        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "url": "https://www.more.com/getattachment/d9e6ae52-c2d7-4481-9dbf-3326341012ff",
+        "sourceUrl": "https://www.more.com/gr-el/music/aggeliki-toumpanaki-live-kykloi-koinotites/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-17T11:19:53.183Z"
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "descriptionSource": {
         "url": "https://www.athinorama.gr/music/gig/aggeliki_toumpanaki-10088351/",
@@ -61719,7 +61733,7 @@
       "genre": "Live μουσική",
       "area": "Βοτανικός",
       "address": "Σερβίων 8 (2ος όροφος), Βοτανικός",
-      "description": "&Omicron;&iota; Men in Exile &epsilon;&pi;&iota;&sigma;&tau;&rho;έ&phi;&omicron;&upsilon;&nu;",
+      "description": "Το τρίο των Θοδωρή Ζιάρκα (κοντραμπάσο), Μανούσου Κλαπάκη (κρουστά) και Πάνου Σκουτέρη (κλαρίνο) εξερευνά τα όρια ανάμεσα στην ελληνική παραδοσιακή μουσική και τον σύγχρονο αυτοσχεδιασμό. Το 2025 κυκλοφόρησαν το πρώτο τους πειραματικό EP-album Exile I, ενώ έχουν ήδη παρουσιάσει τη δουλειά τους σε σκηνές της Ολλανδίας, του Βελγίου και της Τσεχίας.",
       "cast": [],
       "reviews": [],
       "sources": [
@@ -61754,10 +61768,10 @@
       "season": "2026",
       "scheduleKnown": true,
       "descriptionSource": {
-        "url": "https://www.ticketservices.gr/event/baumstrasse-men-in-exile/?lang=el",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-18T05:30:02.355Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/men_in_exile-10087959/",
+        "checkedAt": "2026-12-18T10:47:39.190Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-18T05:30:02.355Z",
@@ -62285,7 +62299,7 @@
       "genre": "Live μουσική",
       "area": "Καλλιθέα",
       "address": "Κέντρο Πολιτισμού - Ίδρυμα «Σταύρος Νιάρχος», Λεωφ. Συγγρού 364, Καλλιθέα",
-      "description": "&Omicron;&iota; &nu;έ&omicron;&iota;",
+      "description": "Η διαπολιτισμική συμφωνική ορχήστρα και χορωδία του El Sistema Greece επαναπροσεγγίζουν σε αυτή τη συναυλία διαχρονικές pop επιτυχίες της δεκαετίας του '80, από τα Take On Me των A–ha έως το Smooth Operator της Sade. Το πρόγραμμα, με τίτλο HOLLY JOLLY 80s, συνδέει τα τραγούδια με τη γιορτινή περίοδο των Χριστουγέννων και τα παρουσιάζει σε νέα ενορχηστρωτική εκδοχή.",
       "cast": [],
       "reviews": [],
       "sources": [
@@ -62320,10 +62334,10 @@
       "season": "2026",
       "scheduleKnown": true,
       "descriptionSource": {
-        "url": "https://www.ticketservices.gr/event/cosmos-el-sistema-greece-holly-jolly-80s/?lang=el",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-18T05:30:02.355Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/cosmos_el_sistema_greece_holly_jolly_80s-11000759/",
+        "checkedAt": "2026-12-18T10:47:39.190Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-18T05:30:02.355Z",
@@ -62452,10 +62466,11 @@
       "end": "2026-12-22",
       "season": "2026",
       "poster": {
-        "url": "https://tickets.public.gr/getattachment/42dcc97f-a275-4cf7-bcef-ab02697fc298/play_image.png",
-        "sourceUrl": "https://tickets.public.gr/gr-el/venues/gazarte/",
+        "url": "https://www.more.com/getattachment/42dcc97f-a275-4cf7-bcef-ab02697fc298",
+        "sourceUrl": "https://www.more.com/gr-el/music/sofia-manousaki-gazarte-christmas/",
         "authority": "ticket",
-        "kind": "production-photo"
+        "kind": "poster",
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/sofia-manousaki-gazarte-christmas/",
       "scheduleKnown": true,
@@ -62710,7 +62725,7 @@
       "genre": "Live μουσική",
       "area": "Βικτώρια",
       "address": "Ηπείρου 48 & Αχαρνών, Βικτώρια",
-      "description": "&Phi;έ&tau;&omicron;&sigmaf; &sigma;&tau;&iota;&sigmaf;",
+      "description": "Οι Overjoyed, πολύ δραστήρια punk rock μπάντα από την Αθήνα με πέντε κυκλοφορίες και περιοδείες σε Ευρώπη, Ιαπωνία και Αμερική, επιστρέφουν στη σκηνή του Κυττάρου με τον ομώνυμο δίσκο τους του 2025. Μαζί τους, οι Τσέρρυ Μπράντυ με τη μελωδική πανκ ροκ τους και οι Τέλος Χρόνου με το EP «Έξω Φρενών» ανοίγουν τη βραδιά με ενέργεια και τέρμα τα γκάζια.",
       "cast": [],
       "reviews": [],
       "sources": [
@@ -62752,10 +62767,10 @@
       },
       "ticketUrl": "https://www.ticketservices.gr/event/kyttaro-live-cherry-brandy/?eventid=${eventid}&showid=${showid}",
       "descriptionSource": {
-        "url": "https://www.ticketservices.gr/event/kyttaro-live-cherry-brandy/?lang=el",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-18T05:30:02.355Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/the_overjoyed_with_tserru_mprantu_kai_telos_xronou-11000863/",
+        "checkedAt": "2026-12-18T10:47:39.190Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-18T05:30:02.355Z",
@@ -63003,10 +63018,11 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/11/ozzy.webp",
-        "sourceUrl": "https://stagenews.gr/event/greek-scene-sings-for-ozzy-fest-vol-2/",
-        "authority": "publisher",
-        "kind": "production-photo"
+        "url": "https://www.more.com/getattachment/D02988FB-714C-46DB-9B66-DA43D0D71032/evg_greekscenesingsforozzyfes_1535_3727.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "authority": "ticket",
+        "kind": "poster",
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/greek-scene-sings-for-ozzy-fest-vol-2/",
@@ -63110,6 +63126,13 @@
         "checkedAt": "2026-12-18T05:30:02.355Z",
         "url": "https://www.athinorama.gr/music/gig/422mass_x_hardwave_pres_kx_chr-11001027/",
         "result": "no-future-dated-event"
+      },
+      "poster": {
+        "url": "https://www.more.com/getattachment/521DD0AE-9727-4AEF-B881-4ED06DEA7CEF/evg_422massxhardwavepreskxchr_1516_4676.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "authority": "ticket",
+        "kind": "poster",
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       }
     },
     {
@@ -63201,6 +63224,13 @@
         "checkedAt": "2026-12-18T05:30:02.355Z",
         "url": "https://www.athinorama.gr/music/gig/giorgos_papageorgiou_kai_polkar-10083612/",
         "result": "no-future-dated-event"
+      },
+      "poster": {
+        "url": "https://www.more.com/getattachment/8c4cf65a-65c0-41b9-b271-4fa180a9cbfd/play_image.png",
+        "sourceUrl": "https://www.more.com/gr-el/venues/stayros/",
+        "authority": "ticket",
+        "kind": "poster",
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       }
     },
     {
@@ -63380,10 +63410,11 @@
       "end": "2026-12-24",
       "season": "2026",
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/12/the-speakeasies-swing-band.jpg",
-        "sourceUrl": "https://stagenews.gr/event/the-speakeasies-swing-band-xristougenniatiki-synavlia-arch-club-24-dekemvriou-2026/",
-        "authority": "publisher",
-        "kind": "production-photo"
+        "url": "https://www.more.com/getattachment/00DC7595-0DD4-4098-AD63-4E21429D0B48/evg_thespeakeasiesswingband_1608_1822.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "authority": "ticket",
+        "kind": "poster",
+        "checkedAt": "2026-12-18T10:55:07.770Z"
       },
       "scheduleKnown": true,
       "descriptionSource": {
