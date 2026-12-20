@@ -421,7 +421,21 @@
         "type": "editorial",
         "checkedAt": "2026-12-16T21:22:37.527Z"
       }
+    ],
+    "ath-10091522": [
+      {
+        "author": "Τόνια Τσαμούρη",
+        "publishedAt": "2026-12-20",
+        "url": "https://www.athinorama.gr/theatre/theatre-reviews/3082734/deadlift-arsi-thanatou-tis-balerias-dimitriadou/",
+        "source": "athinorama.gr",
+        "summary": "Το νέο έργο της Βαλέριας Δημητριάδου πραγματεύεται την οικονομική και πολιτική διαπλοκή σε μια κοινωνία η οποία νοσεί ηθικά.…",
+        "score": 3,
+        "scale": 5,
+        "id": "review-46eb8c4a2a124c17",
+        "type": "editorial",
+        "checkedAt": "2026-12-20T05:37:24.043Z"
+      }
     ]
   },
-  "checkedAt": "2026-12-19T21:39:36.892Z"
+  "checkedAt": "2026-12-20T05:37:24.043Z"
 }
