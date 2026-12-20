@@ -1,18 +1,42 @@
 {
-  "checkedAt": "2026-12-19T10:25:15.394Z",
-  "checked": 480,
+  "checkedAt": "2026-12-20T10:32:04.708Z",
+  "checked": 487,
   "repaired": [
     {
-      "id": "music-11000179",
-      "title": "The Jazz Side of Mimis Plessas - Georgios Tsolis Quartet",
-      "url": "https://www.more.com/getattachment/68810DAD-D091-443D-95E6-5743BF22063E/evg_thejazzsideofmplessas-gts_1707_899.png?width=300",
+      "id": "sofia-manousaki-gazarte-2026",
+      "title": "Σοφία Μανουσάκη",
+      "url": "https://www.more.com/getattachment/42DCC97F-A275-4CF7-BCEF-AB02697FC298/evg_sophiamanousake-gazarte_1246_5567.png?width=300",
       "sourceUrl": "https://www.more.com/gr-el/tickets/music/"
     },
     {
-      "id": "auto-9994a6978939c9",
-      "title": "Dylan Moran",
-      "url": "https://www.more.com/getattachment/989fbbb8-9ad1-45fc-bd43-d8eda240b9c9",
-      "sourceUrl": "https://www.more.com/gr-el/standupcomedy/dylan-moran-looking-for-trouble-in-athens/"
+      "id": "auto-de6ea6b14fb259",
+      "title": "Planet of Zeus",
+      "url": "https://www.more.com/getattachment/e0ceca33-4896-4ff0-8b02-a4be85ea3b29",
+      "sourceUrl": "https://www.more.com/gr-el/music/planet-of-zeus-athens/"
+    },
+    {
+      "id": "auto-4b0b3ade22e7dc",
+      "title": "Stratovarius",
+      "url": "https://www.more.com/getattachment/8151532f-cf8a-423d-8d6a-5099a00d9b07",
+      "sourceUrl": "https://www.more.com/gr-el/music/stratovarius-visions-30th-anniv-in-athens/"
+    },
+    {
+      "id": "auto-c28f97040b81d6",
+      "title": "δύο_μηδέν_δύο_μηδέν",
+      "url": "https://www.more.com/getattachment/9750fc5a-0752-4ac5-a517-7587bf3f674c",
+      "sourceUrl": "https://www.more.com/gr-el/music/dio-miden-dio-miden-floyd/"
+    },
+    {
+      "id": "auto-c49979ba0d5e9a",
+      "title": "SOEN",
+      "url": "https://www.more.com/getattachment/29fb6ac3-1a08-4826-86e6-662784fb6520",
+      "sourceUrl": "https://www.more.com/gr-el/music/soen/2027"
+    },
+    {
+      "id": "auto-88660b6e0e360c",
+      "title": "EAGLE EYE CHERRY live in Greece!",
+      "url": "https://www.more.com/getattachment/7c85e0ed-4df8-4985-b031-35a7a3334960",
+      "sourceUrl": "https://www.more.com/gr-el/music/eagle-eye-cherry-live-in-greece/"
     },
     {
       "id": "auto-39cbc59a7e30cf",
@@ -21,33 +45,9 @@
       "sourceUrl": "https://www.more.com/gr-el/music/skiadareses-fuzz-club/"
     },
     {
-      "id": "venue-74ba1f1314eeb3ac",
-      "title": "JUMPIN’ UP – THE ULTIMATE BAND FOR NEW YEAR’s SWING & JIVE MADNESS !!!",
-      "url": "https://www.more.com/getattachment/1D4F6672-79C1-404C-9AEA-ECE3D89DFF6C/evg_jumpinup_1231_899.png?width=300",
-      "sourceUrl": "https://www.more.com/gr-el/tickets/music/"
-    },
-    {
       "id": "venue-eff2a321eb5f1867",
       "title": "QUAD PIANO TRIO",
       "url": "https://www.more.com/getattachment/99D2D9CE-61A4-42DA-969B-3EA1E04917FB/evg_quadpianotrio_1627_899.png?width=300",
-      "sourceUrl": "https://www.more.com/gr-el/tickets/music/"
-    },
-    {
-      "id": "venue-260761c8a4df9b5f",
-      "title": "VODKA JUNIORS",
-      "url": "https://www.more.com/getattachment/8B7CD743-E6E4-4599-AA5A-1C8ED57D5FD5/evg_vodkajuniorsliveinsalonic_1337_2006.png?width=300",
-      "sourceUrl": "https://www.more.com/gr-el/tickets/music/"
-    },
-    {
-      "id": "venue-cfb077b03f11a7f8",
-      "title": "OPERA CHAOTIQUE – THE COMEBACK",
-      "url": "https://www.more.com/getattachment/A4815EFD-FAFE-42F8-85B7-DDA159D052A8/evg_operachaotique-thecomeback_1802_899.png?width=300",
-      "sourceUrl": "https://www.more.com/gr-el/tickets/music/"
-    },
-    {
-      "id": "venue-47df6a03c012242d",
-      "title": "Anorimoi “Γυροβύζιον” live",
-      "url": "https://www.more.com/getattachment/0D477316-C09C-4BBD-8FC5-64D5E16A011F/evg_anorimoigurobuzionliveste_1747_1801.png?width=300",
       "sourceUrl": "https://www.more.com/gr-el/tickets/music/"
     },
     {
@@ -57,45 +57,9 @@
       "sourceUrl": "https://www.more.com/gr-el/music/allan-harris-quintet-singsnat-king-cole-christmas-more/"
     },
     {
-      "id": "venue-294e8d4cee0ca4a9",
-      "title": "BLAKAUT | ΣΗΜΕΙΟ ΜΗΔΕΝ – ΕΤΟΣ ΔΕΚΑ",
-      "url": "https://www.more.com/getattachment/8658258D-8494-4FCC-9231-AD3EB22C9CC8/evg_blakautsemeiomeden-etosde_1544_854.png?width=300",
-      "sourceUrl": "https://www.more.com/gr-el/tickets/music/"
-    },
-    {
-      "id": "venue-a3b8b534a35d158a",
-      "title": "TARJA",
-      "url": "https://www.more.com/getattachment/4B638CAE-EA85-4845-8B99-9342976C9083/evg_tarjaathens_1052_854.png?width=300",
-      "sourceUrl": "https://www.more.com/gr-el/tickets/music/"
-    },
-    {
-      "id": "venue-7332168cb937dc61",
-      "title": "Laibach",
-      "url": "https://www.more.com/getattachment/0CB70AFC-5F06-450C-9167-73D30A4CEA48/evg_laibachlivestenellada_1453_4551.png?width=300",
-      "sourceUrl": "https://www.more.com/gr-el/tickets/music/"
-    },
-    {
-      "id": "venue-2e36169fc7d70cfa",
-      "title": "Asphyx & Suicidal Angels",
-      "url": "https://www.more.com/getattachment/CB1B5789-1B42-4D31-BC2D-7696F87DA971/evg_asphyxsuicidalangels15yma_1618_4551.png?width=300",
-      "sourceUrl": "https://www.more.com/gr-el/tickets/music/"
-    },
-    {
-      "id": "venue-e0393283a1663a13",
-      "title": "CARCASS",
-      "url": "https://www.more.com/getattachment/0E94235A-ED51-4A22-A8AB-77F42708D84D/evg_carcassrottensoundbatlive_1527_4551.png?width=300",
-      "sourceUrl": "https://www.more.com/gr-el/tickets/music/"
-    },
-    {
-      "id": "venue-005f86df891fc2c9",
-      "title": "GAEREA",
-      "url": "https://www.more.com/getattachment/9E183F17-DB28-444E-B161-7440B8021741/evg_gaereareturntogreece_0050_4866.png?width=300",
-      "sourceUrl": "https://www.more.com/gr-el/tickets/music/"
-    },
-    {
-      "id": "stage-95516",
-      "title": "Fann Tour 2026",
-      "url": "https://www.more.com/getattachment/BCFA97C9-1AF5-40DA-9B1E-9BC4452A1175/evg_fanntour2026_1820_4594.png?width=300",
+      "id": "venue-640c801d35163a1c",
+      "title": "ARIS PAPADOPOULOS QUINTET “THREADS”",
+      "url": "https://www.more.com/getattachment/F3E487C4-2F4D-4223-8231-4266586A614D/evg_arispapadopoulosquintetth_1413_899.png?width=300",
       "sourceUrl": "https://www.more.com/gr-el/tickets/music/"
     },
     {
@@ -103,6 +67,12 @@
       "title": "KIKI MUSIC & ΛΟΥΛΟΥ PROJECT",
       "url": "https://www.more.com/getattachment/4420EE86-C9B9-4258-87FE-45EB6FA05A0C/evg_loulouprojectpresentskiki_1609_3751.png?width=300",
       "sourceUrl": "https://www.more.com/gr-el/tickets/music/"
+    },
+    {
+      "id": "auto-3618c012b3151d",
+      "title": "ILIZA SHLESINGER",
+      "url": "https://www.more.com/getattachment/3fea4b34-8384-4a24-b96c-c26b3ea33f71",
+      "sourceUrl": "https://www.more.com/gr-el/standupcomedy/iliza-shlesinger-free-nights-weekends/"
     },
     {
       "id": "stage-99620",
@@ -135,10 +105,10 @@
       "sourceUrl": "https://www.ticketservices.gr/event/baumstrasse-anamesa-se-xalasmata/?lang=el"
     },
     {
-      "id": "stage-101666",
-      "title": "Αγγελική Τουμπανάκη – «Κύκλοι & Κοινότητες»",
-      "url": "https://www.more.com/getattachment/d9e6ae52-c2d7-4481-9dbf-3326341012ff",
-      "sourceUrl": "https://www.more.com/gr-el/music/aggeliki-toumpanaki-live-kykloi-koinotites/"
+      "id": "stage-103573",
+      "title": "Ghostface Killah",
+      "url": "https://www.more.com/getattachment/0086b380-e452-4aba-a2c6-1819fb0b5040",
+      "sourceUrl": "https://www.more.com/gr-el/music/ghostface-killah-live-in-athens/"
     },
     {
       "id": "stage-10015566",
@@ -147,19 +117,59 @@
       "sourceUrl": "https://www.ticketservices.gr/event/ta-fota-tis-giortis-dimos-volou/?lang=el"
     },
     {
-      "id": "music-10089291",
-      "title": "Πάλκο",
-      "url": "https://www.more.com/getattachment/1a452204-c6c8-4416-b37f-440cc6b3f9ba/play_image.png",
-      "sourceUrl": "https://www.more.com/gr-el/venues/stayros/"
+      "id": "stage-101666",
+      "title": "Αγγελική Τουμπανάκη – «Κύκλοι & Κοινότητες»",
+      "url": "https://www.more.com/getattachment/d9e6ae52-c2d7-4481-9dbf-3326341012ff",
+      "sourceUrl": "https://www.more.com/gr-el/music/aggeliki-toumpanaki-live-kykloi-koinotites/"
+    },
+    {
+      "id": "music-10091114",
+      "title": "Σοφία Μανουσάκη",
+      "url": "https://www.more.com/getattachment/42dcc97f-a275-4cf7-bcef-ab02697fc298",
+      "sourceUrl": "https://www.more.com/gr-el/music/sofia-manousaki-gazarte-christmas/"
+    },
+    {
+      "id": "stage-99384",
+      "title": "Greek Scene Sings For Ozzy Fest Vol 2",
+      "url": "https://www.more.com/getattachment/D02988FB-714C-46DB-9B66-DA43D0D71032/evg_greekscenesingsforozzyfes_1535_3727.png?width=300",
+      "sourceUrl": "https://www.more.com/gr-el/tickets/music/"
     },
     {
       "id": "stage-10015280",
       "title": "Μιχάλης Χατζηγιάννης – «Το Δικό Μου Πάρτι»",
-      "url": "https://tickets.public.gr/getattachment/f1a8702b-6450-4e1f-a708-3a5cf3b31c97/play_image.png",
-      "sourceUrl": "https://tickets.public.gr/gr-el/venues/gazarte/"
+      "url": "https://www.more.com/getattachment/F1A8702B-6450-4E1F-A708-3A5CF3B31C97/evg_mikhaleskhatzegiannesstog_1900_1881.png?width=300",
+      "sourceUrl": "https://www.more.com/gr-el/tickets/music/"
+    },
+    {
+      "id": "stage-101864",
+      "title": "Άγριο Μέλι – «Αφιέρωμα στα Διάφανα Κρίνα»",
+      "url": "https://www.more.com/getattachment/55308361-A2E7-4073-9D82-EE78CD906D33/evg_agriomeliaphieromastadiap_1617_3727.png?width=300",
+      "sourceUrl": "https://www.more.com/gr-el/tickets/music/"
+    },
+    {
+      "id": "music-11000988",
+      "title": "Σταύρος Σιόλας & Νίκος Ψημίτης",
+      "url": "https://stream.ticketservices.gr/www.ticketservices.gr/pictures/original/b_69692_or_Gustav-Siolas-Facebook-event-1680x945.jpg",
+      "sourceUrl": "https://www.ticketservices.gr/event/stavros-siolas-nikos-psimitis-gustav/?lang=el"
+    },
+    {
+      "id": "stage-103576",
+      "title": "George Zervos & The Swingin’ Cats",
+      "url": "https://www.more.com/getattachment/16CA6B30-8829-4067-971A-C449CD57EF9F/evg_georgezervostheswingincat_1423_1881.png?width=300",
+      "sourceUrl": "https://www.more.com/gr-el/tickets/music/"
+    },
+    {
+      "id": "music-11001019",
+      "title": "Ozzy forever",
+      "url": "https://www.more.com/getattachment/A5941723-CE56-4FEC-B168-165A6AD50A32/evg_ozzyforevervol2_1342_1879.png?width=300",
+      "sourceUrl": "https://www.more.com/gr-el/tickets/music/"
     }
   ],
   "unresolved": [
+    {
+      "id": "henge-gazarte-2026",
+      "title": "HENGE"
+    },
     {
       "id": "mercury-rev-gazarte-2026",
       "title": "Mercury Rev"
@@ -167,14 +177,6 @@
     {
       "id": "emmet-cohen-gazarte-2026",
       "title": "Emmet Cohen"
-    },
-    {
-      "id": "henge-gazarte-2026",
-      "title": "HENGE"
-    },
-    {
-      "id": "vapors-morphine-gazarte-2026",
-      "title": "Vapors of Morphine"
     },
     {
       "id": "fifth-angel-gazarte-2026",
@@ -189,24 +191,72 @@
       "title": "Jeff Buckley’s Grace · Slow Pilot"
     },
     {
-      "id": "kronos-gazarte-2026",
-      "title": "Kronos Quartet"
+      "id": "vapors-morphine-gazarte-2026",
+      "title": "Vapors of Morphine"
     },
     {
       "id": "the-kvb-gazarte-2026",
       "title": "The KVB"
     },
     {
+      "id": "arab-strap-gazarte-2026",
+      "title": "Arab Strap"
+    },
+    {
+      "id": "kronos-gazarte-2026",
+      "title": "Kronos Quartet"
+    },
+    {
       "id": "uriah-heep-floyd-2026",
       "title": "Uriah Heep"
     },
     {
-      "id": "music-10058532",
-      "title": "Nine Below Zero"
+      "id": "ilion-ablendingofgreekandfrenchrapculture",
+      "title": "A blending of Greek and French Rap Culture"
+    },
+    {
+      "id": "ilion-dramachinetheklammers",
+      "title": "DRAMACHINE × THE KLAMMERS"
+    },
+    {
+      "id": "ilion-bangiesliveilionplus",
+      "title": "Bangies live @ ilion plus"
+    },
+    {
+      "id": "ilion-ολινατισεσυγκινησεliveatilionplus",
+      "title": "ΟΛΙΝΑ | «Τι σε συγκίνησε;» Live at Ilion Plus"
+    },
+    {
+      "id": "ilion-flemmaπαρουσιασηδισκου",
+      "title": "FLEMMA ΠΑΡΟΥΣΙΑΣΗ ΔΙΣΚΟΥ"
+    },
+    {
+      "id": "ilion-andrijπερααποτοπερασ",
+      "title": "ANDRI J - ΠΕΡΑ ΑΠΟ ΤΟ ΠΕΡΑΣ"
+    },
+    {
+      "id": "ilion-αντιλογικηστελευταιασυναυλια",
+      "title": "Αντί Λογικής - Τελευταία Συναυλία"
+    },
+    {
+      "id": "ilion-conceivevilespecieskabyahilionplus",
+      "title": "Conceive+Vile Species+Kab-Yah@ILION Plus"
+    },
+    {
+      "id": "ilion-thesilentrage",
+      "title": "The Silent Rage"
+    },
+    {
+      "id": "ilion-μχlonelyλδλμmessier13ilionplus",
+      "title": "ΜΧ Lonely + ΛΔΛΜ + Messier 13 @ ILION Plus"
     },
     {
       "id": "music-10091429",
       "title": "Biased Beast"
+    },
+    {
+      "id": "music-10058532",
+      "title": "Nine Below Zero"
     },
     {
       "id": "music-10091831",
@@ -237,6 +287,10 @@
       "title": "Συνηχήσεις"
     },
     {
+      "id": "music-11000035",
+      "title": "Fuζion: A blending of Greek and French Rap Culture"
+    },
+    {
       "id": "music-11000091",
       "title": "DA TI"
     },
@@ -265,16 +319,16 @@
       "title": "Βαγγέλης Τρίγκας & Καίτη Κουλλιά"
     },
     {
-      "id": "fuzz-solstafir-2-2026",
-      "title": "Sólstafir"
-    },
-    {
       "id": "apanemia-vasileiou-matzilis-2026",
       "title": "Λάμπρος Βασιλείου & Θάνος Ματζίλης"
     },
     {
       "id": "fuzz-fundracar-2026",
       "title": "FUNDRACAR"
+    },
+    {
+      "id": "fuzz-solstafir-2-2026",
+      "title": "Sólstafir"
     },
     {
       "id": "fuzz-nile-2-2026",
@@ -289,12 +343,16 @@
       "title": "Cabaret Voltaire"
     },
     {
-      "id": "auto-d46d60d4f3033e",
-      "title": "KREATOR & OVERKILL"
+      "id": "auto-296185b5d17932",
+      "title": "Chelsea Wolfe"
     },
     {
       "id": "auto-0729132437c5be",
       "title": "Belle & Sebastian"
+    },
+    {
+      "id": "auto-d46d60d4f3033e",
+      "title": "KREATOR & OVERKILL"
     },
     {
       "id": "auto-56c8426231ea74",
@@ -317,8 +375,12 @@
       "title": "ANDRONIKOS QUARTET ‘SHORT STORIES’"
     },
     {
-      "id": "auto-4c804d7384809f",
-      "title": "OZZY FOREVER – Vol.2 | A tribute to Ozzy Osbourne"
+      "id": "venue-076f70ccfbebb9f1",
+      "title": "STAVROS LANTSIAS PIANO TRIO+ Special guest: Μπάμπης Τυρόπουλος"
+    },
+    {
+      "id": "venue-63ec5ad6c2368434",
+      "title": "ΜΙΡΕΛΑ ΠΑΧΟΥ & ΑΔΑΜ ΤΣΑΡΟΥΧΗΣ “ΚΑΙ ΑΥΤΑ ΤΑ ΧΡΙΣΤΟΥΓΕΝΝΑ ΜΑΖΙ ΣΟΥ”"
     },
     {
       "id": "venue-75770629a91e1858",
@@ -333,12 +395,8 @@
       "title": "ΜΙΧΑΛΗΣ ΣΕΒΑΣΤΕΡΗΣ “ΤΑ ΚΑΛΥΤΕΡΑ” – 13/12"
     },
     {
-      "id": "venue-076f70ccfbebb9f1",
-      "title": "STAVROS LANTSIAS PIANO TRIO+ Special guest: Μπάμπης Τυρόπουλος"
-    },
-    {
-      "id": "venue-63ec5ad6c2368434",
-      "title": "ΜΙΡΕΛΑ ΠΑΧΟΥ & ΑΔΑΜ ΤΣΑΡΟΥΧΗΣ “ΚΑΙ ΑΥΤΑ ΤΑ ΧΡΙΣΤΟΥΓΕΝΝΑ ΜΑΖΙ ΣΟΥ”"
+      "id": "auto-4c804d7384809f",
+      "title": "OZZY FOREVER – Vol.2 | A tribute to Ozzy Osbourne"
     },
     {
       "id": "venue-8fec0ff4435db20e",
@@ -357,12 +415,12 @@
       "title": "ΜΙΧΑΛΗΣ ΣΕΒΑΣΤΕΡΗΣ “ΤΑ ΚΑΛΥΤΕΡΑ” – 17/1"
     },
     {
-      "id": "venue-29d3bea812c14ea1",
-      "title": "OLD MAN’S CHILD"
-    },
-    {
       "id": "venue-a9765397b513f129",
       "title": "SCANNING THE SCENE FESTIVAL"
+    },
+    {
+      "id": "venue-29d3bea812c14ea1",
+      "title": "OLD MAN’S CHILD"
     },
     {
       "id": "venue-8438c9f8f10e8cbc",
@@ -413,8 +471,8 @@
       "title": "«Η μουσική της Κρήτης στην Αθήνα» με τον Δημήτρη Σγουρό"
     },
     {
-      "id": "music-11000769",
-      "title": "Ηρωική Συμφωνία του Μπετόβεν"
+      "id": "venue-65a03a3250476378",
+      "title": "ΣΡΑΤΑΚΗΔΕΣ"
     },
     {
       "id": "music-11000657",
@@ -425,8 +483,8 @@
       "title": "Κι αφού περπάτησα καιρό"
     },
     {
-      "id": "venue-65a03a3250476378",
-      "title": "ΣΡΑΤΑΚΗΔΕΣ"
+      "id": "music-11000769",
+      "title": "Ηρωική Συμφωνία του Μπετόβεν"
     },
     {
       "id": "music-11000752",
@@ -445,16 +503,12 @@
       "title": "Ηρώ Σαΐα & Κώστας Τριανταφυλλίδης: Βίκυ Μοσχολιού"
     },
     {
-      "id": "music-11000748",
-      "title": "POLIS ENSEMBLE"
-    },
-    {
       "id": "music-11000654",
       "title": "Polis Ensemlbe"
     },
     {
-      "id": "music-10091698",
-      "title": "Stand Up Με Τις Μπάντες"
+      "id": "music-11000748",
+      "title": "POLIS ENSEMBLE"
     },
     {
       "id": "music-11000706",
@@ -469,8 +523,8 @@
       "title": "Jazz Concert Πανεπιστήμιο Αθηνών"
     },
     {
-      "id": "music-11000788",
-      "title": "Μελωδική συνάντηση"
+      "id": "apanemia-bdc9e7ef-2820-4574-8978-1f3ffe48982b",
+      "title": "Εφ' όλης της ύλης"
     },
     {
       "id": "apanemia-11d21938-a8f2-408c-b98d-a6e634b793b0",
@@ -493,8 +547,24 @@
       "title": "Μπάμπης Στόκας στη Μπουάτ Απανεμιά"
     },
     {
+      "id": "music-11000788",
+      "title": "Μελωδική συνάντηση"
+    },
+    {
       "id": "music-4015791",
       "title": "LIGHT BLUE"
+    },
+    {
+      "id": "music-11000736",
+      "title": "George P. Lemos Θάλασσα Μουσικής"
+    },
+    {
+      "id": "music-11000821",
+      "title": "Κρατική Ορχήστρα Αθηνών - Στραβίνσκυ και Μότσαρτ"
+    },
+    {
+      "id": "apanemia-e76629b1-1173-45d2-979a-2f358b6ee6df",
+      "title": "Γιώργος Νικηφόρου Ζερβάκης και Έλενα Αναγιώτου στο Απανεμιά"
     },
     {
       "id": "music-11000405",
@@ -505,56 +575,56 @@
       "title": "Νατάσα Μποφίλιου"
     },
     {
-      "id": "music-11000736",
-      "title": "George P. Lemos Θάλασσα Μουσικής"
-    },
-    {
-      "id": "apanemia-e76629b1-1173-45d2-979a-2f358b6ee6df",
-      "title": "Γιώργος Νικηφόρου Ζερβάκης και Έλενα Αναγιώτου στο Απανεμιά"
-    },
-    {
-      "id": "music-11000821",
-      "title": "Κρατική Ορχήστρα Αθηνών - Στραβίνσκυ και Μότσαρτ"
+      "id": "music-11000738",
+      "title": "Ρόδο του Ανέμου (Άντα Κωστούρου, Γιάννης Ζίγκιρης, Γιούλη Τσεντούρου)"
     },
     {
       "id": "music-11000783",
       "title": "Turboflow3000 - The Nudles - Ουτεκαν"
     },
     {
-      "id": "music-11000750",
-      "title": "30 χρόνια Jamoan"
-    },
-    {
       "id": "venue-f850cc92d25a1902",
       "title": "Kassandra Charalampi Quintet"
     },
     {
-      "id": "venue-02f7460089cc5249",
-      "title": "GILAD ATZMON & POTAMOS"
-    },
-    {
-      "id": "music-11000738",
-      "title": "Ρόδο του Ανέμου (Άντα Κωστούρου, Γιάννης Ζίγκιρης, Γιούλη Τσεντούρου)"
+      "id": "music-11000750",
+      "title": "30 χρόνια Jamoan"
     },
     {
       "id": "music-11000751",
       "title": "Παναγιώτης Μάργαρης \"Μεσόγειος\""
     },
     {
-      "id": "auto-f0250c5daea79d",
-      "title": "ΧΡΥΣΗΙΔΑ ΓΚΑΓΚΟΥΤΗ – CHRISTMAS SHOW – EXTRA DATE"
+      "id": "venue-02f7460089cc5249",
+      "title": "GILAD ATZMON & POTAMOS"
     },
     {
       "id": "music-11000519",
       "title": "Ηχοχρωμίες - Παρτιτούρες του Χώρου"
     },
     {
-      "id": "venue-2d12bc69f2d58960",
-      "title": "LAKECIA BENJAMIN – Ελληνικός Κόσμος – ΘΕΑΤΡΟΝ (Αιθ. Αντιγόνη)"
+      "id": "auto-f0250c5daea79d",
+      "title": "ΧΡΥΣΗΙΔΑ ΓΚΑΓΚΟΥΤΗ – CHRISTMAS SHOW – EXTRA DATE"
+    },
+    {
+      "id": "music-10091102",
+      "title": "Monsieur Minimal"
     },
     {
       "id": "music-11000749",
       "title": "Open Mic Challenge – New Talents Music Nights"
+    },
+    {
+      "id": "venue-2d12bc69f2d58960",
+      "title": "LAKECIA BENJAMIN – Ελληνικός Κόσμος – ΘΕΑΤΡΟΝ (Αιθ. Αντιγόνη)"
+    },
+    {
+      "id": "music-10091579",
+      "title": "Manolakis Couleur Locale Trio"
+    },
+    {
+      "id": "music-11000877",
+      "title": "Emma Shaplin"
     },
     {
       "id": "venue-de1033b9001cfa12",
@@ -589,6 +659,10 @@
       "title": "Schoolwave Christmas Party 2026"
     },
     {
+      "id": "stage-95516",
+      "title": "Fann Tour 2026"
+    },
+    {
       "id": "stage-103558",
       "title": "TUNNEL 003: Daniel Avery & NIGHT Manoeuvres"
     },
@@ -621,12 +695,12 @@
       "title": "Παναγιώτης Μάργαρης – «Μεσόγειος»"
     },
     {
-      "id": "music-11000877",
-      "title": "Emma Shaplin"
+      "id": "stage-10015455",
+      "title": "Ρίτα Αντωνοπούλου  «Της Γυναίκας σου η Καρδιά»"
     },
     {
-      "id": "music-10091579",
-      "title": "Manolakis Couleur Locale Trio"
+      "id": "stage-103321",
+      "title": "Mungo’s Hi Fi (UK) – Athens Dub Club Vol. 2"
     },
     {
       "id": "apanemia-7709c5ab-27ee-4848-ac97-3f6b635e390d",
@@ -639,10 +713,6 @@
     {
       "id": "stage-103797",
       "title": "PIXEL PULSE"
-    },
-    {
-      "id": "stage-10015455",
-      "title": "Ρίτα Αντωνοπούλου  «Της Γυναίκας σου η Καρδιά»"
     },
     {
       "id": "music-11000899",
@@ -669,12 +739,12 @@
       "title": "Τραγούδα κι εσύ! Ένα τραγούδι για τα Χριστούγεννα"
     },
     {
-      "id": "music-10091873",
-      "title": "Αλέξανδρος Ολύμπιος και Μαριάνα Κατσιμίχα: Ανάμεσα στα χαλάσματα"
-    },
-    {
       "id": "music-11001012",
       "title": "Το Χριστουγεννιάτικο Ορατόριο του Λιστ"
+    },
+    {
+      "id": "music-11001013",
+      "title": "Χορωδία στιγμής: μαθαίνω μουσική μέσα από τη φωνή μου"
     },
     {
       "id": "music-11000862",
@@ -685,16 +755,16 @@
       "title": "Χωρίς Παπούτσια"
     },
     {
-      "id": "music-11000866",
-      "title": "Blues Cargo Jam Nights - Αφιέρωμα στον Freddie King"
-    },
-    {
-      "id": "music-11001013",
-      "title": "Χορωδία στιγμής: μαθαίνω μουσική μέσα από τη φωνή μου"
+      "id": "music-10091873",
+      "title": "Αλέξανδρος Ολύμπιος και Μαριάνα Κατσιμίχα: Ανάμεσα στα χαλάσματα"
     },
     {
       "id": "music-11000878",
       "title": "Ηρώ"
+    },
+    {
+      "id": "music-11000866",
+      "title": "Blues Cargo Jam Nights - Αφιέρωμα στον Freddie King"
     },
     {
       "id": "apanemia-cb0114b1-27c7-4de6-b589-4a246868f5c7",
@@ -711,6 +781,10 @@
     {
       "id": "music-11000992",
       "title": "Πέννυ Μπαλτατζή & Παντελής Αμπαζής: \"Η Μαντάμ κι ο Μαντάμ\""
+    },
+    {
+      "id": "music-10091482",
+      "title": "Λάκης Παπαδόπουλος - Γιάννης Γιοκαρίνης - Νίκος Ζιώγαλας - Μανώλη Φάμελλος"
     }
   ],
   "failures": []
