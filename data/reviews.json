@@ -435,7 +435,21 @@
         "type": "editorial",
         "checkedAt": "2026-12-20T05:37:24.043Z"
       }
+    ],
+    "ath-10089644": [
+      {
+        "author": "Μαρία Κρύου",
+        "publishedAt": "2026-12-23",
+        "url": "https://www.athinorama.gr/theatre/theatre-reviews/3083138/o-xristos-xanastauronetai-tou-nikou-kazantzaki/",
+        "source": "athinorama.gr",
+        "summary": "Το Θέατρο Σταθμός έχει στα χέρια του μια παράσταση με ψυχή, καθαρότητα και ζωντάνια που στέκεται με αξιώσεις απέναντι σε…",
+        "score": 4,
+        "scale": 5,
+        "id": "review-8a1ba55033b727fe",
+        "type": "editorial",
+        "checkedAt": "2026-12-22T23:31:33.242Z"
+      }
     ]
   },
-  "checkedAt": "2026-12-22T14:35:50.144Z"
+  "checkedAt": "2026-12-22T23:31:33.242Z"
 }
