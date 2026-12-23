@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T23:31:33.242Z",
+  "checkedAt": "2026-12-23T06:30:48.878Z",
   "sources": [
     {
       "url": "https://greektheatrecritics.gr/reviews-filtered/",
@@ -15,22 +15,9 @@
     }
   ],
   "articlesChecked": 47,
-  "added": [
-    {
-      "id": "ath-10089644",
-      "title": "Ο Χριστός ξανασταυρώνεται",
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3083138/o-xristos-xanastauronetai-tou-nikou-kazantzaki/",
-      "author": "Μαρία Κρύου",
-      "publishedAt": "2026-12-23"
-    }
-  ],
+  "added": [],
   "updated": [],
   "candidates": [
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3082297/agrioxorto-tou-gianni-skaragka/",
-      "title": "\"Αγριόχορτο\" του Γιάννη Σκαραγκά",
-      "reason": "production-not-confirmed"
-    },
     {
       "url": "https://www.athinorama.gr/theatre/theatre-reviews/3082652/gia-ena-oneiro-kalokairinis-nuxtas-me-aformi-to-ergo-tou-ouiliam-saixpir/",
       "title": "\"(Για ένα) Όνειρο (Καλοκαιρινής Νύχτας)\" με αφορμή το έργο του Ουίλιαμ Σαίξπηρ",
@@ -42,13 +29,8 @@
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3076413/3076413-ion/",
-      "title": "Ίων",
-      "reason": "production-not-confirmed"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3077975/kritiki-o-glaros-tou-tsexofallios/",
-      "title": "Ο Γλάρος",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3082297/agrioxorto-tou-gianni-skaragka/",
+      "title": "\"Αγριόχορτο\" του Γιάννη Σκαραγκά",
       "reason": "production-not-confirmed"
     },
     {
@@ -62,8 +44,23 @@
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3076096/3076096-troades/",
-      "title": "Τρωάδες",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3059639/3059639-xasame-ti-theia-stop/",
+      "title": "Χάσαμε τη θεία Στοπ",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3077975/kritiki-o-glaros-tou-tsexofallios/",
+      "title": "Ο Γλάρος",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3076413/3076413-ion/",
+      "title": "Ίων",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3077257/3077257-mideia/",
+      "title": "Μήδεια",
       "reason": "production-not-confirmed"
     },
     {
@@ -72,8 +69,28 @@
       "reason": "production-not-confirmed"
     },
     {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3047855/3047855-o-upiretis-duo-afentadon/",
+      "title": "Ο υπηρέτης δύο αφεντάδων",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3076096/3076096-troades/",
+      "title": "Τρωάδες",
+      "reason": "production-not-confirmed"
+    },
+    {
       "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075151/3075151-bakxes/",
       "title": "Βάκχες",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3074433/3074433-ekabi---sti-skia-tis-politeias/",
+      "title": "Εκάβη - Στη σκιά της Πολιτείας",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3065203/3065203-ai-gumnistai/",
+      "title": "Αι γυμνισταί",
       "reason": "production-not-confirmed"
     },
     {
@@ -84,31 +101,6 @@
     {
       "url": "https://www.athinorama.gr/theatre/theatre-reviews/3074677/3074677-perses/",
       "title": "Πέρσες",
-      "reason": "production-not-confirmed"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3047855/3047855-o-upiretis-duo-afentadon/",
-      "title": "Ο υπηρέτης δύο αφεντάδων",
-      "reason": "production-not-confirmed"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3074433/3074433-ekabi---sti-skia-tis-politeias/",
-      "title": "Εκάβη - Στη σκιά της Πολιτείας",
-      "reason": "production-not-confirmed"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3059639/3059639-xasame-ti-theia-stop/",
-      "title": "Χάσαμε τη θεία Στοπ",
-      "reason": "production-not-confirmed"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3077257/3077257-mideia/",
-      "title": "Μήδεια",
-      "reason": "production-not-confirmed"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3065203/3065203-ai-gumnistai/",
-      "title": "Αι γυμνισταί",
       "reason": "production-not-confirmed"
     },
     {
