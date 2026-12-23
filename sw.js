@@ -8,7 +8,7 @@ self.addEventListener('fetch',event=>{
  const request=event.request,url=new URL(request.url);
  if(request.method!=='GET'||url.origin!==base.origin||!url.pathname.startsWith(base.pathname))return;
  const path=url.pathname.slice(base.pathname.length);
- const isStatic=assets.includes(path)||['app.js','favorites.mjs','core.mjs','account.js','pwa.js','vendor/supabase-2.118.0.js'].includes(path);
+ const isStatic=assets.includes(path)||['discover.mjs','programme.mjs','app.js','favorites.mjs','core.mjs','account.js','pwa.js','vendor/supabase-2.118.0.js'].includes(path);
  if(!isStatic||request.mode==='navigate'&&url.search)return;
  event.respondWith(fetch(request).then(response=>{if(response.ok){const copy=response.clone();event.waitUntil(caches.open(CACHE).then(cache=>cache.put(request,copy)))}return response}).catch(async()=>{const cached=await caches.match(request);return cached||Response.error()}));
 });

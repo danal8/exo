@@ -26,6 +26,22 @@ export function ticketPoster(html,base,title){
  return null;
 }
 
+// Read only the event selector, never calendar widgets or related events.
+export function ticketSlots(body,title,today=athensDate()){
+ const part=body.replace(/\s+/g,' ').split(/Επιλογή εκδήλωσης/i)[1]?.split(/Επιλογή θέσης|Δεν βρέθηκαν αποτελέσματα/i)[0];
+ if(!part||!normalize(title))return [];
+ const days=['κυρ','δευ','τρι','τετ','πεμ','παρ','σαβ'];
+ const found=new Map();
+ for(const m of part.matchAll(/([Α-Ωα-ωάέήίόύώ]{3})\.?,\s*(\d{1,2})\/(\d{1,2})(?:\/(\d{4}|\d{2}))?\s+([012]\d:[0-5]\d)\s+(.{1,420}?)(?=\s+[Α-Ωα-ωάέήίόύώ]{3}\.?,\s*\d{1,2}\/|$)/gu)){
+  if(!(' '+normalize(m[6])+' ').startsWith(' '+normalize(title)+' ')||+m[5].slice(0,2)>23)continue;
+  const date=(m[4]?2000+Number(m[4])%100:today.slice(0,4))+'-'+m[3].padStart(2,'0')+'-'+m[2].padStart(2,'0');
+  const d=new Date(date+'T12:00Z');
+  if(date<today||days[d.getUTCDay()]!==normalize(m[1])||d.toISOString().slice(0,10)!==date)continue;
+  const raw=date+'T'+m[5];
+  found.set(raw,{raw,soldOut:/sold out|εξαντλ/i.test(m[6])});
+ }
+ return [...found.values()].sort((a,b)=>a.raw.localeCompare(b.raw));
+}
 export function parsePage(html,url,expectedTitle){
  const meta={};for(const m of html.matchAll(/<meta\b([^>]+)>/gi)){const a=attrs(m[1]);meta[a.property||a.name]=a.content}
  const nodes=[];function walk(v){if(!v||typeof v!=='object')return;if(Array.isArray(v)){v.forEach(walk);return}if(v['@type'])nodes.push(v);for(const [k,c]of Object.entries(v))if(k!=='@context')walk(c)}
@@ -52,12 +68,19 @@ export function parsePage(html,url,expectedTitle){
  const imageOnly=Boolean(matchedPoster&&normalize(title)!==normalize(expectedTitle));
  if(matchedPoster){image=matchedPoster;title=expectedTitle}
  const dates=events.map(n=>({raw:n.startDate,end:n.endDate,status:n.eventStatus,url:safeUrl(n.url,url),location:list(n.location)[0]})).filter(x=>/^\d{4}-\d{2}-\d{2}/.test(x.raw||''));
+ const slots=/^(www\.more\.com|tickets\.public\.gr)$/.test(new URL(url).hostname)&&!dates.some(d=>/Cancelled|Postponed/.test(d.status))?ticketSlots(body,title):[];
+ if(slots.length&&!dates.some(d=>d.raw.includes('T')&&!slots.some(s=>s.raw===d.raw.slice(0,16)&&s.raw.slice(0,10)>=athensDate())&&d.raw.slice(0,10)>=athensDate()))dates.splice(0,dates.length,...slots);
  const ticketHosts=new Set(['www.more.com','more.com','tickets.public.gr','www.ticketservices.gr','ticketservices.gr','www.ticketmaster.gr','ticketmaster.gr','www.ticketplus.gr','ticketplus.gr','www.ticketcore.gr','ticketcore.gr']);
  const isTicket=u=>{try{const x=new URL(u);return ticketHosts.has(x.hostname)&&/\/tickets\/|\/theater\/|\/music\/|\/event\/|\/events\/|\.html|\/show\//i.test(x.pathname)}catch{return false}};
  const scoped=links(afterHeading.split(/RELATED EVENTS|ΣΧΕΤΙΚΕΣ ΕΚΔΗΛΩΣΕΙΣ/i)[0]||html,url);
  const ticket=scoped.find(l=>isTicket(l.url)&&/εισιτ|αγόρασε|αγορα|κρατήσ|ticket|book|buy/i.test(l.label));
  const offerTicket=list(main?.offers).map(o=>safeUrl(o.url,url)).find(isTicket);
- const location=list(main?.location)[0];
+ let location=list(main?.location)[0];
+ if(slots.length&&!location?.name){
+  const venues=[...html.matchAll(/<a\b[^>]*href=["'][^"']*(?:google\.[^/]+\/maps|maps\.google\.)[^"']*["'][^>]*>[\s\S]*?<\/a>([\s\S]{1,260}?)(?=\s*-\s*Αθήνα,\s*Αττική)/gi)]
+   .map(m=>text(m[1]).trim()).filter(v=>v.length>2&&v.length<85&&!/\d{2}:\d{2}/.test(v));
+  if(new Set(venues).size===1)location={name:venues[0],address:{addressLocality:'Αθήνα'}};
+ }
  const cast=list(main?.performer||main?.actor).map(x=>typeof x==='string'?x:x.name).filter(Boolean);
  const offers=list(main?.offers).filter(o=>o.price!=null).map(o=>String(o.price)+' '+(o.priceCurrency||'EUR'));
  const reviewLinks=links(html,url).filter(l=>/^Διαβάστε ολόκληρη την κριτική$/i.test(l.label.trim())&&new URL(l.url).pathname.split('/').filter(Boolean).length>=4&&/theatre-reviews|kritikh-theatroy|\/reviews\//i.test(l.url));
@@ -77,7 +100,7 @@ export function parsePage(html,url,expectedTitle){
 }
 export function identityMatches(event,page){const a=normalize(event.title),b=normalize(page.title);return Boolean(a&&b&&(a===b||a.length>6&&b.includes(a)||b.length>6&&a.includes(b)))}
 export function futureDates(page,today=athensDate()){
- return page.dates.filter(d=>d.raw.slice(0,10)>=today).map(d=>({date:d.raw.slice(0,10),time:/T\d{2}:\d{2}/.test(d.raw)?d.raw.slice(11,16):null,soldOut:false,status:d.status?.split('/').pop()||'EventScheduled'}));
+ return page.dates.filter(d=>d.raw.slice(0,10)>=today).map(d=>({date:d.raw.slice(0,10),time:/T\d{2}:\d{2}/.test(d.raw)?d.raw.slice(11,16):null,soldOut:!!d.soldOut,status:d.status?.split('/').pop()||'EventScheduled'}));
 }
 export function enrich(event,page,{now=new Date().toISOString(),kind='publisher'}={}){
  if(page.blocked||!identityMatches(event,page))return {changed:false,reason:page.blocked?'blocked':'identity-mismatch'};
@@ -87,7 +110,7 @@ export function enrich(event,page,{now=new Date().toISOString(),kind='publisher'
   return {changed:previous?.url!==page.image,fields:['poster']};
  }
  const today=athensDate(new Date(now)),future=futureDates(page,today),diff=[];
- const ranged=page.dates.find(d=>d.end?.slice(0,10)>=today&&d.raw.slice(0,10)<=d.end.slice(0,10));
+ const ranged=page.dates.find(d=>d.end?.slice(0,10)>=today&&d.raw.slice(0,10)<d.end.slice(0,10));
  function put(key,value){if(value!=null&&value!==''&&JSON.stringify(event[key])!==JSON.stringify(value)){diff.push(key);event[key]=value}}
  if(event.reviewLinks)event.reviewLinks=event.reviewLinks.filter(r=>new URL(r.url).pathname.split('/').filter(Boolean).length>=4);
  if(page.duration)put('duration',page.duration);
@@ -98,17 +121,17 @@ export function enrich(event,page,{now=new Date().toISOString(),kind='publisher'
  if(page.cast.length)put('cast',page.cast);
  if(page.price)put('price',page.price);
  if(page.ticketUrl&&(kind==='ticket'||!event.ticketUrl))put('ticketUrl',page.ticketUrl);
- if(page.end&&page.end>=event.start){put('end',page.end);put('endOpen',false)}
+ if(page.end&&page.end>=event.start&&(!event.dates?.length||page.end>=event.dates.at(-1).date)){if(kind!=='publisher')put('finalDateConfirmed',page.end);put('end',page.end);put('endOpen',false)}
  const cancelled=page.dates.length&&page.dates.every(d=>/EventCancelled$/.test(d.status||''));
  if(cancelled)put('programmeStatus','cancelled');
  else if((future.length||ranged&&event.weekly)&&kind!=='publisher'){
-  if(ranged&&event.weekly){put('end',ranged.end.slice(0,10));put('endOpen',false)}
+  if(ranged&&event.weekly){put('finalDateConfirmed',ranged.end.slice(0,10));put('end',ranged.end.slice(0,10));put('endOpen',false)}
   put('programmeStatus',future.length>0&&future.every(d=>d.status==='EventPostponed')?'postponed':'scheduled');
   // Series start/end metadata is not an occurrence list. Keep the sourced weekly timetable.
   const explicit=page.dates.filter(d=>d.raw.slice(0,10)>=today&&(!d.end||d.end.slice(0,10)===d.raw.slice(0,10)));
-  if(explicit.length&&!event.weekly){
-   const dates=future.filter(d=>explicit.some(x=>x.raw.slice(0,10)===d.date)).map(({status,...d})=>d);
-   if(dates.length){put('dates',dates);put('start',dates[0].date);put('end',dates.at(-1).date);put('endOpen',false);put('scheduleKnown',true)}
+  if(explicit.length&&(!event.weekly||!ranged&&explicit.every(x=>x.raw.includes('T')))){
+   const dates=future.filter(d=>d.status==='EventScheduled'&&explicit.some(x=>x.raw.slice(0,10)===d.date)).map(({status,...d})=>d).sort((a,b)=>(a.date+(a.time||'')).localeCompare(b.date+(b.time||'')));
+   if(dates.length){put('dates',dates);if(!event.start||event.start>dates[0].date)put('start',dates[0].date);put('end',dates.at(-1).date);put('endOpen',!page.end&&!ranged);put('scheduleKnown',true)}
   }
   put('verification',{state:event.scheduleKnown===false?'pending':'verified',checkedAt:now,url:page.url,kind,evidence:'future-dated-event'});
  }else{

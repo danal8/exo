@@ -23,7 +23,7 @@ jobs:
         with:
           node-version: '22'
       - name: Validate parsers
-        run: node --test tests/content-quality.test.mjs tests/source-parser.test.mjs tests/posters.test.mjs tests/stale-schedule.test.mjs tests/schedule.test.mjs
+        run: node --test tests/content-quality.test.mjs tests/source-parser.test.mjs tests/posters.test.mjs tests/stale-schedule.test.mjs tests/schedule.test.mjs tests/discover.test.mjs
       - name: Discover and refresh source pages
         run: node scripts/refresh-catalog.mjs
       - name: Import official venue calendars and artwork
@@ -52,7 +52,15 @@ jobs:
           const prior=p=>JSON.parse(execFileSync('git',['show','HEAD:data/'+p+'.json'],{maxBuffer:64*1024*1024}));
           const old=prior('refresh-report'), report=require('./data/refresh-report.json');
           const catalog=require('./data/catalog.json'), ids=new Set(prior('catalog').events.map(e=>e.id));
-          const added=catalog.events.filter(e=>!ids.has(e.id)).length;
+          const previous=new Map(prior('catalog').events.map(e=>[e.id,e]));
+          const additions=catalog.events.filter(e=>!ids.has(e.id));
+          const added=additions.length;
+          for(const e of catalog.events){
+            const oldEvent=previous.get(e.id);
+            if(!oldEvent)e.firstSeenAt=report.startedAt;
+            else if(oldEvent.firstSeenAt)e.firstSeenAt=oldEvent.firstSeenAt;
+          }
+          catalog.refresh.added=added;
           const outages={}, now=Date.now();
           for(const [name,failed] of Object.entries({
             venues:process.env.VENUES!=='success',apanemia:process.env.APANEMIA!=='success',

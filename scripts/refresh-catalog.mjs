@@ -1,9 +1,11 @@
+import {restoreProgramme} from '../programme.mjs';
 import {readFile,writeFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import {parsePage,links,enrich,safeUrl,identityMatches,futureDates} from './source-parser.mjs';
 import {athensDate,normalize} from '../core.mjs';
 const root=new URL('../',import.meta.url),now=new Date().toISOString(),today=athensDate();
 const catalog=JSON.parse(await readFile(new URL('data/catalog.json',root),'utf8'));
+restoreProgramme(catalog.events);
 try{
  const details=JSON.parse(await readFile(new URL('data/details.json',root),'utf8'));
  for(const e of catalog.events){const d=details[e.id];if(!d)continue;
@@ -13,7 +15,7 @@ try{
 }catch{}
 const report={startedAt:now,checked:0,enriched:0,verified:0,added:0,failures:[],changes:[],candidates:[],discovery:[]};
 const cache=new Map(),hostNext=new Map(),hostErrors=new Map();let requests=0;
-const budget=Number(process.env.EXO_PAGE_BUDGET||1800);
+const budget=Number(process.env.EXO_PAGE_BUDGET||2350);
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 const directSeeds=['https://plyfa.space/events/','https://www.livenation.com.gr/'];
 const extraSources=new Map([
@@ -22,12 +24,19 @@ const extraSources=new Map([
 ]);
 report.hosts={};
 const allowed=new Set([...extraSources.keys(),...directSeeds.map(url=>new URL(url).hostname),'www.more.com','tickets.public.gr','www.athinorama.gr',...catalog.events.flatMap(e=>e.sources.filter(s=>s.kind==='official').map(s=>new URL(s.url).hostname))]);
+function canonical(url){
+ return url.replace(/^https:\/\/www\.more\.com\/(?:gr-el\/)?(?:tickets\/)?(theater|music)\/([^/?#]+)\/?$/,'https://www.more.com/gr-el/$1/$2/');
+}
+const retryAt=new Map();
 async function request(url){
  url=safeUrl(url);if(url)url=url.replace(/^(https:\/\/(?:www\.)?more\.com|https:\/\/tickets\.public\.gr)\/(theater|music)\//,'$1/gr-el/tickets/$2/');if(!url||!allowed.has(new URL(url).hostname))throw Error('unsupported-host');
- if(cache.has(url))return cache.get(url);
+ url=canonical(url);if(cache.has(url))return cache.get(url);
  const task=(async()=>{
   const bucket=new URL(url).hostname+(/\/venues\//.test(new URL(url).pathname)?':venues':/\/tickets\/|\/(theater|music)\//.test(new URL(url).pathname)?':tickets':':pages');
-  if((hostErrors.get(bucket)||0)>=6)throw Error('source-temporarily-unavailable');
+  if((hostErrors.get(bucket)||0)>=6){
+   if(Date.now()<retryAt.get(bucket))throw Error('source-temporarily-unavailable');
+   hostErrors.set(bucket,5);retryAt.set(bucket,Date.now()+90000);
+  }
   if(++requests>budget)throw Error('page-budget');
   const host=new URL(url).hostname,delay=Math.max(0,(hostNext.get(host)||0)-Date.now());hostNext.set(host,Date.now()+delay+450);await wait(delay);
   const stats=report.hosts[host]??={requested:0,parsed:0,denied:0};stats.requested++;
@@ -37,7 +46,10 @@ async function request(url){
   if(!allowed.has(new URL(response.url).hostname))throw Error('redirect-to-protection');
   const html=await response.text();if(html.length>8000000)throw Error('page-too-large');
   const page=parsePage(html,url);if(page.blocked)throw Error('access-protection');stats.parsed++;hostErrors.set(bucket,0);return {html,page};
- })().catch(error=>{const u=new URL(url),bucket=u.hostname+(/\/venues\//.test(u.pathname)?':venues':/\/tickets\/|\/(theater|music)\//.test(u.pathname)?':tickets':':pages');hostErrors.set(bucket,(hostErrors.get(bucket)||0)+1);throw error});cache.set(url,task);return task;
+ })().catch(error=>{const u=new URL(url),bucket=u.hostname+(/\/venues\//.test(u.pathname)?':venues':/\/tickets\/|\/(theater|music)\//.test(u.pathname)?':tickets':':pages');if(!['source-temporarily-unavailable','page-budget','HTTP 404','HTTP 410'].includes(error.message)){
+ const errors=(hostErrors.get(bucket)||0)+1;hostErrors.set(bucket,errors);
+ if(errors>=6)retryAt.set(bucket,Date.now()+90000);
+ }throw error});cache.set(url,task);return task;
 }
 const kindOf=url=>extraSources.get(new URL(url).hostname)||baseKind(url);
 const baseKind=url=>/more\.com|tickets\.public\.gr/.test(new URL(url).hostname)?'ticket':new URL(url).hostname==='www.athinorama.gr'?'publisher':'official';
@@ -66,17 +78,19 @@ const discovered=new Map();
 for(const seed of seeds){
  try{
   const {html}=await request(seed);
-  const found=links(html,seed).filter(l=>/\/theatre\/performance\/|\/music\/(?:concert|gig|event)\/|\/tickets\/(?:theater|music)\/[^/?]+|\/events?\/[^/?]+/.test(new URL(l.url).pathname));
+  const found=links(html,seed).filter(l=>/\/theatre\/performance\/|\/music\/(?:concert|gig|event)\/|\/(?:tickets|gr-el)\/(?:theater|music)\/[^/?]+|\/events?\/[^/?]+/.test(new URL(l.url).pathname));
   report.discovery.push({url:seed,checkedAt:now,links:found.length,status:'ok'});found.forEach(l=>{if(!directSeeds.includes(seed)||new URL(l.url).hostname===new URL(seed).hostname)discovered.set(l.url,l)});
  }catch(error){report.discovery.push({url:seed,status:'failed',reason:error.message})}
 }
-await pool(catalog.events,update);
-const known=new Set(catalog.events.flatMap(sourceUrls));
-await pool([...discovered.values()].filter(l=>!known.has(l.url)),async l=>{
+// Give newly discovered productions a share of the request budget before rechecking existing pages.
+const existing=catalog.events.slice().sort((a,b)=>Number(b.endOpen&&b.end<today)-Number(a.endOpen&&a.end<today));
+const known=new Set(catalog.events.flatMap(sourceUrls).map(canonical));
+const unseen=[...new Map([...discovered.values()].map(l=>[canonical(l.url),l])).values()].filter(l=>!known.has(canonical(l.url)));
+const inspect=async l=>{
  try{
   const {page}=await request(l.url);
   const sameTitle=catalog.events.filter(e=>identityMatches(e,page));
-  const matching=sameTitle.filter(e=>page.dates.some(d=>d.raw.slice(0,10)>=e.start&&d.raw.slice(0,10)<=e.end)&&(
+  const matching=sameTitle.filter(e=>(e.endOpen&&normalize(e.title)===normalize(page.title)&&page.location?.name&&normalize(page.location.name)===normalize(e.venue)&&futureDates(page,today).length&&e.season===today.slice(0,4)+'–'+(+today.slice(0,4)+1))||page.dates.some(d=>d.raw.slice(0,10)>=e.start&&d.raw.slice(0,10)<=e.end)&&(
     normalize(page.location?.name)===normalize(e.venue)||
     kindOf(l.url)==='official'&&e.sources.some(s=>s.kind==='official'&&new URL(s.url).hostname===new URL(l.url).hostname)));
   if(matching.length===1){const result=enrich(matching[0],page,{now,kind:kindOf(l.url)});if(result.changed){report.enriched++;report.changes.push({id:matching[0].id,title:matching[0].title,fields:result.fields})}return}
@@ -88,10 +102,16 @@ await pool([...discovered.values()].filter(l=>!known.has(l.url)),async l=>{
   const inAthens=localVenue||/αθην|athens|πειραι|piraeus|ταυρο|tavros|μοσχατ|moschato|μαρουσ|marous/.test(city);
   if(!page.title||!loc?.name||!dates.length||!inAthens){report.candidates.push({url:l.url,title:page.title,reason:'needs-location-or-future-dates'});return}
   const id='auto-'+createHash('sha256').update(l.url).digest('hex').slice(0,14);
-  const event={id,title:page.title,category:/theater|theatre/.test(l.url)?'theatre':'concert',genre:/theater|theatre/.test(l.url)?'Θέατρο':'Live μουσική',venue:loc.name,area:localVenue?.area||loc.address?.addressLocality||'Αθήνα',address:address||'',cast:[],description:'',start:dates[0].date,end:dates.at(-1).date,dates:dates.map(({status,...d})=>d),sources:[],reviews:[],ticketUrl:kindOf(l.url)==='ticket'?l.url:page.ticketUrl,season:today.slice(0,4)+'–'+(+today.slice(0,4)+1)};
+  const event={id,firstSeenAt:now,startEstimated:true,title:page.title,category:/theater|theatre/.test(l.url)?'theatre':'concert',genre:/theater|theatre/.test(l.url)?'Θέατρο':'Live μουσική',venue:loc.name,area:localVenue?.area||loc.address?.addressLocality||'Αθήνα',address:address||'',cast:[],description:'',start:dates[0].date,end:dates.at(-1).date,dates:dates.map(({status,...d})=>d),sources:[],reviews:[],ticketUrl:kindOf(l.url)==='ticket'?l.url:page.ticketUrl,season:today.slice(0,4)+'–'+(+today.slice(0,4)+1)};
   enrich(event,page,{now,kind:kindOf(l.url)});catalog.events.push(event);known.add(l.url);report.added++;
  }catch(error){report.failures.push({url:l.url,reason:error.message})}
-});
+};
+const fresh=unseen.filter(l=>/theater|theatre/.test(l.url));
+const offset=Math.floor(Date.now()/21600000)*180%Math.max(1,fresh.length);
+const batch=new Set([...fresh.slice(offset),...fresh.slice(0,offset)].slice(0,180));
+await pool([...batch],inspect);
+await pool(existing,update);
+await pool(unseen.filter(l=>!batch.has(l)),inspect);
 report.coverage={total:catalog.events.length,descriptions:catalog.events.filter(e=>e.description).length,posters:catalog.events.filter(e=>e.poster?.url).length,editorial:catalog.events.filter(e=>e.reviews.length||e.editorialRatings?.length||e.reviewLinks?.length).length,audience:catalog.events.filter(e=>e.audienceRatings?.length).length,verifiedThisRun:report.verified};
 report.finishedAt=new Date().toISOString();catalog.refresh={checkedAt:now,reportUrl:'./data/refresh-report.json',...report.coverage};
 await writeFile(new URL('data/catalog.json',root),JSON.stringify(catalog,null,2)+'\n');

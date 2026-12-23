@@ -45,12 +45,22 @@
 @media(max-width:760px){
  .hero{padding:18px 0 12px}.hero>.kicker,.hero>.intro{display:none}.hero h1{font-size:29px;line-height:1.15;letter-spacing:-.8px;margin:0 0 16px}.top{height:62px}.top .city{display:none}.header-actions{gap:6px}#savedTop{display:none}#accountOpen,.install-pwa{font-size:11px;padding:7px 9px;min-height:36px}.install-pwa img{width:20px;height:20px}.tabs{margin:14px 0 10px;gap:7px}.tab{padding:9px 13px;font-size:12px;flex:1;text-align:center}
  .mobile-filter-toggle{display:flex;align-items:center;justify-content:space-between;width:100%;border-radius:12px;text-align:left;font-size:12px;padding:10px 13px}.mobile-filter-toggle[aria-expanded="true"]{background:#eee3d5}#extraFilters{display:none;padding-top:8px}#extraFilters.is-open{display:block}#extraFilters .toolbar{display:grid;grid-template-columns:1fr 1fr;gap:12px}#extraFilters label{display:grid;gap:5px}#extraFilters select,#extraFilters input{max-width:100%;width:100%;min-width:0}#extraFilters .filters{flex-wrap:wrap}#extraFilters .chip{font-size:11px;padding:8px 11px}
- #featured,.review-strip{display:none!important}.section-head{margin-top:12px;margin-bottom:12px;align-items:center}.section-head h2{font-size:22px}.card-summary,.card .ratings{display:none}.card-meta{font-size:11px;line-height:1.5}.card h3{font-size:16px;line-height:1.2;margin-bottom:6px}.card-body{padding:12px}.date-line{margin-top:7px;font-size:11px}.audience-rating{margin-top:8px}.audience-rating small{font-size:10px}.card .poster{height:170px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card .tag{font-size:9px;padding:5px 7px}.card .save{right:6px;top:6px;width:31px;height:31px;min-height:31px}.poster-type{font-size:22px}footer{font-size:10px;margin-top:24px}footer p:first-child,footer p:last-child{display:none}
+ .review-strip{display:none!important}.section-head{margin-top:12px;margin-bottom:12px;align-items:center}.section-head h2{font-size:22px}.card-summary,.card .ratings{display:none}.card-meta{font-size:11px;line-height:1.5}.card h3{font-size:16px;line-height:1.2;margin-bottom:6px}.card-body{padding:12px}.date-line{margin-top:7px;font-size:11px}.audience-rating{margin-top:8px}.audience-rating small{font-size:10px}.card .poster{height:170px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card .tag{font-size:9px;padding:5px 7px}.card .save{right:6px;top:6px;width:31px;height:31px;min-height:31px}.poster-type{font-size:22px}footer{font-size:10px;margin-top:24px}footer p:first-child,footer p:last-child{display:none}
 }
 @media(min-width:761px){#extraFilters{display:block!important}}
 
 .card-ticket{display:block;margin:0 12px 12px;padding:10px 12px;min-height:40px;border:1px solid var(--line);border-radius:10px;text-align:center;color:var(--wine);background:var(--cream);font-size:12px;font-weight:800;text-decoration:none}.card-ticket:hover{background:#eee3d5}.detail-poster{float:none;width:100%;height:auto;max-height:none;margin:16px 0 20px;background:transparent}.detail-poster img{height:auto;max-height:440px;object-fit:contain}.practical-info{font-size:13px;line-height:1.7;padding-left:20px}.practical-info li{margin:7px 0}</style>
-</head>
+<style>
+#featured[hidden]{display:none!important}
+#featured h2{margin:24px 0 12px;font-size:clamp(20px,3vw,26px)}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(192px,22%,260px);gap:14px;overflow-x:auto;scroll-snap-type:x proximity;padding:0 0 12px;scrollbar-width:thin}
+.rail .card{scroll-snap-align:start;min-width:0}
+.rail .card-summary,.rail .ratings,.rail .card-ticket{display:none}
+.rail .poster{height:210px;aspect-ratio:auto}
+.rail .card-body{padding:12px}
+.rail h3{font-size:17px}
+@media(max-width:760px){.rail{grid-auto-columns:62%;gap:10px}.rail .poster{height:178px}}
+</style></head>
 <body>
   <a class="skip" href="#catalog">Στο πρόγραμμα</a>
   <main class="shell">
@@ -62,7 +72,7 @@
       <form class="search" role="search" autocomplete="off"><input id="search" type="search" name="exo-event-query" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="search" aria-label="Αναζήτηση" placeholder="Παράσταση, καλλιτέχνης ή χώρος…"><button>Βρες</button></form>
       <div class="tabs" aria-label="Είδος"><button class="tab active" data-category="all" aria-pressed="true">Όλα</button><button class="tab" data-category="theatre" aria-pressed="false">Θέατρο</button><button class="tab" data-category="concert" aria-pressed="false">Live μουσική</button></div>
       <button class="chip mobile-filter-toggle" id="filterToggle" aria-expanded="false" aria-controls="extraFilters">Φίλτρα & ταξινόμηση <span aria-hidden="true">⌄</span></button><div id="extraFilters"><div class="filters" aria-label="Ημερομηνία"><button class="chip active" data-period="all" aria-pressed="true">Όλες οι ημερομηνίες</button><button class="chip" data-period="today" aria-pressed="false">Σήμερα</button><button class="chip" data-period="tomorrow" aria-pressed="false">Αύριο</button><button class="chip" data-period="weekend" aria-pressed="false">Σαββατοκύριακο</button><button class="chip" id="reviewFilter" aria-pressed="false">Με βαθμολογία κοινού</button></div>
-      <div class="toolbar"><label>Διάλεξε ημερομηνία <input type="date" id="specificDate" aria-label="Συγκεκριμένη ημερομηνία"></label><label>Περιοχή <select id="area"><option value="all">Όλη η Αθήνα</option></select></label><label>Χώρος <select id="venue"><option value="all">Όλα τα θέατρα & μουσικές σκηνές</option></select></label><label>Σειρά <select id="sort"><option value="audience">Βαθμολογία κοινού</option><option value="reviews">Πρώτα οι κριτικές</option><option value="date">Πιο σύντομα</option><option value="title">Αλφαβητικά</option></select></label></div>
+      <div class="toolbar"><label>Διάλεξε ημερομηνία <input type="date" id="specificDate" aria-label="Συγκεκριμένη ημερομηνία"></label><label>Περιοχή <select id="area"><option value="all">Όλη η Αθήνα</option></select></label><label>Χώρος <select id="venue"><option value="all">Όλα τα θέατρα & μουσικές σκηνές</option></select></label><label>Σειρά <select id="sort"><option value="recommended">Προτεινόμενα</option><option value="audience">Βαθμολογία κοινού</option><option value="reviews">Πρώτα οι κριτικές</option><option value="date">Πιο σύντομα</option><option value="title">Αλφαβητικά</option></select></label></div>
       </div><p class="data-note" id="dataNote">Φόρτωση ελεγμένων καταχωρίσεων…</p>
     </section>
     <section id="featured" aria-label="Στο επίκεντρο"></section>
@@ -77,7 +87,7 @@
   <p class="toast" id="toast" role="status" hidden></p>
   <noscript><p class="shell">Για την αναζήτηση και το πρόγραμμα χρειάζεται JavaScript. Δείτε τις <a href="./DATA_SOURCES.md">πηγές του οδηγού</a>.</p></noscript>
   <script src="./vendor/supabase-2.118.0.js"></script>
-  <script type="module" src="./app.js?v=20261030-posters14"></script>
+  <script type="module" src="./app.js?v=20261223-daily"></script>
 <script type="module" src="./pwa.js?v=20261026-brand2"></script>
 </body>
 </html>
