@@ -503,7 +503,7 @@
         "Skinshape"
       ],
       "season": "2026",
-      "description": "Ο Skinshape, το ξεχωριστό μουσικό project του Βρετανού πολυοργανίστα και παραγωγού William Dorey, μαζί με την πενταμελή live μπάντα του, έρχεται το Σάββατο 7 Νοεμβρίου στο gazarte roof stage",
+      "description": "SKINSHAPE live in Athens\n ΣΑΒΒΑΤΟ 7 ΝΟΕΜΒΡΙΟΥ 2026 | GAZARTE ROOF STAGE\n Ο Skinshape , το ξεχωριστό μουσικό project του Βρετανού πολυοργανίστα και παραγωγού William Dorey , μαζί με την πενταμελή live μπάντα του, έρχεται το Σάββατο 7 Νοεμβρίου στο g azarte  r oof  s tage . Έχοντας δημιουργήσει έναν απόλυτα αναγνωρίσιμο ήχο μέσα από την αγάπη του για τις παλιές ηχογραφήσεις, ο Dorey κινείται με φυσικότητα ανάμεσα στο funk των ’60 s και ’70 s , το reggae , την ψυχεδέλεια, τη library music , την αφρικανική μουσική και την folk , δημιουργώντας ένα ζεστό, κινηματογραφικό ύφος, στο οποίο το vintage συναντά το σύγχρονο.",
       "start": "2026-11-07",
       "end": "2026-11-07",
       "dates": [
@@ -539,10 +539,10 @@
       "notes": "Η ώρα 22:00 εμφανίζεται στην επίσημη ατζέντα του Gazarte (σελίδα Mercury Rev). Ελέγξτε την ώρα προσέλευσης στην προπώληση.",
       "reviews": [],
       "descriptionSource": {
-        "url": "https://www.more.com/gr-el/tickets/music/skinshape-live-in-athens/",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "official",
+        "url": "https://www.gazarte.gr/events/https-www-more-com-gr-el-tickets-music-skinshape-live-in-athens/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "poster": {
         "url": "https://www.more.com/getattachment/e7fc1414-4231-47c6-a82b-7108d67157eb",
@@ -2279,7 +2279,7 @@
         "Ελ. Γεωργακοπούλου. Απόδ.: Ομάδα Cartel."
       ],
       "season": "2026–2027",
-      "description": "Σωσμένος του Edward Bond σε σκηνοθεσία Βασίλη Μπισμπίκη 2ος χρόνος",
+      "description": "Το έργο που συγκλόνισε το βρετανικό κοινό με τη σκληρότητα της γλώσσας και την ωμή απεικόνιση της βίας, εκτυλίσσεται σε μια εργατική συνοικία του Λονδίνου, όπου μια νεαρή γυναίκα μένει έγκυος εκτός γάμου και έρχεται αντιμέτωπη με την κοινωνική απόρριψη και την οικογενειακή αδιαφορία. Γράφτηκε από τον Έντουαρντ Μποντ το 1965, μία από τις πιο ριζοσπαστικές και πολιτικά συνειδητοποιημένες φωνές του μεταπολεμικού βρετανικού θεάτρου.",
       "price": null,
       "ticketUrl": "https://www.more.com/theater/sosmenos-1",
       "reviews": [
@@ -2377,10 +2377,10 @@
       "sourceProductionId": "10089326",
       "duration": "140 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/sosmenos-1",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/sosmenos-10089326/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "endOpen": false,
       "verificationAttempt": {
@@ -2528,10 +2528,10 @@
       "audienceCheckedAt": "2026-10-26",
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/marturas_katigorias-10079105/#UserRreviews",
       "poster": {
-        "url": "https://www.more.com/getattachment/ecb78a0a-761f-4986-b574-de59cc331407",
-        "sourceUrl": "https://www.more.com/gr-el/tickets/theater/martyras-katigorias/",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.monopoli.gr/wp-content/uploads/2026/08/martyras-katigorias-tis-agkatha-kristi-gia-4i-sezon-sto-theatro-chorn.png",
+        "sourceUrl": "https://www.monopoli.gr/2026/08/10/showtimes/theatre/981580/martyras-katigorias-tis-agkatha-kristi-gia-4i-sezon-sto-theatro-xorn/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "sourceProductionId": "10079105",
       "descriptionSource": {
@@ -3218,11 +3218,10 @@
       ],
       "ticketLinkCheckedAt": "2026-10-26T20:56:21.946Z",
       "poster": {
-        "url": "https://www.more.com/getattachment/a025f83c-aa12-467a-ae7f-f516ffe635c1/play_image.png",
-        "sourceUrl": "https://www.more.com/gr-da/venues/theatro-poreia/",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.more.com/getattachment/a025f83c-aa12-467a-ae7f-f516ffe635c1"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/d7/d7198228f791df4bd1516b92fcb15bc5_DSC07968.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/oi_geitones_apo_pano-11000690/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "duration": "90 λεπτά",
       "descriptionSource": {
@@ -3626,11 +3625,11 @@
         "checkedAt": "2026-12-23T10:51:24.610Z"
       },
       "poster": {
-        "url": "https://www.more.com/getattachment/42DCC97F-A275-4CF7-BCEF-AB02697FC298/evg_sophiamanousake-gazarte_1246_5567.png?width=300",
+        "url": "https://www.more.com/getattachment/A3449877-57E8-484C-9BD8-4CD591C34BC1/evg_sophiamanousake-gazarte_1250_5567.png?width=300",
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-20T10:32:04.708Z"
+        "checkedAt": "2026-12-23T11:58:41.290Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -3969,7 +3968,7 @@
         "The KVB"
       ],
       "season": "2026–2027",
-      "description": "Οι KVB επιστρέφουν στην Ελλάδα για δύο εμφανίσεις.",
+      "description": "Εκεί που το post-punk και το shoegaze συναντούν την cold wave, την ηλεκτρονική μουσική και την underground κινηματογραφική ψυχεδέλεια, οι The KVB έχουν -εδώ και κάτι περισσότερο από μία δεκαετία- φτιάξει κάτι πραγματικά μοναδικό. Το βρετανικό ντουέτο των Nicholas Wood και Kat Day επιστρέφει στην Ελλάδα τον Νοέμβριο του...",
       "price": null,
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/the-kvb-live-stin-ellada/",
       "reviews": [],
@@ -4010,10 +4009,10 @@
         }
       ],
       "descriptionSource": {
-        "url": "https://www.more.com/gr-el/tickets/music/the-kvb-live-stin-ellada/",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "official",
+        "url": "https://www.gazarte.gr/events/https-www-more-com-gr-el-tickets-music-the-kvb-live-stin-ellada/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "poster": {
         "url": "https://www.gazarte.gr/wp-content/uploads/2026/10/%CE%A0%CE%A1%CE%9F%CE%94%CE%A1%CE%9F%CE%9C%CE%9F%CE%A5-SITE-FOR-BUTTON-1020-%C3%97-1122-px-2.jpg",
@@ -4734,11 +4733,10 @@
       ],
       "sourceProductionId": "10087542",
       "poster": {
-        "url": "https://www.more.com/getattachment/19752dc2-ad1d-48d2-81ed-ece6207ab996",
-        "sourceUrl": "https://www.more.com/theater/amerikanikos-boubalos-tou-david-mamet-1",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/17/17c1d9174b1841dabe8b91fd75f19224.jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/17/17c1d9174b1841dabe8b91fd75f19224.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/amerikanikos_boubalos-10087542/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -4983,11 +4981,10 @@
       ],
       "sourceProductionId": "10083461",
       "poster": {
-        "url": "https://www.more.com/getattachment/3105f209-1aaa-4a33-9f42-cf765b4f2fdc",
-        "sourceUrl": "https://www.more.com/theater/aneksartita-krati-3os-xronos",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/a2/a25de80c3d0249f080cfd3069f5dfd4b.jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/a2/a25de80c3d0249f080cfd3069f5dfd4b.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/aneksartita_krati-10083461/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -5235,10 +5232,10 @@
       ],
       "sourceProductionId": "10070171",
       "poster": {
-        "url": "https://www.more.com/getattachment/6ef56416-9c50-40f2-a2e7-67192f431441",
-        "sourceUrl": "https://www.more.com/theater/anthropoi-kai-pontikia-tou-tzon-stainmpek",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/d2/d2083b24db9d4d5f91d38dc47ad0c8bc.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/anthropoi_kai_pontikia-10070171/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -5519,10 +5516,10 @@
       "reviews": [],
       "sourceProductionId": "10089949",
       "poster": {
-        "url": "https://www.more.com/getattachment/3499f37f-2d18-413e-80fa-1fe7cd574a5e",
-        "sourceUrl": "https://www.more.com/theater/oi-apo-kato",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/7f/7fb451795f0748c881026144d297f778.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/oi_apo_kato-10089949/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -5985,7 +5982,7 @@
         "Σ. Τσούνης."
       ],
       "season": "2026–2027",
-      "description": "Πρεμιέρα Πέμπτη 8 Οκτωβρίου ΑΠΟΨΕ ΤΡΩΜΕ ΣΤΗΣ ΙΟΚΑΣΤΗΣ του Άκη Δήμου",
+      "description": "Η Ιοκάστη Παπαδάμου οργανώνει ένα επίσημο οικογενειακό δείπνο για να υποδεχτεί τον γιο της, που επιστρέφει από την Αγγλία. Όλα όμως ανατρέπονται λίγο πριν από το τραπέζι, όταν η καλύτερη μανικιουρίστα της γειτονιάς δολοφονείται.",
       "start": "2026-10-08",
       "end": "2027-02-28",
       "endOpen": true,
@@ -6045,10 +6042,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "90 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/apopse-trome-stis-iokastis-1",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/apopse_trome_stis_iokastis-10091638/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -6521,7 +6518,7 @@
         "Χρ. Μαρία Γκιζελή."
       ],
       "season": "2026–2027",
-      "description": "Παράσταση Κλασσικού Θεάτρου του Ερρίκου΄Ιψεν στο Θέατρο Εκάτη",
+      "description": "Η ιστορία του Ρόσμερ, ενός πρώην ιερέα και αριστοκράτη, που στοιχειώνεται από την αυτοκτονία της συζύγου του, και της Ρεμπέκα, μιας αποφασιστικής γυναίκας που αμφισβητεί τις απαρχαιωμένες πεποιθήσεις του. Ο κόσμος της παλιάς ηθικής κι εκείνος της απελευθερωμένης συνείδησης συγκρούονται, με αποτέλεσμα να ηττηθούν και οι δύο, στο έργο που μπορεί να θεωρηθεί το πιο ρηξικέλευθο στη δραματουργία του Νορβηγού συγγραφέα.",
       "start": "2026-09-26",
       "end": "2026-11-09",
       "endOpen": true,
@@ -6574,10 +6571,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "105 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/ta-aspra-aloga-rosmersxolm",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/ta_aspra_aloga___rosmersxolm-10088279/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -6658,7 +6655,7 @@
         "Γ. Σατιλμής."
       ],
       "season": "2026–2027",
-      "description": "Μια απολαυστική σύγχρονη κωμωδία γεμάτη γέλιο, παρεξηγήσεις και τεχνητή νοημοσύνη! Όταν μια «έξυπνη» σκούπα εισβάλλει σε έναν γάμο, τίποτα δεν μένει ίδιο…",
+      "description": "Ο Λεωνίδας με την γυναίκα του Βίκυ βρίσκονται πλέον σε ένα συναισθηματικό τέλμα, χωρίς τίποτα να τους ενώνει και είναι μαζί από συνήθεια. Στα γενέθλια του ο άεργος Λεωνίδας λαμβάνει από τον κολλητό του φίλο Γιάννη (έναν αποτυχημένο εφευρέτη) ένα αναπάντεχο δώρο, μια σκούπα - ρομπότ με τεχνητή νοημοσύνη.",
       "start": "2026-10-30",
       "end": "2027-01-08",
       "endOpen": false,
@@ -6688,10 +6685,10 @@
       "reviews": [],
       "sourceProductionId": "10090452",
       "poster": {
-        "url": "https://www.more.com/getattachment/e99fcca4-939d-4201-991f-10bf61cb2b1c",
-        "sourceUrl": "https://www.more.com/theater/ayti-pou-oneireuomoun",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/5d/5d52cb361dc14f55893854c2476155be.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/auti_pou_oneireuomoun-10090452/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -6708,10 +6705,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "90 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/ayti-pou-oneireuomoun",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/auti_pou_oneireuomoun-10090452/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -7236,10 +7233,10 @@
       "reviews": [],
       "sourceProductionId": "10091517",
       "poster": {
-        "url": "https://www.more.com/getattachment/ec20af32-94b2-445e-bbbc-013074603df3",
-        "sourceUrl": "https://www.more.com/theater/binteo-klamp-fantasia",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/fd/fd862fbdb9d747948b1402f7a2fa7eef.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/binteo_klamp_fantasia-10091517/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [],
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/binteo_klamp_fantasia-10091517/#UserRreviews",
@@ -7421,11 +7418,10 @@
       "reviews": [],
       "sourceProductionId": "10091617",
       "poster": {
-        "url": "https://www.more.com/getattachment/090ca6dd-4a2a-4ea2-83d6-2bb61bb01742",
-        "sourceUrl": "https://www.more.com/theater/boulitsa",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/0a/0aada23bbe5043c9a4b567620fb1a95f.jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/0a/0aada23bbe5043c9a4b567620fb1a95f.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/boulitsa-10091617/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -7564,11 +7560,10 @@
       "reviews": [],
       "sourceProductionId": "10091631",
       "poster": {
-        "url": "https://www.more.com/getattachment/30f9faf7-c697-4160-a96a-9cb18c431527",
-        "sourceUrl": "https://www.more.com/theater/breaking-god",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/99/995dff70c9f5426db9720b2e8adcedbe.jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/99/995dff70c9f5426db9720b2e8adcedbe.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/breaking_god-10091631/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -7646,11 +7641,10 @@
       "reviews": [],
       "sourceProductionId": "10083577",
       "poster": {
-        "url": "https://www.more.com/getattachment/437866ff-fbb4-4924-9379-2f7f10c38ce0",
-        "sourceUrl": "https://www.more.com/theater/brikolakes",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/23/23d2fbefdaaa41fabfe4d446c8276905.jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/23/23d2fbefdaaa41fabfe4d446c8276905.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/brikolakes-10083577/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -7836,10 +7830,10 @@
       ],
       "sourceProductionId": "10089249",
       "poster": {
-        "url": "https://www.more.com/getattachment/27cfab1b-c92f-44ff-98f7-a24e56774c36",
-        "sourceUrl": "https://www.more.com/theater/o-byssinokipos-1",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/3e/3ea35987240b4fcd8abf82df4b8b2351.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/o_bussinokipos-10089249/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -8251,10 +8245,10 @@
       "reviews": [],
       "sourceProductionId": "11000064",
       "poster": {
-        "url": "https://www.more.com/getattachment/27cfab1b-c92f-44ff-98f7-a24e56774c36",
-        "sourceUrl": "https://www.more.com/theater/o-byssinokipos-1",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/83/83874bdbfe03aeac9406b0dfe26c02c7_katia.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/o_bussinokipos-11000064/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [],
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/o_bussinokipos-11000064/#UserRreviews",
@@ -9188,11 +9182,10 @@
       ],
       "sourceProductionId": "10079185",
       "poster": {
-        "url": "https://www.more.com/getattachment/63927990-7b50-4f8b-bf83-fffeee52a76a",
-        "sourceUrl": "https://www.more.com/theater/oi-gries-pou-mazeuoun-tin-tsouknida-8",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/cb/cbb6aa7672654430a543b460e17a398e.jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/cb/cbb6aa7672654430a543b460e17a398e.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/oi_gries_pou_mazeuoun_tin_tsouknida-10079185/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -9443,11 +9436,10 @@
       "reviews": [],
       "sourceProductionId": "10091719",
       "poster": {
-        "url": "https://www.more.com/getattachment/bf0cc6c4-6462-4910-9669-02c75e352852",
-        "sourceUrl": "https://www.more.com/theater/o-gyros-tou-kosmou-se-80-imeres-1",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/56/56d1e2ade4a44a79b92e859b328c3e7f.jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/56/56d1e2ade4a44a79b92e859b328c3e7f.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/o_guros_tou_kosmou_se_80_imeres-10091719/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [],
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/o_guros_tou_kosmou_se_80_imeres-10091719/#UserRreviews",
@@ -9808,11 +9800,10 @@
       "reviews": [],
       "sourceProductionId": "10091716",
       "poster": {
-        "url": "https://www.more.com/getattachment/7f4cca01-b9e1-4c18-b2ef-712b61f47d76",
-        "sourceUrl": "https://www.more.com/theater/takis-zaxaratos-despoinis-margarita",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/91/9190450cbc5c4992b53f807c780c3693.jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/91/9190450cbc5c4992b53f807c780c3693.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/despoinis_margarita-10091716/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -9863,7 +9854,7 @@
         "Μ. Πετεβή."
       ],
       "season": "2026–2027",
-      "description": "«Διαβάζοντας τη Λολίτα στην Τεχεράνη» της Αζάφ Ναφίσι, Στο Υπόγειο του Θεάτρου Τέχνης Καρόλου Κουν",
+      "description": "Στην Τεχεράνη μετά την Ισλαμική Επανάσταση, μια καθηγήτρια λογοτεχνίας συγκεντρώνει κρυφά στο σπίτι της επτά πρώην φοιτήτριές της. Μακριά από τους περιορισμούς και τον έλεγχο του αυταρχικού καθεστώτος, οι γυναίκες συναντιούνται κάθε εβδομάδα για να διαβάσουν και να συζητήσουν σημαντικά έργα της παγκόσμιας λογοτεχνίας.",
       "start": "2026-10-19",
       "end": "2027-01-19",
       "endOpen": false,
@@ -9916,10 +9907,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "120 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/diabazontas-ti-lolita-stin-texerani",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/diabazontas_ti_lolita_stin_texerani-10091771/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -10603,11 +10594,10 @@
       "reviews": [],
       "sourceProductionId": "10091740",
       "poster": {
-        "url": "https://www.more.com/getattachment/c09abb91-769c-463b-90fd-5731bdbf2954",
-        "sourceUrl": "https://www.more.com/theater/dyo-xronia-diakopes-tou-iouliou-bern",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/50/50c045fe2b82dcd4518f994675af83cd_2%20%CE%A7%CE%A1%CE%9F%CE%9D%CE%99%CE%91%20%CE%94%CE%99%CE%91%CE%9A%CE%9F%CE%A0%CE%95%CE%A3%20%CE%93%CE%A5%CE%91%CE%9B%CE%99%CE%9D%CE%9F%202.jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/50/50c045fe2b82dcd4518f994675af83cd_2%20%CE%A7%CE%A1%CE%9F%CE%9D%CE%99%CE%91%20%CE%94%CE%99%CE%91%CE%9A%CE%9F%CE%A0%CE%95%CE%A3%20%CE%93%CE%A5%CE%91%CE%9B%CE%99%CE%9D%CE%9F%202.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/duo_xronia_diakopes-10091740/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [],
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/duo_xronia_diakopes-10091740/#UserRreviews",
@@ -10733,11 +10723,10 @@
       "reviews": [],
       "sourceProductionId": "10091826",
       "poster": {
-        "url": "https://www.more.com/getattachment/a0b3b0c2-8b40-43aa-a76a-db4ddfa2333c",
-        "sourceUrl": "https://www.more.com/theater/dosilogoi",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/b8/b8db1a55a8a3ebef274ddd19fdd6a8d2_%CE%9F%CE%99%20%CE%94%CE%A9%CE%A3%CE%99%CE%9B%CE%9F%CE%93%CE%9F%CE%99%20@%CE%95%CE%BB%CE%AF%CE%BD%CE%B1%20%CE%93%CE%B9%CE%BF%CF%85%CE%BD%CE%B1%CE%BD%CE%BB%CE%AE%20(2).jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/b8/b8db1a55a8a3ebef274ddd19fdd6a8d2_%CE%9F%CE%99%20%CE%94%CE%A9%CE%A3%CE%99%CE%9B%CE%9F%CE%93%CE%9F%CE%99%20@%CE%95%CE%BB%CE%AF%CE%BD%CE%B1%20%CE%93%CE%B9%CE%BF%CF%85%CE%BD%CE%B1%CE%BD%CE%BB%CE%AE%20(2).jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/oi_dosilogoi-10091826/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [],
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/oi_dosilogoi-10091826/#UserRreviews",
@@ -10811,11 +10800,10 @@
       "reviews": [],
       "sourceProductionId": "10091522",
       "poster": {
-        "url": "https://www.more.com/getattachment/9d6bf37c-0398-4403-88b8-bd070fdf8e73",
-        "sourceUrl": "https://www.more.com/theater/deadlift",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/6b/6b0d9f21d42b0ac8dade626e0507c7fa_20261002_DSCF6040_Nikos%20Nikolopoulos.jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/6b/6b0d9f21d42b0ac8dade626e0507c7fa_20261002_DSCF6040_Nikos%20Nikolopoulos.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/deadlift_arsi_thanatou-10091522/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -10935,7 +10923,7 @@
         "Μ. Παρασύρη."
       ],
       "season": "2026–2027",
-      "description": "Ο ΕΒΡΟΣ ΑΠΕΝΑΝΤΙ των Θανάση Παπαθανασίου & Μιχάλη Ρέππα σκηνοθεσία Γιωργής Τσουρής",
+      "description": "Τέσσερις άνεργοι Έλληνες, που ζουν στο περιθώριο μιας ευημερίας που έχει πλέον χαθεί, βλέπουν την καθημερινότητά τους να ανατρέπεται όταν ένας Κούρδος πρόσφυγας εισβάλλει στο περιβάλλον τους. Η παρουσία του λειτουργεί ως καταλύτης για να βγουν στην επιφάνεια φόβοι, προκαταλήψεις, ανταγωνισμοί και η ανάγκη για επιβίωση.",
       "start": "2026-10-07",
       "end": "2027-02-28",
       "endOpen": true,
@@ -10998,10 +10986,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "90 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/oevrosapenanti",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/o_ebros_apenanti-10091524/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -11351,7 +11339,7 @@
         "Θ. Μαγδαληνός."
       ],
       "season": "2026–2027",
-      "description": "Έγκλημα Αναζητεί Δράστη, μια κωμωδία μυστηρίου με στοιχεία διάδρασης του Ευάγγελου Σαμιώτη",
+      "description": "Σε ένα πανδοχείο όπου όλοι μοιάζουν ύποπτοι, ένα έγκλημα πυροδοτεί μια ανατρεπτική έρευνα. Ο Νίνης αναλαμβάνει να εξιχνιάσει την υπόθεση, αναζητώντας στοιχεία ανάμεσα σε μυστικά, αντιφάσεις και παραπλανητικές μαρτυρίες.",
       "start": "2026-10-14",
       "end": "2027-01-13",
       "endOpen": false,
@@ -11401,10 +11389,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "90 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/egklima-anazitei-drasti",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/egklima_anazitei_drasti-10091651/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -11932,11 +11920,10 @@
       "reviews": [],
       "sourceProductionId": "10087732",
       "poster": {
-        "url": "https://www.more.com/getattachment/d2f4f88f-e863-44b2-b7e4-97b09487c5c3",
-        "sourceUrl": "https://www.more.com/theater/ektrofeio-teraton-2os-xronos",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/ca/caec3d449ae0436cac40a6ee5a04f2b4.jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/ca/caec3d449ae0436cac40a6ee5a04f2b4.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/ektrofeio_teraton-10087732/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -12153,7 +12140,7 @@
         "Αν. Μακρίδου."
       ],
       "season": "2026–2027",
-      "description": "Μια σκοτεινή κωμωδία για την ανθρώπινη μισαλλοδοξία.",
+      "description": "Τη σκοτεινή κωμωδία για την ανθρώπινη μισαλλοδοξία ανεβάζει η ομάδα Contratiempo, με την ταραχώδη σχέση του εμπόρου Αντόνιο με τον Εβραίο δανειστή Σάιλοκ στο επίκεντρο. Πρόκειται για ένα από τα πιο γοητευτικά και σύνθετα έργα του παγκόσμιου ρεπερτορίου, που φωτίζει με οξύτητα θέματα δικαιοσύνης, ηθικής, έρωτα, εξουσίας και κοινωνικού αποκλεισμού, με φόντο μια Βενετία όπου το χρήμα, η τιμή και τα ανθρώπινα πάθη συγκρούονται αδυσώπητα.",
       "start": "2026-10-10",
       "end": "2026-11-08",
       "endOpen": false,
@@ -12206,10 +12193,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "100 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/o-emporos-tis-benetias-2i-sezon",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/o_emporos_tis_benetias-10089029/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -12430,11 +12417,10 @@
       "reviews": [],
       "sourceProductionId": "10088585",
       "poster": {
-        "url": "https://www.more.com/getattachment/e72b488a-11ad-4a86-8c60-cb9355e5d7db",
-        "sourceUrl": "https://www.more.com/theater/ena-kouklospito-tou-xenrik-ipsen-loxodox",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/15/15a6d40a92694ed6a87926289aa53769.jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/15/15a6d40a92694ed6a87926289aa53769.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/ena_kouklospito-10088585/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -12482,7 +12468,7 @@
         "Ιωάννα Κινινή."
       ],
       "season": "2026–2027",
-      "description": "Γιατί κάποιες φορές η απουσία κάνει περισσότερο θόρυβο από την παρουσία.",
+      "description": "Ένας μονόλογος για έναν ανεκπλήρωτο έρωτα και την ανάγκη για επικοινωνία. Η αναμονή γίνεται απογοήτευση, η στεναχώρια θυμός και η απουσία αποκτά μεγαλύτερη δύναμη από την παρουσία.",
       "start": "2026-10-03",
       "end": "2026-10-31",
       "endOpen": false,
@@ -12532,10 +12518,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "45 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/ena-ftoxiko-domatio",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/ena_ftoxiko_domatio-10091788/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -12641,7 +12627,7 @@
         "Ν. Ιατρού."
       ],
       "season": "2026–2027",
-      "description": "ΕΝΑΣ ΥΠΗΡΕΤΗΣ , ΔΥΟ ΑΦΕΝΤΙΚΑ ΚΩΜΩΔΙΑ ΓΙΩΡΓΟΣ ΧΡΥΣΟΣΤΟΜΟΥ",
+      "description": "Η σύγχρονη βρετανική κωμωδία, βασισμένη στον «Υπηρέτη δύο αφεντάδων» του Κάρλο Γκολντόνι παντρεύει την παράδοση της commedia dell’ arte με το βρετανικό χιούμορ. Μία από τις μεγαλύτερες θεατρικές επιτυχίες της σύγχρονης βρετανικής σκηνής που ο The Guardian κατέταξε ανάμεσα στις «πιο αστείες παραγωγές στην ιστορία του National Theatre».",
       "start": "2026-10-03",
       "end": "2027-02-28",
       "endOpen": true,
@@ -12700,10 +12686,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "90 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/enas-ypiretis-dyo-afentika",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/enas_upiretis_duo_afentika-10090735/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -13022,7 +13008,7 @@
         "Κ. Φιλίππογλου."
       ],
       "season": "2026–2027",
-      "description": "Εσύ και τα σύννεφά σου, του Έρικ Βέστφαλ από την ομάδα ΒίΔα σε σκηνοθεσία Κώστα Φιλίππογλου στο νέο Θέατρο ΜΕΤΣ Από 2 Νοεμβρίου",
+      "description": "Το έργο, που φωτίζει τη σκοτεινή πλευρά της ανθρώπινης ανάγκης για νόημα, λύτρωση και έλεγχο, ανεβαίνει σαν ένα κωμικό υπαρξιακό θρίλερ όπου το γέλιο παγώνει και ο τρόμος γίνεται καθημερινότητα. Δύο αδερφές, αποκομμένες από τον έξω κόσμο και εγκλωβισμένες σ’ ένα σπίτι, ζουν μέσα σε έναν φαύλο κύκλο εγκλεισμού, ψυχικής ασθένειας και θρησκευτικού παροξυσμού.",
       "start": "2026-11-02",
       "end": "2026-12-01",
       "endOpen": false,
@@ -13075,10 +13061,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "80 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/esy-kai-ta-synnefa-sou-2i-xronia",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/esu_kai_ta_sunnefa_sou-10089158/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -13207,11 +13193,10 @@
       "reviews": [],
       "sourceProductionId": "10088698",
       "poster": {
-        "url": "https://www.more.com/getattachment/349037d0-c541-4359-99d9-539479a60dd7",
-        "sourceUrl": "https://www.more.com/theater/evelyn-evelyn-2os-xronos",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/6b/6b78808ad834417bbd6c16945523069f.jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/6b/6b78808ad834417bbd6c16945523069f.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/evelyn_evelyn-10088698/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -14036,11 +14021,10 @@
       "reviews": [],
       "sourceProductionId": "10091626",
       "poster": {
-        "url": "https://www.more.com/getattachment/8b7f07d3-fe25-4e18-8e55-8d027cde1481",
-        "sourceUrl": "https://www.more.com/theater/o-thaumatopoios",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/4e/4ec9f85fe2a843ef82ae207c8ed58ebd.jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/4e/4ec9f85fe2a843ef82ae207c8ed58ebd.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/o_thaumatopoios-10091626/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -14084,7 +14068,7 @@
         "Στ. Φασουλής."
       ],
       "season": "2026–2027",
-      "description": "Το θέατρο ή τη ζωή σου Κείμενο - Σκηνοθεσία - Ερμηνεία: Σταμάτης Φασουλής",
+      "description": "Ο Σταμάτης Φασουλής επιστρέφει στη σκηνή για να αφηγηθεί πέντε δεκαετίες αφιερωμένες στο θέατρο, ξεκινώντας από τα παιδικά του χρόνια στη Σαλαμίνα και την πρώτη του επαφή με τη σκηνή. Θυμάται τα χρόνια στη Δραματική Σχολή του Εθνικού και στο Υπόγειο του Κουν, τη συμμετοχή του στο Ελεύθερο Θέατρο και την Ελεύθερη Σκηνή, αλλά και τις μεγάλες επιτυχίες, τις αποτυχίες και τα απρόοπτα μιας μακράς πορείας.",
       "start": "2026-10-16",
       "end": "2027-01-25",
       "endOpen": false,
@@ -14126,10 +14110,10 @@
       "reviews": [],
       "sourceProductionId": "10091766",
       "poster": {
-        "url": "https://www.more.com/getattachment/4d63f4c3-a410-49cf-bfd9-b9461aa87acf",
-        "sourceUrl": "https://www.more.com/theater/to-theatro-i-ti-zoi-sou",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/4b/4bb59c72ab2142f68216e18ee7aefc57.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/to_theatro_i_ti_zoi_sou-10091766/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -14146,10 +14130,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "150 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/to-theatro-i-ti-zoi-sou",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/to_theatro_i_ti_zoi_sou-10091766/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -14514,10 +14498,10 @@
       "reviews": [],
       "sourceProductionId": "10091815",
       "poster": {
-        "url": "https://www.more.com/getattachment/79199916-7f18-4511-9dd8-4a51c680ae51",
-        "sourceUrl": "https://www.more.com/theater/thyra-miden",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/46/46f14c00d02d4cb0fd467a53cd3b38c0_thira%20miden.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/thura_miden-10091815/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [],
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/thura_miden-10091815/#UserRreviews",
@@ -14946,7 +14930,7 @@
         "Β. Κυριακουλάκου."
       ],
       "season": "2026–2027",
-      "description": "JANE ΤΖΕΗΝ JANE EYRE ΤΖΕΗΝ ΕΥΡ CHARLOTTE BRONDE",
+      "description": "Η δημιουργική ομάδα του έργου εμπνέεται από την εμβληματική φιγούρα της Σαρλότ Μπροντέ και της ηρωίδας της, Τζέιν. Αποπειράται να εξερευνήσει εκ νέου την βικτωριανή αυτή ιστορία υπό ένα διαφορετικό πρίσμα.",
       "start": "2026-10-23",
       "end": "2027-01-10",
       "endOpen": false,
@@ -14982,10 +14966,10 @@
       "reviews": [],
       "sourceProductionId": "10081140",
       "poster": {
-        "url": "https://www.more.com/getattachment/06a1b101-e2f6-4670-8ea6-13d2cf16af86",
-        "sourceUrl": "https://www.more.com/theater/jane",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/12/12fdc9f902aaf0ea9888ff3f20a98865_JANE%20by%20Anastasia%20Giannaki%20%20(1a).jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/jane-10081140/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -15002,10 +14986,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "100 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/jane",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/jane-10081140/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -15205,11 +15189,10 @@
       ],
       "sourceProductionId": "10062240",
       "poster": {
-        "url": "https://www.more.com/getattachment/144a1bec-0ba3-458c-becd-6764f33a9466",
-        "sourceUrl": "https://www.more.com/theater/kathe-triti-me-ton-mori",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/42/4251ad58b5354c68be8fbe9f7954b97f.jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/42/4251ad58b5354c68be8fbe9f7954b97f.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/kathe_triti_me_ton_mori-10062240/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -15481,7 +15464,7 @@
         "Αντ. Καραστεργίου."
       ],
       "season": "2026–2027",
-      "description": "Studio Μαυρομιχάλη, Καλύτερα να σου βγει το μάτι, Χριστίνα Μπαρίτα, Αντώνης Καραστεργίου, Κέλυ Βεκρή, Νόνη Ζαννή, Καππα Τέσσερα",
+      "description": "Η Μαίρη ζει σε έναν τακτοποιημένο, σχεδόν ιδανικό κόσμο, κουβαλώντας όμως το βάρος μιας μεγάλης πράξης που έχει ανατρέψει τις ισορροπίες της. Όταν η αδελφή της φτάνει στο αεροδρόμιο, οι δυο τους ξαναβρίσκονται, πίνουν όπως παλιά και για λίγο όλα μοιάζουν πιο εύκολα.",
       "start": "2026-10-07",
       "end": "2027-03-18",
       "endOpen": true,
@@ -15514,10 +15497,10 @@
       "reviews": [],
       "sourceProductionId": "10091520",
       "poster": {
-        "url": "https://www.more.com/getattachment/20f837f2-a6b9-4358-a453-a4d1cf633ab7",
-        "sourceUrl": "https://www.more.com/theater/kalytera-na-sou-bgei-to-mati",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/25/25d9a7283e314845b26d6e99b197b5c3.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/kalutera_na_sou_bgei_to_mati-10091520/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -15534,10 +15517,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "80 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/kalytera-na-sou-bgei-to-mati",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/kalutera_na_sou_bgei_to_mati-10091520/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -15673,7 +15656,7 @@
         "Γ. Γαλανόπουλος. Συμμετέχει η Κ. Ζαρίφη."
       ],
       "season": "2026–2027",
-      "description": "ΚΑΡΑΜΕΛΕΣ ΟΥΖΟΥ , ΑΠΟ ΜΗΧΑΝΗΣ ΘΕΑΤΡΟ , ΣΤΑΥΡΟΣ ΝΙΚΟΛΑΪΔΗΣ , ΒΑΣΙΛΗΣ ΚΟΥΚΟΥΡΑΣ , ΓΙΑΝΝΗΣ ΓΑΛΑΝΟΠΟΥΛΟΣ , ΑΠΟΣΤΟΛΟΣ ΖΩΝΑΡΑΣ , ΚΩΜΩΔΙΑ , ΓΕΛΙΟ",
+      "description": "Στην πιντερική κωμωδία μυστηρίου ένας βοηθός σεφ κι ένας σερβιτόρος εγκλωβίζονται στον τελευταίο όροφο ενός πολυτελούς ξενοδοχείου, ενώ έξω μαίνεται καταιγίδα. Καθώς οι κεραυνοί φωτίζουν το σκοτάδι, ξετυλίγεται μια σειρά από απρόβλεπτα γεγονότα.",
       "start": "2026-10-19",
       "end": "2026-11-09",
       "endOpen": true,
@@ -15716,10 +15699,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "80 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/karameles-ouzou-2",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/karameles_ouzou-10091745/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -15743,7 +15726,7 @@
         "Γ. Οικονομίδης. Στο πιάνο η Άν. Μακούρινα."
       ],
       "season": "2026–2027",
-      "description": "*Ο ΚΑΡΑΦΛΟΜΠΕΚΑΤΣΟΣ*\nτης Λένας Κιτσοπούλου\nΜια κωμωδία επιβίωσης στην αστική αρένα",
+      "description": "Μια κωμωδία πάνω στην καθημερινότητα και την επιβίωση μέσα στο χαώδες αστικό τοπίο έρχεται για δεύτερη χρονιά. Ο ήρωας, μετά από ένα χωρισμό, μετακομίζει σε ένα διαμέρισμα μιας παλιάς πολυκατοικίας στο κέντρο της Αθήνας.",
       "start": "2026-10-10",
       "end": "2026-11-29",
       "endOpen": false,
@@ -15796,10 +15779,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "60 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/o-karaflompekatsos-tis-l-kitsopoulou",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/o_karaflompekatsos-10090359/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -16380,11 +16363,10 @@
       "reviews": [],
       "sourceProductionId": "10089076",
       "poster": {
-        "url": "https://www.more.com/getattachment/d743391f-1dd8-462f-abef-fbf19614a98b",
-        "sourceUrl": "https://www.more.com/theater/i-katarreusi",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/7b/7b9224aef1e04befb06ff7369e2429ce.jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/7b/7b9224aef1e04befb06ff7369e2429ce.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/i_katarreusi-10089076/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -16538,11 +16520,10 @@
       "reviews": [],
       "sourceProductionId": "10091785",
       "poster": {
-        "url": "https://www.more.com/getattachment/eae2cbda-9cb6-489f-8c10-dfb922ff004b",
-        "sourceUrl": "https://www.more.com/theater/katina",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/db/db298317ae6c443281681c6f7bcc6a07.jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/db/db298317ae6c443281681c6f7bcc6a07.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/katina_pare_mia_anasa-10091785/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [],
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/katina_pare_mia_anasa-10091785/#UserRreviews",
@@ -17163,7 +17144,7 @@
         "Χ. Παπαδόπουλος."
       ],
       "season": "2026–2027",
-      "description": "τατιάνα λύγαρη, γιώργος γαλίτης, αμαξοστοιχία-θέατρο το τρένο στο ρουφ, παιδική σκηνή, παράσταση για μικρούς και μεγάλους,",
+      "description": "Από τον σταθμό του Ρουφ ξεκινά ένα ταξίδι με προορισμό την Κουσουρολάνδη, μια φανταστική χώρα με επτά πόλεις, όπου οι κάτοικοι έχουν παραδοθεί στη φιλαργυρία, την οκνηρία, την ψευτιά, την αδιαφορία, τον φθόνο, τον εγωισμό και τη βιαιότητα. Η μυστηριώδης κυρία ΝτοΜιΣολ επιβιβάζεται στο τρένο με μια μαγική βαλίτσα και ένα μυστήριο προς λύση.",
       "start": "2026-11-01",
       "end": "2027-04-25",
       "endOpen": false,
@@ -17202,10 +17183,10 @@
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/kousourolandi-11000057/#UserRreviews",
       "audienceCheckedAt": "2026-10-26",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/kousourolandi",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/kousourolandi-11000057/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -17470,7 +17451,7 @@
         "Άλκ. Μπρουμούτη."
       ],
       "season": "2026–2027",
-      "description": "ΧΩΡΟΣ ΤΕΧΝΩΝ Κ4, ΔΗΜΗΤΡΗΣ ΜΠΟΥΡΑΣ, ΒΕΡΟΝΙΚΑ ΜΠΑΚΟΛΑ, ΑΛΚΗΣΤΙΣ ΜΠΡΟΥΜΟΥΤΗ, ΣΑΝΤΥ ΜΑΚΡΟΠΟΥΛΟΥ, ΚΥΑΝΟΠΩΓΩΝΑΣ",
+      "description": "Τρεις ηρωίδες του παραμυθιού του Κυανοπώγωνα είναι παγιδευμένες σε ένα τηλεοπτικό σόου, όπου αναγκάζονται να ζουν ξανά και ξανά τα ίδια γεγονότα. Η ιστορία τους επαναλαμβάνεται σε έναν ατέρμονο κύκλο βίας, χωρίς να τους επιτρέπει να ξεφύγουν από τους ρόλους που τους έχουν επιβληθεί.",
       "start": "2026-10-23",
       "end": "2026-12-25",
       "endOpen": true,
@@ -17500,20 +17481,20 @@
       "reviews": [],
       "sourceProductionId": "10091886",
       "poster": {
-        "url": "https://www.more.com/getattachment/54f7877f-1d5b-4ec7-8841-9365b4dcdfc7",
-        "sourceUrl": "https://www.more.com/theater/kyanopogonas-1",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/b0/b0573c4c9ce023d8f9bc36c91f9e87fc_received_1297220468424679.jpeg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/kuanopogonas-10091886/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [],
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/kuanopogonas-10091886/#UserRreviews",
       "audienceCheckedAt": "2026-10-26",
       "duration": "60 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/kyanopogonas-1",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/kuanopogonas-10091886/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -17691,7 +17672,7 @@
         "Σ. Σοντίνι."
       ],
       "season": "2026–2027",
-      "description": "Μοντέρνοι Καιροί, θέατρο, Κεραμεικός, Γκάζι, παράσταση, σωματικό θέατρο, σώμα, κίνηση, Κυρίες και Κύριοι, από δω για τα αέρια, Tadeusz Borowski, Sakura Festival, Βρότσλαβ, Ινστιτούτο Γκροτόφσκι, Πολωνία, στρατόπεδο συγκέντρωσης, ολοκαύτωμα",
+      "description": "Η παράσταση βασίζεται στο ομώνυμο διήγημα του Tadeusz Borowski και μεταφέρει τον θεατή στην καθημερινότητα των στρατοπέδων συγκέντρωσης, όπου η βία και ο θάνατος αποτελούν μέρος μιας απάνθρωπης ρουτίνας. Μέσα από τη ματιά του συγγραφέα, που έζησε ο ίδιος την εμπειρία του στρατοπέδου, αναδεικνύεται η προσπάθεια των κρατουμένων να επιβιώσουν σε ένα περιβάλλον που καταργεί κάθε έννοια κανονικότητας.",
       "start": "2026-10-17",
       "end": "2027-01-03",
       "endOpen": false,
@@ -17734,10 +17715,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "60 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/kyries-kai-kyrioi-apo-do-gia-ta-aeria",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/kuries_kai_kurioi_apo_do_gia_ta_aeria-10091759/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -17849,7 +17830,7 @@
         "Θ. Φυλακτός. Μουσικός επί σκηνής: Β. Χατζηπαπά."
       ],
       "season": "2026–2027",
-      "description": "λαχτάρα για κεράσια, μιούζικαλ για δύο, μαριέλα δουμπού, αμαξοστοιχία-θέατρο το τρένο στο ρουφ, θεατρικό βαγόνι, ευθύμης χρήστου, κοινωνικό, ερωτικό, θεοδόσης φυλακτός",
+      "description": "Στην επετειακή παράσταση για τα 26 χρόνια της Αμαξοστοιχίας-θέατρο, που στάθηκε αφορμή για την έμπνευση του χώρου, ένας άντρας και μια γυναίκα μοιράζονται το παρελθόν τους σε ένα βαγόνι. Το έργο διαδραματίζεται τις δεκαετίες του ‘60 και του ‘70 την περίοδο της τότε Λαϊκής Δημοκρατίας της Πολωνίας.",
       "start": "2026-10-30",
       "end": "2027-01-31",
       "endOpen": false,
@@ -17895,10 +17876,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "90 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/laxtara-gia-kerasia-1",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/laxtara_gia_kerasia-10091922/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -18061,7 +18042,7 @@
         "Ν. Χανιωτάκης. Μουσικός επί σκηνής: Δ. Ρέππας."
       ],
       "season": "2026–2027",
-      "description": "Λιωμένο Βούτυρο του Σάκη Σερέφα σε σκηνοθεσία Κώστα Γάκη",
+      "description": "Μια νύχτα του 1960 κάποιος δολοφονεί την αρραβωνιαστικιά του μέσα στο δωμάτιο ενός ξενοδοχείου. Το έργο επιχειρεί να ανασυνθέσει την υπόθεση συναντώντας όλους τους ήρωες της ιστορίας.",
       "start": "2026-11-30",
       "end": "2027-01-31",
       "endOpen": true,
@@ -18110,10 +18091,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "90 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/liomeno-boutyro",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/liomeno_bouturo-10091275/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -18373,10 +18354,10 @@
       "reviews": [],
       "sourceProductionId": "10091630",
       "poster": {
-        "url": "https://www.more.com/getattachment/5e155fb2-fc60-44ac-aaad-722754af6fa3",
-        "sourceUrl": "https://www.more.com/theater/lykoi-1",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/ab/ab33ee0c113dfe924d53d7ce8d4d19d3_%CE%9B%CE%A5%CE%9A%CE%9F%CE%99_foto%20afisas.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/lukoi-10091630/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -19334,11 +19315,10 @@
       "reviews": [],
       "sourceProductionId": "10091903",
       "poster": {
-        "url": "https://www.more.com/getattachment/88529309-218b-4b0a-b7ac-79cd8e93ba27",
-        "sourceUrl": "https://www.more.com/theater/mantepse-poso-sagapo",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/1d/1dd1637e3f2dd9d1b8ea4b5dc3a89343_DT_how_much_no_info%20(1).jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/1d/1dd1637e3f2dd9d1b8ea4b5dc3a89343_DT_how_much_no_info%20(1).jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/mantepse_poso_sagapo-10091903/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [],
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/mantepse_poso_sagapo-10091903/#UserRreviews",
@@ -20076,7 +20056,7 @@
         "Μ. Φιλίνη. Σκηνικά-κοστ.: Αλ. Χρυσοχοΐδου."
       ],
       "season": "2026–2027",
-      "description": "Με Δύναμη από την Κηφισιά _THE DELIVERY EDITION\nΟΜΑΔΑ ΝΤΟΥΘ\nΚΩΜΩΔΙΑ",
+      "description": "Εμπνευσμένη από το εμβληματικό «Με δύναμη από την Κηφισιά», η ομάδα Ντουθ ξαναγράφει το έργο στο σήμερα, χωρίς νοσταλγία. Πέντε φίλοι βρίσκονται αντιμέτωποι με την καθημερινή επιβίωση στον ύστερο καπιταλισμό μια Δευτέρα βράδυ.",
       "start": "2026-10-12",
       "end": "2026-12-01",
       "endOpen": false,
@@ -20129,10 +20109,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "140 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/me-dynami-apo-tin-kifisia-the-delivery-edition",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/me_dunami_apo_tin_kifisia_the_delivery_edition-10091665/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -20156,7 +20136,7 @@
         "Άρτ. Ματαφιά."
       ],
       "season": "2026–2027",
-      "description": "«ΜΕΓΑΛΕΣ ΚΥΡΙΕΣ ΤΡΑΓΟΥΔΟΥΝ»\nΜε την Άρτεμη Ματαφιά\nΣκηνή Brecht\nΑπό 17 Οκτωβρίου",
+      "description": "Η Άρτεμις Ματαφιά συναντά περισσότερες από είκοσι εμβληματικές ερμηνεύτριες από την Ελλάδα και τον κόσμο, φωτίζοντας όχι μόνο τα τραγούδια που τις καθιέρωσαν, αλλά και τις προσωπικές ιστορίες πίσω από αυτά. Κάθε φορά μεταμορφώνεται σε μια διαφορετική \"Μεγάλη Κυρία\", μιλά σε πρώτο πρόσωπο, μοιράζεται στιγμές, μυστικά, έρωτες, δυσκολίες και διεκδικήσεις από τη ζωή της και στη συνέχεια ερμηνεύει ένα τραγούδι που συνδέθηκε με την πορεία της.",
       "start": "2026-10-17",
       "end": "2026-12-06",
       "endOpen": false,
@@ -20198,10 +20178,10 @@
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/megales_kuries_tragoudoun-10091794/#UserRreviews",
       "audienceCheckedAt": "2026-10-26",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/megales-kyries-tragoudoun-me-tin-artemis-matafia",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/megales_kuries_tragoudoun-10091794/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -20776,7 +20756,7 @@
         "Χρ. Μαριάνου."
       ],
       "season": "2026–2027",
-      "description": "Ελένη Σκότη, Η Μοναξιά της Δύσης, Martin McDonagh",
+      "description": "Σε ένα απομονωμένο χωριό της δυτικής Ιρλανδίας, δύο αδέλφια, ο Κόλμαν και ο Βαλέν, ζουν μαζί στο πατρικό τους μετά τον θάνατο του πατέρα τους. Η καθημερινότητά τους είναι γεμάτη καβγάδες, προσβολές και μικρές πράξεις εκδίκησης, καθώς κάθε προσπάθεια συνύπαρξης καταλήγει σε νέα σύγκρουση.",
       "start": "2026-10-15",
       "end": "2027-01-31",
       "endOpen": true,
@@ -20818,10 +20798,10 @@
       "reviews": [],
       "sourceProductionId": "10091772",
       "poster": {
-        "url": "https://www.more.com/getattachment/da968f0d-aa27-48e6-b5ac-3c2ad18e8442",
-        "sourceUrl": "https://www.more.com/theater/i-monaksia-tis-dysis",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/e0/e070970c2e304780880e1cc300f4fa81.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/i_monaksia_tis_dusis-10091772/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -20838,10 +20818,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "120 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/i-monaksia-tis-dysis",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/i_monaksia_tis_dusis-10091772/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -21381,10 +21361,10 @@
       "reviews": [],
       "sourceProductionId": "10091510",
       "poster": {
-        "url": "https://www.more.com/getattachment/0db6e6ad-869b-401e-92b6-f08219619395",
-        "sourceUrl": "https://www.more.com/theater/to-mpanio",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/e6/e6fc23883432442ebc825c950f072cf7.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/to_mpanio-10091510/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -21480,11 +21460,10 @@
       "reviews": [],
       "sourceProductionId": "11000065",
       "poster": {
-        "url": "https://www.more.com/getattachment/685c20d7-57b1-430b-98e5-d1a10ac0edc3",
-        "sourceUrl": "https://www.more.com/theater/mpompy-i-aboles-koubentes-me-zoa-tou-rob-hay",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/2d/2d31f2cde21c5705ebb3eafb1ee318a5_Screenshot%202026-10-21%20140359.png?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/2d/2d31f2cde21c5705ebb3eafb1ee318a5_Screenshot%202026-10-21%20140359.png?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/mpompu_i_aboles_koubentes_me_zoa-11000065/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [],
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/mpompu_i_aboles_koubentes_me_zoa-11000065/#UserRreviews",
@@ -21641,7 +21620,7 @@
         "Μ. Χουλιάρα."
       ],
       "season": "2026–2027",
-      "description": "Μια σύγχρονη σκηνική αφήγηση της «Μύτης», ενός από τα πιο εμβληματικά έργα του Νικολάι Γκόγκολ.",
+      "description": "Η «Μύτη» του Νικολάι Γκόγκολ ανεβαίνει στη σκηνή μέσα από μια σύγχρονη, έντονα σωματική παράσταση. Όταν ο Κοβαλιόφ ξυπνάει χωρίς τη μύτη του —και αργότερα τη συναντά να κυκλοφορεί ως ανώτερος πολιτικός σύμβουλος— ξεκινά ένα αλλόκοτο ταξίδι παράλογης ειρωνείας.",
       "start": "2026-10-12",
       "end": "2026-12-29",
       "endOpen": true,
@@ -21674,20 +21653,20 @@
       "reviews": [],
       "sourceProductionId": "10091677",
       "poster": {
-        "url": "https://www.more.com/getattachment/421c9bd3-c1ed-4253-b6fc-10911175983a",
-        "sourceUrl": "https://www.more.com/theater/i-myti",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/4d/4d77b06cdf49450b90d1a71131ac9fd7.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/i_muti-10091677/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [],
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/i_muti-10091677/#UserRreviews",
       "audienceCheckedAt": "2026-10-26",
       "duration": "80 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/i-myti",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/i_muti-10091677/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -21738,7 +21717,7 @@
         "Άν. Κουρή."
       ],
       "season": "2026–2027",
-      "description": "&laquo;Να ζει κανείς ή να μη ζει;&raquo; ιδού η κωμωδία!",
+      "description": "Στην κατεχόμενη Πολωνία του 1941, ένας θίασος μουσικού θεάτρου βρίσκεται μπλεγμένος σε μια επικίνδυνη ιστορία κατασκοπείας. Η διάσημη πρωταγωνίστρια έχει έναν κρυφό έρωτα με έναν νεαρό αντιστασιακό, όμως η προσωπική τους σχέση σύντομα μπλέκεται με την παρουσία ενός Γερμανού στρατηγού, της γραμματέως και του υπασπιστή του, μιας διπλής κατασκόπου και του μακιγιέρ της.",
       "start": "2026-10-14",
       "end": "2027-02-28",
       "endOpen": true,
@@ -21781,10 +21760,10 @@
       "reviews": [],
       "sourceProductionId": "10091635",
       "poster": {
-        "url": "https://www.more.com/getattachment/1e06fb12-1b3c-4dca-9f6d-46d1629b3914",
-        "sourceUrl": "https://www.more.com/theater/na-zei-kaneis-i-na-mi-zei",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/9e/9e16ca19ea674a18bced46052f821d6f.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/na_zei_kaneis_i_na_mi_zei-10091635/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -21801,10 +21780,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "120 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/na-zei-kaneis-i-na-mi-zei",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/na_zei_kaneis_i_na_mi_zei-10091635/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -23086,10 +23065,10 @@
       "reviews": [],
       "sourceProductionId": "10091266",
       "poster": {
-        "url": "https://www.more.com/getattachment/e8d2a4c0-f3cf-4afb-a294-d115f64189d8",
-        "sourceUrl": "https://www.more.com/theater/ola-lathos-the-play-that-goes-wrong-2",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/26/265084e9387d4710943a66a70f5d50a7.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/ola_lathos!_the_play_that_goes_wrong-10091266/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -23842,10 +23821,10 @@
       "reviews": [],
       "sourceProductionId": "10091623",
       "poster": {
-        "url": "https://www.more.com/getattachment/c0765fc8-3555-4e21-b0dd-991f3bbe31cd",
-        "sourceUrl": "https://www.more.com/theater/to-pagobouno",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/d7/d725320e71ca481a900af897a884fab9.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/to_pagobouno-10091623/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -24109,7 +24088,7 @@
       "director": "Δ. Πλειώνης",
       "cast": [],
       "season": "2026–2027",
-      "description": "Παραμύθια για να σπάτε κέφι , θέατρο για παιδιά , παιδικό θέατρο ΤΟΠΙ , Πλειώνης , Τζιάνι Ροντάρι, Μικρό Γκλόρια ,",
+      "description": "Μαθήματα ζωής κι αισιοδοξίας μέσα από σύντομες, απλές και αστείες ιστορίες που ενεργοποιούν τη φαντασία.",
       "start": "2026-10-11",
       "end": "2027-02-28",
       "endOpen": true,
@@ -24155,10 +24134,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "70 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/paramythia-gia-na-spate-kefi",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/paramuthia_gia_na_spate_kefi-10061876/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -24365,7 +24344,7 @@
         "Φ. Σεργουλόπουλος."
       ],
       "season": "2026–2027",
-      "description": "&laquo;ΤΟ ΠΑΡΤΑΛΙ&raquo; του Θεόδωρου Γρηγοριάδη με τον Φώτη Σεργουλόπουλο Σκηνοθεσία: Φωκάς Ευαγγελινός Μουσική: Θέμης Καραμουρατίδης Από τον Νοέμβριο του 2026, στο νέο Θέατρο Μαβίλη",
+      "description": "Στην κατοχική Μακεδονία, μια μητέρα ντύνει το μικρό αγόρι της κορίτσι για να το γλιτώσει από τη βία του πολέμου. Αυτή η πράξη απεγνωσμένης προστασίας μετατρέπεται σταδιακά σε μια ισόβια, αλλόκοτη ταυτότητα που το σημαδεύει για πάντα.",
       "start": "2026-11-11",
       "end": "2027-01-28",
       "endOpen": true,
@@ -24408,10 +24387,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "90 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/to-partali",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/to_partali-10091591/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -24602,7 +24581,7 @@
         "Δ. Χατούπη."
       ],
       "season": "2026–2027",
-      "description": "Ο ΠΕΙΡΑΣΜΟΣ του Γρηγορίου Ξενόπουλου Διασκευή - σκηνοθεσία Μαριάννα Κάλμπαρη Παίζουν (αλφαβητικά): Κατερίνα Λυπηρίδου, Χρήστος Μαλάκης, Άγγελος Μπούρας, Άννα-Μαρία Παπαχαραλάμπους, Σπύρος Τσεκούρας, Δήμητρα Χατούπη Θέατρο Τζένη Καρέζη",
+      "description": "Η δεκαεπτάχρονη Καλλιόπη πιάνει δουλειά ως καμαριέρα στο σπίτι της οικογένειας Γεωργιάδη και μέσα σε μόλις οκτώ ημέρες ανατρέπει τις ισορροπίες. Τα βλέμματα των ανδρών, οι ζήλιες των γυναικών, οι κρυφές επιθυμίες και οι απιστίες φέρνουν στην επιφάνεια όσα κρύβονται πίσω από την εικόνα μιας ευπρεπούς αστικής οικογένειας.",
       "start": "2026-10-31",
       "end": "2027-01-31",
       "endOpen": true,
@@ -24642,19 +24621,19 @@
       "reviews": [],
       "sourceProductionId": "10091674",
       "poster": {
-        "url": "https://www.more.com/getattachment/4d055c83-28ba-4eca-907c-a93a08b63743",
-        "sourceUrl": "https://www.more.com/theater/o-peirasmos-1",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/8a/8a89c7886e0842b79614bc3882ebd3ce.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/o_peirasmos-10091674/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [],
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/o_peirasmos-10091674/#UserRreviews",
       "audienceCheckedAt": "2026-10-26",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/o-peirasmos-1",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/o_peirasmos-10091674/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -25128,7 +25107,7 @@
         "Φ. Αθερίδου."
       ],
       "season": "2026–2027",
-      "description": "Η πιο υπέροχη χειρότερη του κόσμου\nΤης Φωτεινής Αθερίδου\nΣκηνοθεσία: Προμηθέας Αλειφερόπουλος\n Στο Θέατρο Ιλίσια Βολανάκης",
+      "description": "Για 2η χρονιά, μια καταιγίδα σκέψεων, νεύρων και γέλιου χωρίς φίλτρα, έρχεται να μας κυριεύσει στην υπαρξιακή κωμωδία που μιλάει για το άγχος, τις εμμονές, τις συγκρίσεις, το θεϊκό και το φρικτό σεξ, τα χάπια για την ακμή και την παρακμή. Κεντρική ηρωίδα είναι η Αγάπη.",
       "start": "2026-10-05",
       "end": "2026-10-27",
       "endOpen": false,
@@ -25181,10 +25160,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "80 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/i-pio-yperoxi-xeiroteri-tou-kosmou",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/i_pio_uperoxi_xeiroteri_tou_kosmou-10088777/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -25445,7 +25424,7 @@
         "Τ. Μακρυγιάννης."
       ],
       "season": "2026–2027",
-      "description": "Πολίτες β' κατηγορίας του Brian Friel στο θέατρο Τζένη Καρέζη Σκηνοθεσία: Τζένη Κόλλια Παίζουν: Χρήστος Σαπουντζής, Βασιλική Διαλυνά, Παναγιώτης Παπαιωάνου, Γιάννης Λατουσάκης, Αργύρης Λάμπρου, Τίτος Μακρυγιάννης",
+      "description": "Για 2η χρονιά, η παράσταση ανεβαίνει στην ίδια σκηνή όπου, σχεδόν μισό αιώνα πριν, ο Κώστας Καζάκος και η Τζένη Καρέζη μετέτρεψαν το εμβληματικό δράμα του Φρίελ σε μια διαχρονική κραυγή ενάντια στην καταπίεση. Τρεις καθημερινοί άνθρωποι, παγιδεύονται κατά λάθος στο Δημαρχείο της πόλης τους, μετά από μια διαδήλωση για τα ανθρώπινα δικαιώματα που εξελίχθηκε σε βίαιη και αιματηρή σύγκρουση με την αστυνομία και τον στρατό.",
       "start": "2026-10-05",
       "end": "2027-01-26",
       "endOpen": false,
@@ -25498,10 +25477,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "75 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/polites-b-katigorias-1",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/polites_b_katigorias-10089960/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -25669,11 +25648,10 @@
       "reviews": [],
       "sourceProductionId": "10012242",
       "poster": {
-        "url": "https://www.more.com/getattachment/45c4ddbf-02ca-4ef2-9a6d-a6a9ab970188",
-        "sourceUrl": "https://www.more.com/theater/iporniapopano",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/35/351b5bf3e2eb4000b2fe6018ea41326e.jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/35/351b5bf3e2eb4000b2fe6018ea41326e.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/i_porni_apo_pano-10012242/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -25802,11 +25780,10 @@
       "reviews": [],
       "sourceProductionId": "10087381",
       "poster": {
-        "url": "https://www.more.com/getattachment/b469ef32-261b-47d6-8e68-59f700f509d3",
-        "sourceUrl": "https://www.more.com/theater/prison-keik-2os-xronos-epityxias",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/6d/6d4662524b3f4b01a38dce239fee8375.jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/6d/6d4662524b3f4b01a38dce239fee8375.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/prison_keik-10087381/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -26285,7 +26262,7 @@
         "Αρ. Δάρρα."
       ],
       "season": "2026–2027",
-      "description": "Ο Μαξ χρειάζεται βοήθεια .. και αποφασίζετε εσείς.",
+      "description": "Στα σαράντα του, ο Μαξ συνειδητοποιεί πως η ζωή που έχει δημιουργήσει δεν είναι απαραίτητα εκείνη που ονειρευόταν. Παγιδευμένος σε μια ασφαλή και προβλέψιμη καθημερινότητα, αρχίζει να αναρωτιέται τι θα συνέβαινε αν μπορούσε να ξεκινήσει από την αρχή.",
       "start": "2026-10-14",
       "end": "2027-01-31",
       "endOpen": true,
@@ -26348,10 +26325,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "100 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/restart",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/restart-10091641/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -26837,11 +26814,10 @@
       "reviews": [],
       "sourceProductionId": "10025225",
       "poster": {
-        "url": "https://www.more.com/getattachment/b2a72c7b-543e-4acc-8028-724f32d8b461",
-        "sourceUrl": "https://www.more.com/theater/seminario-blakeias-2os-xronos",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/lmnts/events/theatre/10025225/list.jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/lmnts/events/theatre/10025225/list.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/seminario_blakeias-10025225/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -26978,7 +26954,7 @@
         "Π. Σούκου."
       ],
       "season": "2026–2027",
-      "description": "Σέρλοκ Χολμς: Το Μυστήριο του Βάλτου. Ένα από τα πιο σκοτεινά και αινιγματικά μυστήρια του Άρθουρ Κόναν Ντόυλ ζωντανεύει στην κεντρική σκηνή του Θεάτρου Αλκμήνη/Σκηνοθεσία – Θεατρική Διασκευή: Ανδρονίκη Αβδελιώτη/Σάββατο 18:30",
+      "description": "Σ’ ένα από τα πιο σκοτεινά και αινιγματικά μυστήρια του Άρθουρ Κόναν Ντόιλ, το θρυλικό «Σκυλί των Μπάσκερβιλ», βασίζεται η ιστορία του ταξιδιού του διάσημου ντετέκτιβ Σέρλοκ Χολμς και του αφοσιωμένου συνεργάτη του Γουότσον στην ομώνυμη έπαυλη για να διαλευκάνουν το μυστήριο του βάλτου. Μια παράσταση γεμάτη σασπένς, ένταση και συνεχείς ανατροπές με βασικά πρόσωπα τον Ιατρό Μόρτιμερ, τον κληρονόμο Χένρι Μπάσκερβιλ, τη χήρα κυρία Στέιπλετον, τον οικονόμο κύριο Μπάριμορ κι όχι μόνο.",
       "start": "2026-10-17",
       "end": "2027-04-24",
       "endOpen": true,
@@ -27028,10 +27004,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "100 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/serlok-xolms-to-mystirio-tou-baltou",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/serlok_xolms_to_mustirio_tou_baltou-10087380/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -27157,7 +27133,7 @@
         "Θ. Παπακώστα."
       ],
       "season": "2026–2027",
-      "description": "Μικρό Παλλάς. Πέμπτη 29 Οκτωβρίου 2026.",
+      "description": "Δύο ζευγάρια φίλων συναντιούνται σε ένα σπίτι και συζητούν όπως θα έκανε οποιοσδήποτε σε μια φιλική παρέα. Μιλούν άνετα, ευγενικά και χωρίς εμφανείς εντάσεις.",
       "start": "2026-10-29",
       "end": "2027-02-28",
       "endOpen": true,
@@ -27196,20 +27172,20 @@
       "reviews": [],
       "sourceProductionId": "10091632",
       "poster": {
-        "url": "https://www.more.com/getattachment/e1b63936-6927-40c6-8f41-29a71b47af21",
-        "sourceUrl": "https://www.more.com/theater/skeftomai-dynata-1",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/b9/b96ae5576635d9530d4f199c5c7995bd_%CE%A3%CE%9A%CE%95%CE%A6%CE%A4%CE%9F%CE%9C%CE%91%CE%99%20%CE%94%CE%A5%CE%9D%CE%91%CE%A4%CE%91_site1920X1080-2.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/skeftomai_dunata-10091632/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [],
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/skeftomai_dunata-10091632/#UserRreviews",
       "audienceCheckedAt": "2026-10-26",
       "duration": "90 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/skeftomai-dynata-1",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/skeftomai_dunata-10091632/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -27856,11 +27832,10 @@
       "reviews": [],
       "sourceProductionId": "10050588",
       "poster": {
-        "url": "https://www.more.com/getattachment/005008ab-e0f9-4940-8683-937a1112f21d",
-        "sourceUrl": "https://www.more.com/theater/sti-siopi",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/c7/c766635d997e47b3b9bc4aa6020903af.jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/c7/c766635d997e47b3b9bc4aa6020903af.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/sti_siopi-10050588/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -27905,7 +27880,7 @@
         "Χρ. Σιαμάγκα."
       ],
       "season": "2026–2027",
-      "description": "Η ΣΤΙΓΜΗ ΤΟΥ ΕΘΝΟΥΣ, ΔΗΜΗΤΡΗΣ ΜΠΟΥΡΑΣ, ΧΩΡΟΣ ΤΕΧΝΩΝ Κ4, ΚΩΣΤΑΣ ΚΟΥΤΡΟΥΛΗΣ",
+      "description": "Ποια είναι η σημαντικότερη στιγμή της ελληνικής ιστορίας από το 1821 μέχρι σήμερα; Η Επανάσταση, η Μεταπολίτευση, το Euro 2004 ή μήπως μια δική σας, απόλυτα προσωπική ανάμνηση;",
       "start": "2026-10-25",
       "end": "2027-02-01",
       "endOpen": true,
@@ -27935,20 +27910,20 @@
       "reviews": [],
       "sourceProductionId": "10091601",
       "poster": {
-        "url": "https://www.more.com/getattachment/7433a20e-09d2-4c5e-a198-ea0f031c8a28",
-        "sourceUrl": "https://www.more.com/theater/i-stigmi-tou-ethnous",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/bf/bf3bfd23e4cf40bdb826617b37c1db11.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/i_stigmi_tou_ethnous-10091601/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [],
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/i_stigmi_tou_ethnous-10091601/#UserRreviews",
       "audienceCheckedAt": "2026-10-26",
       "duration": "65 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/i-stigmi-tou-ethnous",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/i_stigmi_tou_ethnous-10091601/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -28197,10 +28172,10 @@
       "reviews": [],
       "sourceProductionId": "10091637",
       "poster": {
-        "url": "https://www.more.com/getattachment/221c19ad-a743-499e-9ebe-5b88d4b11f55",
-        "sourceUrl": "https://www.more.com/theater/i-sygkatoikos",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/bf/bfb99a3e91a64c409a89ebdb071d886c.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/i_sugkatoikos-10091637/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [],
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/i_sugkatoikos-10091637/#UserRreviews",
@@ -28339,7 +28314,7 @@
         "Άρης Κακλέας. Συμμετέχει ζωντανή ορχήστρα."
       ],
       "season": "2026–2027",
-      "description": "Συρανό με το Βασίλη Χαραλμπόπουλο και τη Δανάη Παππά. Σκηνοθεσία: Γιάννης Κακλέας από το φθινόπωρο στο θέατρο Ακροπόλ",
+      "description": "Το εμβληματικό έμμετρο θεατρικό έργο του 1897, που έγινε όπερα, μπαλέτο, ταινία, ακόμα και κόμιξ, αφηγείται τη ζωή και τον μεγάλο έρωτα του ονειροπαρμένου ξιφομάχου ποιητή με τη διάσημη μύτη. Σύμφωνα με την υπόθεση, στο Παρίσι του 1640, ο Συρανό είναι ένας γενναίος και έξυπνος ποιητής, που αγαπά κρυφά την όμορφη Ρωξάνη, αλλά ντρέπεται για τη μεγάλη μύτη του.",
       "start": "2026-11-11",
       "end": "2027-02-28",
       "endOpen": true,
@@ -28381,20 +28356,20 @@
       "reviews": [],
       "sourceProductionId": "10091228",
       "poster": {
-        "url": "https://www.more.com/getattachment/584f2a17-0941-47c1-b18e-76351c0a3808",
-        "sourceUrl": "https://www.more.com/theater/cyrano",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/50/502ccf16560cf2da5fa0d1a79cf2df94_Surano-akropol.9jpg.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/surano-10091228/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [],
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/surano-10091228/#UserRreviews",
       "audienceCheckedAt": "2026-10-26",
       "duration": "120 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/cyrano",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/surano-10091228/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -29289,7 +29264,7 @@
         "Γ. Κόραβος."
       ],
       "season": "2026–2027",
-      "description": "&laquo;Η Τελευταία Έξοδος &ndash; Ρίτα Χέιγουορθ&raquo;",
+      "description": "Η θεατρική μεταφορά του αριστουργήματος του Κινγκ, επιστρέφει για 2η χρονιά στο Θέατρο Άνεσις, μετά τη σαρωτική επιτυχία της. Σε σκηνοθεσία των Αδελφών Σταυρόπουλων ( απόφοιτοι του Τμήματος Σκηνοθεσίας της Σχολής του Εθνικού Θεάτρου), η παράσταση ζωντανεύει έναν σκληρό μικρόκοσμο εγκλεισμού.",
       "start": "2026-10-02",
       "end": "2027-02-28",
       "endOpen": true,
@@ -29346,10 +29321,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "135 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/teleftaiaexodos",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/teleutaia_eksodos_%e2%80%93_rita_xeigouorth-10087372/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -29624,11 +29599,10 @@
       "reviews": [],
       "sourceProductionId": "10091070",
       "poster": {
-        "url": "https://www.more.com/getattachment/5c2c6127-c123-45d8-a407-c612d074d89d",
-        "sourceUrl": "https://www.more.com/theater/teleutaio-debate-i-to-menou-tis-epanastasis",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/c6/c66aeee80c6ac24bf14f462bde07bc1e_unnamed%20-%202026-10-26T123319.361.jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/c6/c66aeee80c6ac24bf14f462bde07bc1e_unnamed%20-%202026-10-26T123319.361.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/to_teleutaio_debate_i_to_menou_tis_epanastasis-10091070/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [],
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/to_teleutaio_debate_i_to_menou_tis_epanastasis-10091070/#UserRreviews",
@@ -29765,11 +29739,10 @@
       "reviews": [],
       "sourceProductionId": "10091645",
       "poster": {
-        "url": "https://www.more.com/getattachment/0d042a9f-97ec-4d36-bade-19e748b0046e",
-        "sourceUrl": "https://www.more.com/theater/tender",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/41/41f2eb7959734e3f84dec15d0f6ae017.jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/41/41f2eb7959734e3f84dec15d0f6ae017.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/tender-10091645/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [],
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/tender-10091645/#UserRreviews",
@@ -29979,10 +29952,10 @@
       ],
       "sourceProductionId": "10087283",
       "poster": {
-        "url": "https://www.more.com/getattachment/8a835c09-d3ae-4084-91ec-b5ef2fd3092c",
-        "sourceUrl": "https://www.more.com/theater/tzonimple",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/21/2131be4b23b1485cac7b2b48174ffc05.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/tzoni_mple-10087283/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -30571,10 +30544,10 @@
       "reviews": [],
       "sourceProductionId": "11000061",
       "poster": {
-        "url": "https://www.more.com/getattachment/789b8218-af9e-4c62-8f74-a6b1444f13c9",
-        "sourceUrl": "https://www.more.com/theater/tis-giagias-sou",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/3c/3c09f3210db768a81abdf16fbd6d047f_Screenshot%202026-10-21%20124749.png?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/tis_giagias_sou-11000061/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [],
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/tis_giagias_sou-11000061/#UserRreviews",
@@ -30804,11 +30777,10 @@
       "reviews": [],
       "sourceProductionId": "11000060",
       "poster": {
-        "url": "https://www.more.com/getattachment/d289739d-941c-409e-be38-4c15964850f4",
-        "sourceUrl": "https://www.more.com/theater/tierra",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/1d/1da2d5e2548594011578003235a52929_TIERRA%C2%A9Patroklos_Skafidas%20(5).jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/1d/1da2d5e2548594011578003235a52929_TIERRA%C2%A9Patroklos_Skafidas%20(5).jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/tierra-11000060/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [],
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/tierra-11000060/#UserRreviews",
@@ -30934,10 +30906,10 @@
       "reviews": [],
       "sourceProductionId": "10091615",
       "poster": {
-        "url": "https://www.more.com/getattachment/c2e4a394-6bd7-4fbe-a631-52a84e6e1464",
-        "sourceUrl": "https://www.more.com/theater/o-tinderas",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/bb/bb13cbd15a574354badee364af519b64.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/o_tinderas!-10091615/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [],
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/o_tinderas!-10091615/#UserRreviews",
@@ -31114,11 +31086,10 @@
       "reviews": [],
       "sourceProductionId": "10089529",
       "poster": {
-        "url": "https://www.more.com/getattachment/c37a5014-6a9d-462c-8934-0911237d9f62",
-        "sourceUrl": "https://www.more.com/theater/toctoc",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/fc/fc9b5cb9ca9083f404b49c3726bd2ef0_unnamed%20-%202026-11-18T102436.247.jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/fc/fc9b5cb9ca9083f404b49c3726bd2ef0_unnamed%20-%202026-11-18T102436.247.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/toc_toc_agapi_re-10089529/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [],
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/toc_toc_agapi_re-10089529/#UserRreviews",
@@ -31316,11 +31287,10 @@
       "reviews": [],
       "sourceProductionId": "10091822",
       "poster": {
-        "url": "https://www.more.com/getattachment/42852e7d-798e-4b45-a9e0-05881f717bd2",
-        "sourceUrl": "https://www.more.com/theater/tsakouala-the-chuckwalla-lizard",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/1c/1cd20b09a5e25f78d77c5baf711ab583_05%20-%20(c)%20Myrto%20Apostolidou%20(1).jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/1c/1cd20b09a5e25f78d77c5baf711ab583_05%20-%20(c)%20Myrto%20Apostolidou%20(1).jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/tsakouala-10091822/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [],
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/tsakouala-10091822/#UserRreviews",
@@ -31563,7 +31533,7 @@
         "Γ. Στάνκογλου."
       ],
       "season": "2026–2027",
-      "description": "«ΦΑΙΑ ΝΕΥΡΩΣΗ» της\n Έρσης Νιαώτη\nΔραματουργία : Ρούλα Πατεράκη-Έρση Νιαώτη\nΣκηνοθεσία : Ρούλα Πατεράκη",
+      "description": "Η ηρωίδα έρχεται αντιμέτωπη με την εμμονή στην εικόνα του σώματος, την ανάγκη να αγαπηθεί και την αποξένωση που χαρακτηρίζει τη σύγχρονη ζωή. Ανάμεσα στη διαταραγμένη σχέση με το σώμα, την κοινωνική απόσυρση και την αναζήτηση νοήματος, προσπαθεί να βρει τη θέση της σε έναν κόσμο που απαιτεί διαρκή επιβεβαίωση.",
       "start": "2026-10-26",
       "end": "2027-01-26",
       "endOpen": false,
@@ -31606,10 +31576,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "90 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/faia-neurosi",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/faia_neurosi-10091909/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -32157,11 +32127,10 @@
       "reviews": [],
       "sourceProductionId": "10089242",
       "poster": {
-        "url": "https://www.more.com/getattachment/1537be5a-630e-47b6-bbba-baf2f020315e",
-        "sourceUrl": "https://www.more.com/theater/i-fokia",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/4c/4c6d721ba58542038ddf001a5efad69b.jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/4c/4c6d721ba58542038ddf001a5efad69b.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/i_fokia-10089242/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -32375,7 +32344,7 @@
         "Κ. Τσεβά."
       ],
       "season": "2026–2027",
-      "description": "Έργο αναπόλησης, όπου όλα υπακούουν στους ρυθμούς της μουσικής, που μαζί με τον χορό λειτουργούν σαν λυτρωτική διέξοδος από την ενοχή και την καταπίεση, πυροδοτώντας τη «συνειδητή υπονόμευση της τάξης», όπως σημειώνει ο ίδιος ο συγγραφέας",
+      "description": "Το έργο που καθιέρωσε τον Φριλ ως έναν από τους σημαντικότερους θεατρικούς συγγραφείς του 20ού αιώνα, ακολουθεί για δεύτερη χρονιά τη ζωή πέντε αδελφών που ζουν παγιδευμένες ανάμεσα στη φτώχεια, τις συμβάσεις και τις επιταγές ενός ακραία συντηρητικού κόσμου, στην αγροτική Ιρλανδία της δεκαετίας του ’30. Η κέλτικη μουσική με τον ξέφρενο ρυθμό της, διαπερνά τον κόσμο των ηρώων.",
       "start": "2026-10-31",
       "end": "2027-01-30",
       "endOpen": true,
@@ -32408,10 +32377,10 @@
       "reviews": [],
       "sourceProductionId": "10089163",
       "poster": {
-        "url": "https://www.more.com/getattachment/998f0e1b-6164-45ad-8436-098408527623",
-        "sourceUrl": "https://www.more.com/theater/xoreuontas-sti-lounasa",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/95/95ec3eb1daef60a0b87b8d8a40d16020_10.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/xoreuontas_sti_lounasa-10089163/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -32428,10 +32397,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "100 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/xoreuontas-sti-lounasa",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/xoreuontas_sti_lounasa-10089163/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -32545,10 +32514,10 @@
       "reviews": [],
       "sourceProductionId": "10089644",
       "poster": {
-        "url": "https://www.more.com/getattachment/f1be2655-3cd4-4ca9-a6a4-4604433d35b5",
-        "sourceUrl": "https://www.more.com/theater/o-xristos-ksanastauronetai-1",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/4b/4b58ab89438e49bf8127a14edb4e732f.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/o_xristos_ksanastauronetai-10089644/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -32657,7 +32626,7 @@
         "Μ. Σταυροπούλου."
       ],
       "season": "2026–2027",
-      "description": "ΧΡΟΝΟΣ ΑΠΟ ΔΕΥΤΕΡΟ ΧΕΡΙ Βασισμένο στο βιβλίο της Σβετλάνα Αλεξίεβιτς Second Hand Time Νόμπελ λογοτεχνίας 2015 Διασκευή-Σκηνοθεσία: Βίλια Χατζοπούλου Δημοτικό θέατρο Πειραιά, Φουαγιέ, Πρεμιέρα: Παρασκευή 9 Οκτωβρίου 2026",
+      "description": "Μέσα από αληθινές μαρτυρίες ανθρώπων που έζησαν στη Ρωσία κατά τη μετάβαση από τον 20ό στον 21ο αιώνα, η παράσταση καταγράφει τις προσωπικές συνέπειες των ιστορικών ανατροπών. Άντρες και γυναίκες διαφορετικών ηλικιών και πολιτικών πεποιθήσεων μιλούν για τη ζωή τους, τις απώλειες, τον φόβο, τις αλλαγές και την προσπάθεια να επιβιώσουν σε συνθήκες κινδύνου.",
       "start": "2026-10-09",
       "end": "2026-11-29",
       "endOpen": false,
@@ -32713,10 +32682,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "90 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/xronos-apo-deutero-xeri",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/xronos_apo_deutero_xeri-10091624/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -32887,11 +32856,10 @@
       "reviews": [],
       "sourceProductionId": "10091515",
       "poster": {
-        "url": "https://www.more.com/getattachment/a69ff6c5-4f0a-4b92-a3a8-9d80a912b6b7",
-        "sourceUrl": "https://www.more.com/theater/xoma",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/02/021c611f735b2ff43bea291c3a1b02b5_%CE%A7%CE%A9%CE%9C%CE%9102-bijoux-de-kant%C2%A9%20(1).jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/02/021c611f735b2ff43bea291c3a1b02b5_%CE%A7%CE%A9%CE%9C%CE%9102-bijoux-de-kant%C2%A9%20(1).jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/xoma-10091515/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [],
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/xoma-10091515/#UserRreviews",
@@ -33022,7 +32990,7 @@
         "Σ. Εφεντάκη."
       ],
       "season": "2026–2027",
-      "description": "«Ένας είναι ο τρόπος της αγάπης και το καρδιοχτύπι είναι το ίδιο παντού· όπου τρέμει αθρώπου καρδιά, ολωνώ μας η καρδιά τρέμει.» Ψυχάρης, «Το Ταξίδι μου», 1888",
+      "description": "Μέσα από το προσωπικό του ταξίδι με αφετηρία τη Γαλλία, σταθμούς την Κωνσταντινούπολη και τη Χίο, και προορισμό την Αθήνα, ο Ψυχάρης αφηγείται για δεύτερη χρονιά με πάθος όχι μόνο τη δική του πορεία αλλά και τον αγώνα για τη γλωσσική και εθνική ελευθερία. Ο λόγος, η κίνηση και η ζωντανή μουσική, συνδυάζονται αρμονικά, μεταφέροντας στη σκηνή τη δυναμική και γάργαρη αφήγηση του Ψυχάρη.",
       "start": "2026-10-19",
       "end": "2026-12-01",
       "endOpen": false,
@@ -33075,10 +33043,10 @@
       "audienceCheckedAt": "2026-10-26",
       "duration": "85 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/psycharis-to-taksidi-mou-2os-chronos",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/psuxaris_to_taksidi_mou-10087888/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -33759,11 +33727,10 @@
       "reviews": [],
       "sourceProductionId": "10087545",
       "poster": {
-        "url": "https://www.more.com/getattachment/945cf0bf-e220-42b4-b624-17a231957a31",
-        "sourceUrl": "https://www.more.com/theater/eliza-2os-xronos",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/33/33cba9e2e2a44af482cc17a33e9fa80a.jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/33/33cba9e2e2a44af482cc17a33e9fa80a.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/eliza-10087545/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [
         {
@@ -34696,11 +34663,10 @@
       "reviews": [],
       "sourceProductionId": "10088823",
       "poster": {
-        "url": "https://www.more.com/getattachment/48641007-0816-4bf6-9c20-27e72f5c373e",
-        "sourceUrl": "https://www.more.com/theater/o-lagos-kai-i-xelona-2",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/dd/dd3fe8b6d46642cea8b5095eb118e043.jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/dd/dd3fe8b6d46642cea8b5095eb118e043.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/o_lagos_kai_i_xelona___magic_edition-10088823/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "audienceRatings": [],
       "audienceSourceUrl": "https://www.athinorama.gr/theatre/performance/o_lagos_kai_i_xelona___magic_edition-10088823/#UserRreviews",
@@ -40149,7 +40115,7 @@
       "cast": [
         "Organization"
       ],
-      "description": "<p>O Mareux έρχεται στην Αθήνα για το πρώτο του show στη χώρα μας, την Τρίτη 3 Νοεμβρίου, στο Floyd Live Music Venue. Ο Αμερικανός, ιρανικής καταγωγής, Aryan Ashtiani ηγείται του νέου darkwave και synth-pop κύματος [&hellip;]</p>\\n",
+      "description": "Ο Αμερικανός, ιρανικής καταγωγής, Aryan Ashtiani ηγείται του νέου darkwave και synth-pop κύματος που αναζωπύρωσε το ενδιαφέρον μιας νέας γενιάς ακροατών, εισχωρώντας παράλληλα σε κοινά πολύ διαφορετικών μουσικών ειδών.",
       "season": "2026–2027",
       "start": "2026-11-03",
       "end": "2026-11-03",
@@ -40197,10 +40163,10 @@
       ],
       "reviews": [],
       "descriptionSource": {
-        "url": "https://www.floyd.gr/event/mareux/",
         "kind": "source-excerpt",
-        "authority": "official",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/mareux-11000013/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -41828,7 +41794,7 @@
       "cast": [
         "Organization"
       ],
-      "description": "<p>DA TI ΠΑΡΑΣΚΕΥΗ 30 ΟΚΤΩΒΡΙΟΥ 2026 FUZZ CLUB «Ο DA TI για πρώτη φορά live στην Ελλάδα!» Ο DA TI, ο ανερχόμενος pop καλλιτέχνης πίσω από το viral hit “Take [&hellip;]</p>\\n",
+      "description": "Ο ανερχόμενος pop καλλιτέχνης DA TI, που ξεχώρισε μέσα από το viral hit \"Take Me There\", έρχεται για πρώτη φορά στην Ελλάδα.",
       "season": "2026–2027",
       "start": "2026-10-30",
       "end": "2026-10-30",
@@ -41887,10 +41853,10 @@
       ],
       "reviews": [],
       "descriptionSource": {
-        "url": "https://www.fuzzclub.gr/event/da-ti/",
         "kind": "source-excerpt",
-        "authority": "official",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/da_ti-11000091/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -44413,7 +44379,7 @@
       "cast": [
         "Organization"
       ],
-      "description": "<p>ΕΙΣΙΤΗΡΙA   The Jazz Side of Mimis Plessas -  Georgios Tsolis Quartet Ερμηνεύουν η Εύη Σιαμαντά & ο Σπύρος Κλείσσας Συμμετέχει η Ελένη Πέτα Καλεσμένη...</p>\\n",
+      "description": "Ο πιανίστας και συνθέτης Γιώργος Τσώλης, με το κουαρτέτο του, συναντά τους Εύη Σιαμαντά, Σπύρο Κλείσσα και Ελένη Πέτα, ενώ στη σκηνή θα βρεθούν ως καλεσμένοι ο Βασίλης Λέκκας, ο Τάσης Χριστογιαννόπουλος και η Ανδριάνα Μπάμπαλη. Αγαπημένα τραγούδια του σπουδαίου συνθέτη, από το «Ένας ουρανός μ’ αστέρια» μέχρι το «Θα πιω απόψε το φεγγάρι», επιστρέφουν μέσα από νέες ενορχηστρώσεις που συνδέουν την ελληνική jazz παράδοση με το σήμερα.",
       "season": "2026–2027",
       "start": "2027-01-08",
       "end": "2027-01-11",
@@ -44473,10 +44439,10 @@
       ],
       "reviews": [],
       "descriptionSource": {
-        "url": "https://www.halfnote.gr/event/the-jazz-side-of-mimis-plessas-georgios-tsolis-quartet/2027-01-11/",
         "kind": "source-excerpt",
-        "authority": "official",
-        "checkedAt": "2026-12-22T14:12:07.742Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/the_jazz_side_of_mimis_plessas_-_georgios_tsolis_quartet-11000179/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -45011,7 +44977,7 @@
           "time": null
         }
       ],
-      "ticketUrl": "https://barakididotou.gr/events/",
+      "ticketUrl": "https://www.ticketservices.gr/event/mmb-sta-limania-tis-prosmonis/?lang=el",
       "sources": [
         {
           "name": "Μπαράκι της Διδότου · επίσημο ημερολόγιο",
@@ -45020,7 +44986,14 @@
           "lastCheckedAt": "2026-10-26T15:00:00Z"
         }
       ],
-      "reviews": []
+      "reviews": [],
+      "poster": {
+        "url": "https://stream.ticketservices.gr/www.ticketservices.gr/pictures/original/b_70231_or_Untitled-2.jpg",
+        "sourceUrl": "https://www.ticketservices.gr/event/mmb-sta-limania-tis-prosmonis/?lang=el",
+        "authority": "publisher",
+        "kind": "poster",
+        "checkedAt": "2026-12-23T11:58:41.290Z"
+      }
     },
     {
       "id": "baraki-papanikolaou-2026",
@@ -45783,7 +45756,7 @@
       "cast": [
         "Organization"
       ],
-      "description": "<p>Chelsea Wolfe | Σάββατο 19 /12 | Floyd Live Music Venue Special guest: A.A. Williams.",
+      "description": "Η καθηλωτική Αμερικανίδα τραγουδίστρια, συνθέτρια και μουσικός παραμένει μοναδική στη δημιουργία εμβυθιστικών κόσμων, εκεί όπου το σκοτάδι και η ομορφιά συνυπάρχουν αξεχώριστα.",
       "start": "2026-12-19",
       "end": "2026-12-19",
       "dates": [
@@ -45811,10 +45784,10 @@
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/chelsea-wolfe2026/",
       "season": "2026–2027",
       "descriptionSource": {
-        "url": "https://www.floyd.gr/event/chelsea-wolfe/",
         "kind": "source-excerpt",
-        "authority": "official",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/chelsea_wolfe-11000879/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "poster": {
         "url": "https://www.floyd.gr/wp-content/uploads/2026/06/news-1.jpg",
@@ -45993,7 +45966,7 @@
         "sourceUrl": "https://www.more.com/gr-el/standupcomedy/dylan-moran-looking-for-trouble-in-athens/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-21T12:26:29.776Z"
+        "checkedAt": "2026-12-23T11:58:41.290Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": true,
@@ -46049,7 +46022,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/soen/2027",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-21T12:26:29.776Z"
+        "checkedAt": "2026-12-23T11:58:41.290Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": true,
@@ -47217,7 +47190,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/planet-of-zeus-athens/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-20T10:32:04.708Z"
+        "checkedAt": "2026-12-23T11:58:41.290Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": true,
@@ -47781,7 +47754,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/eagle-eye-cherry-live-in-greece/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-20T10:32:04.708Z"
+        "checkedAt": "2026-12-23T11:58:41.290Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": true,
@@ -48615,7 +48588,7 @@
         "sourceUrl": "https://www.more.com/gr-el/music/dio-miden-dio-miden-floyd/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-20T10:32:04.708Z"
+        "checkedAt": "2026-12-23T11:58:41.290Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": true,
@@ -48973,7 +48946,7 @@
         "Β. Τρυφουλτσάνης",
         "Π. Τσιλίκα. Μετφρ.: Αντ. Γαλέος."
       ],
-      "description": "DOGVILLE, Λαρς φον Τρίερ, ταινια, Άρη Μπινιάρη",
+      "description": "Ο Άρης Μπινιάρης αντλεί έμπνευση από την ταινία «Dogville» του Λαρς φον Τρίερ και μεταφέρει στη σκηνή τον κλειστό κόσμο μιας κοινότητας που λειτουργεί με κανόνες φόβου και επίπλαστης ηθικής. Σε ένα περιβάλλον όπου η βία αρχικά υποβόσκει και σταδιακά νομιμοποιείται, οι σχέσεις εξουσίας και ελέγχου γίνονται όλο και πιο ασφυκτικές.",
       "start": "2026-11-25",
       "end": "2027-02-14",
       "dates": [
@@ -49231,16 +49204,16 @@
       "season": "2026–2027",
       "duration": "100 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/gr-el/theater/dogville-se-skinothesia-ari-mpiniari/",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/dogville-11000448/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "poster": {
-        "url": "https://www.more.com/gr-el/theater/dogville-se-skinothesia-ari-mpiniari/www.more.com/getattachment/4fde1a0d-adfd-4d37-9cd6-8e46b64b9e57/DOGVILLE-%CF%83%CE%B5-%CF%83%CE%BA%CE%B7%CE%BD%CE%BF%CE%B8%CE%B5%CF%83%CE%B9%CE%B1-%CE%91%CF%81%CE%B7-%CE%9C%CF%80%CE%B9%CE%BD%CE%B9%CE%B1%CF%81%CE%B79fd7fd81-365a-4.png",
-        "sourceUrl": "https://www.more.com/gr-el/theater/dogville-se-skinothesia-ari-mpiniari/",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/8a/8a9c964ace6b6b5a826b3ac0a40196bd_unnamed%20-%202026-11-27T141509.958.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/dogville-11000448/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "endOpen": true,
       "verificationAttempt": {
@@ -49830,11 +49803,10 @@
         "checkedAt": "2026-12-23T10:51:24.610Z"
       },
       "poster": {
-        "url": "https://www.more.com/getattachment/669a669d-19bd-4fb8-9a3b-80a920a4871c",
-        "sourceUrl": "https://www.more.com/theater/o-poupoulenios-tou-martin-makntona",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/8b/8bc2e54fd5cf9b383ab71720f6c12187_pillowman_01201.jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/8b/8bc2e54fd5cf9b383ab71720f6c12187_pillowman_01201.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/o_poupoulenios-11000497/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "endOpen": false,
       "verificationAttempt": {
@@ -49857,7 +49829,7 @@
         "Σπ.Σιδέρης",
         "Αλ.-Κ. Μιχαηλίδης."
       ],
-      "description": "Μια παράσταση Θεάτρου Forum με στόχο την πρόληψη και διαχείριση της έμφυλης βίας. Για έφηβους και νέους",
+      "description": "Η Χαρά, μαθήτρια της Β΄ Γυμνασίου, βιώνει έμφυλη βία από τον Άρη, το αγόρι που ερωτεύτηκε. Όταν η επίθεση καταγράφεται με κινητό και δημοσιοποιείται, έρχεται αντιμέτωπη με τον φόβο, την ντροπή και την κοινωνική έκθεση, χωρίς να βρίσκει ουσιαστική υποστήριξη.",
       "start": "2026-11-29",
       "end": "2026-12-06",
       "dates": [
@@ -49886,10 +49858,10 @@
       "season": "2026–2027",
       "duration": "120 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/support-hara-apo-ton-mikro-borra-stin-athina-1",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/support_hara-11000498/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "poster": {
         "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/c4/c4cc3587bfec30e0f3a6639c3544bcff_Screenshot%202026-11-13%20111035.png?quality=81&404=default&v=4",
@@ -49950,10 +49922,10 @@
         "checkedAt": "2026-12-23T10:51:24.610Z"
       },
       "poster": {
-        "url": "https://www.more.com/getattachment/a49b39ad-4877-4aec-8f6b-7d7c28df9134",
-        "sourceUrl": "https://www.more.com/theater/aimilia",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/c1/c149d200ed1640e5b1038dc8a5824d84.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/ai_milia-10089923/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "endOpen": false,
       "verificationAttempt": {
@@ -50209,11 +50181,10 @@
         "checkedAt": "2026-12-23T10:51:24.610Z"
       },
       "poster": {
-        "url": "https://www.more.com/getattachment/96d8b350-a341-4d15-940d-01aab50e742a",
-        "sourceUrl": "https://www.more.com/theater/oi-istories-tou-xorxe",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/4b/4bfd24e22b7b873336ee2baf4338b232_%CE%9F%CE%B9%20%CE%B9%CF%83%CF%84%CE%BF%CF%81%CE%AF%CE%B5%CF%82%20%CF%84%CE%BF%CF%85%20%CE%A7%CF%8C%CF%81%CF%87%CE%B5%20(1).jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/4b/4bfd24e22b7b873336ee2baf4338b232_%CE%9F%CE%B9%20%CE%B9%CF%83%CF%84%CE%BF%CF%81%CE%AF%CE%B5%CF%82%20%CF%84%CE%BF%CF%85%20%CE%A7%CF%8C%CF%81%CF%87%CE%B5%20(1).jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/istories_tou_xorxe-11000565/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "endOpen": false,
       "verificationAttempt": {
@@ -51459,7 +51430,7 @@
         "Π. Δουρουκλάκη",
         "Έλλ. Στεργίου."
       ],
-      "description": "Μονή Ορθοκωστάς - Με αφορμή την Ορθοκωστά του Θανάση Βαλτινού σε σύλληψη και σκηνοθεσία Κωνσταντίνου Πλεμμένου στο ΝØ52 καθε Τετάρτη και Πέμπτη απο 18 Νοεμβρίου για λίγες παραστάσεις",
+      "description": "Στην ορεινή Αρκαδία, την περίοδο 1943-1944, η γερμανική Κατοχή συνυπάρχει με έναν εσωτερικό πόλεμο που διαλύει οικογένειες και τοπικές κοινωνίες. Η Μονή Ορθοκωστάς γίνεται τόπος κράτησης ανθρώπων που θεωρούνται εχθροί του ΕΛΑΣ, αφήνοντας πίσω της τραυματικές μνήμες.",
       "start": "2026-11-18",
       "end": "2027-01-22",
       "dates": [
@@ -51513,10 +51484,10 @@
       "season": "2026–2027",
       "duration": "60 λεπτά",
       "descriptionSource": {
-        "url": "https://www.more.com/theater/moni-orthokostas",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/theatre/performance/moni_orthokostas-11000576/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "poster": {
         "url": "https://www.more.com/getattachment/bf16db43-d5d5-40cf-9f5d-946704abeaab",
@@ -51603,10 +51574,10 @@
         "checkedAt": "2026-12-23T10:51:24.610Z"
       },
       "poster": {
-        "url": "https://www.more.com/getattachment/a26bef46-a719-4229-9785-4cb150a083c8",
-        "sourceUrl": "https://www.more.com/theater/xromatistes-istories",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/e4/e446f31fadf1d829251f918f6706c8b6_unnamed%20-%202026-11-18T151525.085.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/xromatistes_istories-11000591/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "endOpen": false,
       "verificationAttempt": {
@@ -51670,9 +51641,10 @@
       },
       "poster": {
         "url": "https://www.more.com/getattachment/4d5c2101-1153-4aac-8e53-a148cd3ec8bf",
-        "sourceUrl": "https://www.more.com/gr-el/tickets/music/villagers-of-ioannina-city/",
+        "sourceUrl": "https://www.more.com/gr-el/music/villagers-of-ioannina-city/",
         "authority": "ticket",
-        "kind": "poster"
+        "kind": "poster",
+        "checkedAt": "2026-12-23T11:58:41.290Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": true,
@@ -51913,10 +51885,10 @@
         "checkedAt": "2026-12-23T10:51:24.610Z"
       },
       "poster": {
-        "url": "https://www.more.com/getattachment/49374e46-d996-4ba3-88aa-5d7dda3ee29b",
-        "sourceUrl": "https://www.more.com/theater/ta-xristougenna-tou-skroutz-2",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/77/77b129bba2ca749f0d2b388f6743a476_still%208.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/ta_xristougenna_tou_skroutz-10058573/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "endOpen": true,
       "verificationAttempt": {
@@ -52029,11 +52001,10 @@
         "checkedAt": "2026-12-23T10:51:24.610Z"
       },
       "poster": {
-        "url": "https://www.more.com/getattachment/66fb0fdb-9e41-4a4a-bbf4-723da2e3cbbf",
-        "sourceUrl": "https://www.more.com/theater/ta-imerologia-tou-frenterik-sopen",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/d5/d5a32d05be8c9e5cd65c73b1d8dbe824_anavei_keria_andreas.jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/d5/d5a32d05be8c9e5cd65c73b1d8dbe824_anavei_keria_andreas.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/ta_imerologia_tou_frenterik_sopen-10090355/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "endOpen": false,
       "verificationAttempt": {
@@ -53179,7 +53150,7 @@
       "cast": [
         "Organization"
       ],
-      "description": "Οι Stratovarius, ένα από τα σημαντικότερα και πιο επιδραστικά συγκροτήματα στην ιστορία του ευρωπαϊκού power metal, επιστρέφουν στην Αθήνα για την 30ή επέτειο του",
+      "description": "<p>Stratovarius \"Visions\" 30th Anniv. in Athens Οι Stratovarius, ένα από τα σημαντικότερα και πιο επιδραστικά συγκροτήματα στην ιστορία του ευρωπαϊκού power metal, επιστρέφουν στην Αθήνα για μία πραγματικά ξεχωριστή βραδιά.",
       "start": "2027-06-09",
       "end": "2027-06-09",
       "dates": [
@@ -53207,10 +53178,10 @@
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/stratovarius-visions-30th-anniv-in-athens/",
       "season": "2026–2027",
       "descriptionSource": {
-        "url": "https://www.more.com/gr-el/tickets/music/stratovarius-visions-30th-anniv-in-athens/",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "official",
+        "url": "https://www.floyd.gr/event/stratovarius/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "poster": {
         "url": "https://www.more.com/getattachment/8151532f-cf8a-423d-8d6a-5099a00d9b07",
@@ -53649,11 +53620,10 @@
         "checkedAt": "2026-12-23T10:51:24.610Z"
       },
       "poster": {
-        "url": "https://www.more.com/getattachment/feba4c07-48fc-4531-800b-51bf99e0ad8b",
-        "sourceUrl": "https://www.more.com/theater/genica-o-pidakas-to-aimatos-mou",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/e5/e571028b3c7253f0562363b2303f67ee_GENICA%20-%20photo%20credits%20Vasilis%20Skentzos%20(1).jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/e5/e571028b3c7253f0562363b2303f67ee_GENICA%20-%20photo%20credits%20Vasilis%20Skentzos%20(1).jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/genica_o_pidakas_tou_aimatos_mou-10087496/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "endOpen": false,
       "verificationAttempt": {
@@ -53789,10 +53759,10 @@
         "checkedAt": "2026-12-23T10:51:24.610Z"
       },
       "poster": {
-        "url": "https://www.more.com/getattachment/22959540-cf4e-4628-9d02-1b51715e0a40",
-        "sourceUrl": "https://www.more.com/theater/kokkalo-simeio-theatre",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/40/404e4e2658c940709def5f94d0563a6d.jpg?width=741&quality=80",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/kokkalo-10073521/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "endOpen": false,
       "verificationAttempt": {
@@ -54983,10 +54953,10 @@
         "checkedAt": "2026-12-23T10:51:24.610Z"
       },
       "poster": {
-        "url": "https://www.more.com/getattachment/3ee9a4b9-f9ca-4fec-8021-f7a557df700e",
-        "sourceUrl": "https://www.more.com/theater/o-pareisaktos",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/b2/b2863de984be49738b19b6ea9565a663.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/o_pareisaktos-10090144/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "endOpen": false,
       "verificationAttempt": {
@@ -55158,11 +55128,10 @@
         "checkedAt": "2026-12-23T10:51:24.610Z"
       },
       "poster": {
-        "url": "https://www.more.com/getattachment/e03227b8-3d22-4803-abfc-963c46501780",
-        "sourceUrl": "https://www.more.com/theater/staxtopouta-the-musical",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/6b/6bf990f573b6ee5575ff83a9ee311fc1_Screenshot%202026-12-02%20111632.png?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/6b/6bf990f573b6ee5575ff83a9ee311fc1_Screenshot%202026-12-02%20111632.png?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/staxtopouta_the_musical-11000836/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "endOpen": false,
       "verificationAttempt": {
@@ -55214,11 +55183,10 @@
         "checkedAt": "2026-12-23T10:51:24.610Z"
       },
       "poster": {
-        "url": "https://www.more.com/getattachment/e048da4e-c9a6-431a-9a3b-d7891445afe8",
-        "sourceUrl": "https://www.more.com/theater/xoris-parathyra",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/bd/bda5a50c3942fd6cd7061f425e893e65_%CE%A7%CE%A9%CE%A1%CE%99%CE%A3%20%CE%A0%CE%91%CE%A1%CE%91%CE%98%CE%A5%CE%A1%CE%91%20_%CE%95%CE%9B%CE%99%CE%9D%CE%91%20%CE%93%CE%99%CE%9F%CE%A5%CE%9D%CE%91%CE%9D%CE%9B%CE%97%20(2).jpg?quality=81&404=default&v=4"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/bd/bda5a50c3942fd6cd7061f425e893e65_%CE%A7%CE%A9%CE%A1%CE%99%CE%A3%20%CE%A0%CE%91%CE%A1%CE%91%CE%98%CE%A5%CE%A1%CE%91%20_%CE%95%CE%9B%CE%99%CE%9D%CE%91%20%CE%93%CE%99%CE%9F%CE%A5%CE%9D%CE%91%CE%9D%CE%9B%CE%97%20(2).jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/xoris_parathura-11000837/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -55447,10 +55415,10 @@
         "checkedAt": "2026-12-23T10:51:24.610Z"
       },
       "poster": {
-        "url": "https://www.more.com/getattachment/75ff1cb2-2c5d-4186-ae0d-4ee36d8bc6db",
-        "sourceUrl": "https://www.more.com/theater/i-poli-pou-ediokse-ton-polemo-apo-tin-paramythoxora",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/07/07ddcd32ee0f45dfb2545fe7258f5680.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/i_poli_pou_ediokse_ton_polemo-10064238/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "endOpen": false,
       "verificationAttempt": {
@@ -55497,11 +55465,10 @@
         "checkedAt": "2026-12-23T10:51:24.610Z"
       },
       "poster": {
-        "url": "https://www.more.com/getattachment/fa010952-8a6d-414b-8428-b22f3161ac35",
-        "sourceUrl": "https://www.more.com/theater/tik-kai-tela-to-xioni-paramythoxora",
-        "kind": "poster",
-        "authority": "ticket",
-        "fallbackUrl": "https://www.athinorama.gr/Content/ImagesDatabase/a0/a006f495375c46e9ae2ed0b82eeff374.jpg?width=741&quality=80"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/a0/a006f495375c46e9ae2ed0b82eeff374.jpg?width=741&quality=80",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/tik_kai_tela_to_xristougenniatiko_dentro_kai_to_xioni-10073246/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "endOpen": false,
       "verificationAttempt": {
@@ -55708,7 +55675,7 @@
           "lastCheckedAt": "2026-12-23T10:51:24.610Z"
         }
       ],
-      "description": "ANDRONIKOS QUARTET\nSHORT STORIES\nΔΕΥΤΕΡΑ 7 ΔΕΚΕΜΒΡΙΟΥ 2026\nHalf Note Jazz Club",
+      "description": "Μαζί με το κουαρτέτο του, μεταφέρει στην Αθήνα μικρές μουσικές ιστορίες που συνδέουν τη σύγχρονη jazz με το blues, το rock και την κλασική μουσική.",
       "dates": [
         {
           "date": "2026-12-07",
@@ -55727,10 +55694,10 @@
         "kind": "production-photo"
       },
       "descriptionSource": {
-        "url": "https://www.more.com/gr-el/tickets/music/andronikos-quartet-short-stories/",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/andronikos_quartet_short_stories-11000670/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -56020,7 +55987,7 @@
           "lastCheckedAt": "2026-12-23T10:51:24.610Z"
         }
       ],
-      "description": "Jeepers Creepers Live\nΠΕΜΠΤΗ 17 ΔΕΚΕΜΒΡΙΟΥ\nHALF NOTE JAZZ CLUB",
+      "description": "Παρουσιάζουν μεγάλες επιτυχίες της εποχής του swing σε δικές τους ενορχηστρώσεις αλλά και πρωτότυπες συνθέσεις. Mαζί τους ο Andrew Stephens στην τρομπέτα από τη Νέα Υόρκη.",
       "dates": [
         {
           "date": "2026-12-17",
@@ -56039,10 +56006,10 @@
         "kind": "production-photo"
       },
       "descriptionSource": {
-        "url": "https://www.more.com/gr-el/tickets/music/jeepers-creepers-live/",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/jeepers_creepers-10084484/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -56483,7 +56450,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-21T12:26:29.776Z"
+        "checkedAt": "2026-12-23T11:58:41.290Z"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/opera-chaotique-the-comeback/",
@@ -56770,7 +56737,7 @@
           "lastCheckedAt": "2026-12-23T10:51:24.610Z"
         }
       ],
-      "description": "Οι Old Man’s Child για πρώτη φορά στην Αθήνα!",
+      "description": "Ένα από τα πιο επιδραστικά ονόματα του νορβηγικού black metal με επικεφαλής τον Galder, παρουσιάζουν για πρώτη φορά live στην Αθήνα τη σκοτεινή, συμφωνική και ατμοσφαιρική πλευρά της δισκογραφίας τους.",
       "dates": [
         {
           "date": "2026-12-18",
@@ -56789,10 +56756,10 @@
         "kind": "production-photo"
       },
       "descriptionSource": {
-        "url": "https://www.more.com/gr-el/tickets/music/omc-live-in-athens/",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/old_mans_child-11000882/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": false,
@@ -57305,7 +57272,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-19T10:25:15.394Z"
+        "checkedAt": "2026-12-23T11:58:41.290Z"
       },
       "descriptionSource": {
         "url": "https://gagarin205.gr/event/blakaut-simeio-miden-etos-deka/",
@@ -57815,7 +57782,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-21T12:26:29.776Z"
+        "checkedAt": "2026-12-23T11:58:41.290Z"
       },
       "descriptionSource": {
         "url": "https://gagarin205.gr/event/igorrr/",
@@ -57942,7 +57909,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-05T13:49:48.363Z"
+        "checkedAt": "2026-12-23T11:58:41.290Z"
       },
       "descriptionSource": {
         "url": "https://gagarin205.gr/event/florence-road/",
@@ -58778,10 +58745,10 @@
       "scheduleKnown": true,
       "season": "2027",
       "poster": {
-        "url": "https://www.more.com/gr-el/music/innerwish/www.more.com/getattachment/7afeffcf-ea88-468c-aa10-46bf0228928a/INNERWISH-88609e1f-769f-48c2-89e2-f753e10c7fff.png",
-        "sourceUrl": "https://www.more.com/gr-el/music/innerwish/",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.fuzzclub.gr/wp-content/uploads/2026/07/IW_1920x1011_FB_EventCover.jpg",
+        "sourceUrl": "https://www.fuzzclub.gr/event/innerwish/",
+        "authority": "official",
+        "kind": "production-photo"
       },
       "descriptionSource": {
         "url": "https://www.fuzzclub.gr/event/innerwish/",
@@ -59374,7 +59341,7 @@
           "lastCheckedAt": "2026-12-23T10:51:24.610Z"
         }
       ],
-      "description": "PAPAZÓ «ΧΩΡΙΣ ΦΤΕΡΑ» \nΣΤΑΥΡΟΣ ΤΟΥ ΝΟΤΟΥ PLUS",
+      "description": "Ένα νέο μουσικό project που κινείται ανάμεσα στην pop, το έντεχνο, το rock, την παράδοση και το rap. Μαζί με τις προσωπικές του επιτυχίες, παρουσιάζει νέες διασκευές και ακυκλοφόρητο υλικό, έχοντας στο πλευρό του την τραγουδίστρια Άρτεμις Κυριακοπούλου.",
       "dates": [
         {
           "date": "2026-12-07",
@@ -59394,10 +59361,10 @@
       },
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/papazo-xoris-ftera-stauros-tou-notou-plus-2/",
       "descriptionSource": {
-        "url": "https://www.more.com/gr-el/tickets/music/papazo-xoris-ftera-stauros-tou-notou-plus-2/",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/papazo_xoris_ftera-11000169/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -59509,7 +59476,7 @@
           "lastCheckedAt": "2026-12-23T10:51:24.610Z"
         }
       ],
-      "description": "ΜΠΑΜΠΗΣ ΤΖΑΝΙΔΑΚΗΣ \n ΣΤΑΥΡΟΣ ΤΟΥ ΝΟΤΟΥ PLUS",
+      "description": "Μια μουσική συνάντηση που γεφυρώνει την ελληνική μουσική παράδοση με τον ηλεκτρικό ήχο και τη σύγχρονη τραγουδοποιία.",
       "dates": [
         {
           "date": "2026-12-13",
@@ -59529,10 +59496,10 @@
       },
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/mpampis-tzanidakis-stauros-tou-notou-plus/",
       "descriptionSource": {
-        "url": "https://www.more.com/gr-el/tickets/music/mpampis-tzanidakis-stauros-tou-notou-plus/",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/mpampis_tzanidakis-11000787/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -59728,7 +59695,7 @@
       "genre": "Live μουσική",
       "area": "Βικτώρια",
       "address": "Ηπείρου 48 & Αχαρνών, Βικτώρια",
-      "description": "ΠΑΡΑΣΚΕΥΗ 4 & ΣΑΒΒΑΤΟ 5 ΔΕΚΕΜΒΡΙΟΥ 2026\nΗ ΓΙΟΡΤΗ ΓΙΑ ΤΟΝ ΠΑΥΛΟ ΣΙΔΗΡΟΠΟΥΛΟ",
+      "description": "Αφιέρωμα στον Παύλο Σιδηρόπουλο, με τη συμμετοχή καλλιτεχνών, φίλων και συνοδοιπόρων του που τιμούν τη μνήμη του. Φέτος η εκδήλωση επεκτείνεται σε διήμερο, μετά από σειρά εξαντλημένων παραστάσεων τα προηγούμενα χρόνια.",
       "cast": [],
       "reviews": [],
       "sources": [
@@ -59769,10 +59736,10 @@
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/i-giorti-gia-ton-paulo-sidiropoulo-live-2026/",
       "scheduleKnown": true,
       "descriptionSource": {
-        "url": "https://www.more.com/gr-el/tickets/music/i-giorti-gia-ton-paulo-sidiropoulo-live-2026/",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/i_giorti_gia_ton_paulo_sidiropoulo-11000675/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -60246,7 +60213,7 @@
       "genre": "Live μουσική",
       "area": "Γκάζι",
       "address": "Βουτάδων 32-34, Γκάζι",
-      "description": "Δύο από τα σημαντικότερα και πιο επιδραστικά σχήματα της αθηναϊκής ορχηστρικής σκηνής, οι Los Tre και οι MOb, την Παρασκευή 4 Δεκεμβρίου στο Gazarte Ground Stage, για μια ξεχωριστή συναυλιακή βραδιά γεμάτη ψυχεδέλεια, groove και αυτοσχεδιασμό",
+      "description": "Δύο από τα σημαντικότερα και πιο επιδραστικά σχήματα της αθηναϊκής ορχηστρικής σκηνής συναντιούνται για μια ξεχωριστή συναυλιακή βραδιά.",
       "cast": [],
       "reviews": [],
       "sources": [
@@ -60282,10 +60249,10 @@
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/los-tre-mob-live-in-athens/",
       "scheduleKnown": true,
       "descriptionSource": {
-        "url": "https://www.more.com/gr-el/tickets/music/los-tre-mob-live-in-athens/",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/los_tre_-_mob-11000664/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -60486,7 +60453,7 @@
       "genre": "Live μουσική",
       "area": "κέντρο",
       "address": "Πατησίων & Κοδριγκτώνος 17, κέντρο",
-      "description": "Σουρλουλού - παρουσίαση δίσκου 'Special' στο ΙΛΙΟΝ plus στις 4 Δεκέμβρη!",
+      "description": "Συνθέσεις, διασκευές, σύγχρονες εκτελέσεις παραδοσιακών τραγουδιών και παραδοσιακές εκτελέσεις σύγχρονων κομματιών.",
       "cast": [],
       "reviews": [],
       "sources": [
@@ -60522,10 +60489,10 @@
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/sourloulou-parousiasi-diskou-special/",
       "scheduleKnown": true,
       "descriptionSource": {
-        "url": "https://www.more.com/gr-el/tickets/music/sourloulou-parousiasi-diskou-special/",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/sourloulou_-_parousiasi_diskou_special-11000615/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -61032,7 +60999,7 @@
       "genre": "Live μουσική",
       "area": "Ψυρρή",
       "address": "Ωγύγου 15 & Λεπενιώτου, Ψυρρή",
-      "description": "ECHOBERYL (FR)\nFirst Time in Greece\nDeath Disco",
+      "description": "Οι γαλλικοί Echoberyl, με έδρα το Παρίσι, παρουσιάζουν για πρώτη φορά στην Ελλάδα τη σκοτεινή synthpop και darkwave τους, με αναλογικά synthesizers και τα φωνητικά της Cécile G. Τη βραδιά ανοίγουν οι Midnight Poetry, με μελαγχολική synthwave και post-punk.",
       "cast": [],
       "reviews": [],
       "sources": [
@@ -61074,10 +61041,10 @@
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/echoberyl/",
       "scheduleKnown": true,
       "descriptionSource": {
-        "url": "https://www.more.com/gr-el/tickets/music/echoberyl/",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/echoberyl-11000472/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -61597,7 +61564,7 @@
       "genre": "Live μουσική",
       "area": "Πειραιώς 105",
       "address": "Πειραιώς 105",
-      "description": "Οι Tyketto ζωντανά στην Αθήνα\nΣάββατο 5 Δεκεμβρίου 2026 | Piraeus Academy",
+      "description": "Ένα από τα πιο αγαπημένα και επιδραστικά συγκροτήματα του melodic hard rock των ’90s, θα εμφανιστούν στην Αθήνα.",
       "cast": [],
       "reviews": [],
       "sources": [
@@ -61633,10 +61600,10 @@
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/tyketto/",
       "scheduleKnown": true,
       "descriptionSource": {
-        "url": "https://www.more.com/gr-el/tickets/music/tyketto/",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/tyketto-11000663/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -61778,7 +61745,7 @@
       "genre": "Live μουσική",
       "area": "Μαρούσι",
       "address": "Ελ. Βενιζέλου 17 & Βασ. Κωνσταντίνου, Μαρούσι",
-      "description": "Παναγιώτης Τερζάκης - «Μικροί Ανεκπλήρωτοι Έρωτες», Χώρος Τέχνης Ιδιόμελο, Αλέξανδρος Μανάτος",
+      "description": "Η βαθιά, δυναμική φωνή του Παναγιώτη Τερζάκη με τη συνοδεία του Αλέξανδρου Μανάτου στο πιάνο, μας αφηγείται μέσα από τραγούδια και κείμενα, μικρές μοναδικές ιστορίες ανεκπλήρωτων ερώτων.",
       "cast": [],
       "reviews": [],
       "sources": [
@@ -61819,10 +61786,10 @@
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/mikroi-anekplirotoi-erotes-1/",
       "scheduleKnown": true,
       "descriptionSource": {
-        "url": "https://www.more.com/gr-el/tickets/music/mikroi-anekplirotoi-erotes-1/",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/mikroi_anekplirotoi_erotes-11000627/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -62291,7 +62258,7 @@
       "genre": "Live μουσική",
       "area": "Βικτώρια",
       "address": "Ηπείρου 48 & Αχαρνών, Βικτώρια",
-      "description": "COMBICHRIST LIVE IN ATHENS! WEDNESDAY DECEMBER 09 2026\nKYTTARO LIVE CLUB",
+      "description": "To industrial / Electro group του Andy LaPlegua επιστρέφει μετά απο σχεδόν 10 χρόνια στην Ελλάδα για μία και μοναδική εμφάνιση.",
       "cast": [],
       "reviews": [],
       "sources": [
@@ -62327,10 +62294,10 @@
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/combichrist/",
       "scheduleKnown": true,
       "descriptionSource": {
-        "url": "https://www.more.com/gr-el/tickets/music/combichrist/",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/combichrist-11000666/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -62450,7 +62417,7 @@
       "genre": "Live μουσική",
       "area": "Νέος Κόσμος",
       "address": "Φραντζή & Θαρύπου 37, Νέος Κόσμος",
-      "description": "ΠΑΝΤΕΛΗΣ ΚΑΛΑΜΑΚΗΣ · ΚΑΤΕΡΙΝΑ ΜΑΚΑΒΟΥ\n«Ό,τι μας φέρνει κοντά»\nΣταυρός του Νότου | Τετάρτη 9 Δεκεμβρίου 2026",
+      "description": "Μια μουσική παράσταση «Ό,τι μας φέρνει κοντά», ένα ταξίδι γεμάτο εναλλαγές, ανατροπές, συγκίνηση και έντονες ερμηνευτικές στιγμές.",
       "cast": [],
       "reviews": [],
       "sources": [
@@ -62486,10 +62453,10 @@
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/pantelis-kalamakis-katerina-makabou/",
       "scheduleKnown": true,
       "descriptionSource": {
-        "url": "https://www.more.com/gr-el/tickets/music/pantelis-kalamakis-katerina-makabou/",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/pantelis_kalamakis_-_katerina_makabou-11000629/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -62657,7 +62624,7 @@
       "genre": "Live μουσική",
       "area": "στο σιδηροδρομικό σταθμό Ρουφ",
       "address": "Κωνσταντινουπόλεως (μεταξύ Ιεράς Οδού & γέφυρας Χαμοστέρνας), στο σιδηροδρομικό σταθμό Ρουφ",
-      "description": "Orient express, Μουσικό βαγόνι, σάββατο, μουσική παράσταση, τρένο στο ρουφ, αμαξοστοιχία-θέατρο, Franky meets Ella, Paris-Istanbul, glitter grotesque, Christmas jazz, Χριστούγεννα",
+      "description": "Στη vintage θαλπωρή του Μουσικού Βαγονιού Orient Express, η μπάντα προσκαλεί το κοινό σ’ ένα ανανεωμένο γιορτινό live, διασκευάζοντας χριστουγεννιάτικες μελωδίες και standards.",
       "cast": [],
       "reviews": [],
       "sources": [
@@ -62718,10 +62685,10 @@
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/christmas-jazz-me-tous-glitter-grotesque/",
       "scheduleKnown": true,
       "descriptionSource": {
-        "url": "https://www.more.com/gr-el/tickets/music/christmas-jazz-me-tous-glitter-grotesque/",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/christmas_jazz_me_tous_glitter_grotesque-10088558/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -62786,7 +62753,7 @@
       "genre": "Live μουσική",
       "area": "Βικτώρια",
       "address": "Ηπείρου 48 & Αχαρνών, Βικτώρια",
-      "description": "Οι ΘΡΑΞ ΠΑΝΚC ζωντανά στο Κύτταρο για ένα ακόμα αυθεντικό πανκοπανηγυροψυχεδελικό γλέντι!",
+      "description": "Με εργαλεία τους γκάιντες, λύρες, νταούλια, πετάλια, με αστείρευτη ενέργεια αλλά και χιούμορ, βγάζουν μέσα από τα θρακιώτικα τραγούδια τη δύναμη και την ενέργεια του punk.",
       "cast": [],
       "reviews": [],
       "sources": [
@@ -62822,10 +62789,10 @@
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/thraks-pankc-sto-kyttaro/",
       "scheduleKnown": true,
       "descriptionSource": {
-        "url": "https://www.more.com/gr-el/tickets/music/thraks-pankc-sto-kyttaro/",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/thraks_pankc-10084047/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -63592,7 +63559,7 @@
       "genre": "Live μουσική",
       "area": "Ιλίσια",
       "address": "Χατζηγιάννη Μέξη 6, Ιλίσια",
-      "description": "ΒΑΣΙΛΗΣ ΚΑΖΟΥΛΛΗΣ,ROHAS ATHENS LIVE STAGE,ROHAS ,CENTER,ATHENS,DEUXCANSE,DECEMBER,NIGHT,LIVE",
+      "description": "Ο χαρισματικός τραγουδοποιός θα μας ταξιδέψει μέσα από τον χαρακτηριστικό προσωπικό του ήχο και τα τραγούδια του σε όσα αγάπησε μα αγαπήσαμε και εμείς.",
       "cast": [],
       "reviews": [],
       "sources": [
@@ -63628,10 +63595,10 @@
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/basilis-kazoullis/",
       "scheduleKnown": true,
       "descriptionSource": {
-        "url": "https://www.more.com/gr-el/tickets/music/basilis-kazoullis/",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/basilis_kazoullis-11000791/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -63647,7 +63614,7 @@
       "genre": "Live μουσική",
       "area": "Πειραιώς 105",
       "address": "Πειραιώς 105",
-      "description": "Blame Canada “Ghost of Dopamine” - live at Piraeus Club Academy",
+      "description": "Eπιστρέφουν δέκα χρόνια μετά το «City We Love to Hate» με τον δίσκο «Ghost of Dopamine», ένα indie rock άλμπουμ με smooth κιθάρες και γλυκόπικρες αφηγήσεις για την αγάπη, την απώλεια και την αναζήτηση ευφορίας.",
       "cast": [],
       "reviews": [],
       "sources": [
@@ -63683,10 +63650,10 @@
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/blame-canada/",
       "scheduleKnown": true,
       "descriptionSource": {
-        "url": "https://www.more.com/gr-el/tickets/music/blame-canada/",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/blame_canada_ghost_of_dopamine-11000796/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -64937,7 +64904,7 @@
       "genre": "Live μουσική",
       "area": "Εξάρχεια",
       "address": "Σολωμού 13-15, Εξάρχεια",
-      "description": "Porosi 06: MEMORIALS live in Athens\nSunday 13 December\nOpening Act: Masturbation Goes Cloud\nat ILION Plus",
+      "description": "To πειραματικό pop συγκρότημα με ψυχεδελικό ήχο, που αντλεί από folk, dub, post punk, kosmische και Canterbury prog έρχεται στην Ελλάδα.",
       "cast": [],
       "reviews": [],
       "sources": [
@@ -64973,10 +64940,10 @@
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/memorials-live/",
       "scheduleKnown": true,
       "descriptionSource": {
-        "url": "https://www.more.com/gr-el/tickets/music/memorials-live/",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/memorials-11000775/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -66057,10 +66024,10 @@
         "checkedAt": "2026-12-23T10:51:24.610Z"
       },
       "poster": {
-        "url": "https://www.more.com/getattachment/99053a04-c8b5-402e-bc06-00b224846a83",
-        "sourceUrl": "https://www.more.com/theater/to-fragma",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/fd/fd53de9f62c94241241df860c812eb0e_photo_%CE%A4%CE%9F%20%CE%A6%CE%A1%CE%91%CE%93%CE%9C%CE%91.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/to_fragma-11000937/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -66151,10 +66118,10 @@
         "checkedAt": "2026-12-23T10:51:24.610Z"
       },
       "poster": {
-        "url": "https://www.more.com/gr-el/theater/i-pseirou-tou-psyrri/www.more.com/getattachment/da662fb9-d843-4cc9-b320-8c0d3a0224ed/%CE%97-%CE%A8%CE%95%CE%99%CE%A1%CE%9F%CE%A5-%CE%A4%CE%9F%CE%A5-%CE%A8%CE%A5%CE%A1%CE%A1%CE%978fa38e2b-06ba-483b-aae7-0839c3a2.png",
-        "sourceUrl": "https://www.more.com/gr-el/theater/i-pseirou-tou-psyrri/",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/e0/e06b0f65940286f55287db7e6576716e_Screenshot%202026-12-07%20114539.png?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/i_pseirou_tou_psurri-11000914/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "endOpen": true,
       "verificationAttempt": {
@@ -67411,7 +67378,7 @@
       "genre": "Live μουσική",
       "area": "κέντρο",
       "address": "Πατησίων & Κοδριγκτώνος 17, κέντρο",
-      "description": "Ένα διήμερο στο ΊΛΙΟΝ PLUS με την 0-100 σειρένε και την μπάντα της. Special Guests:\nΤΕΤΑΡΤΗ 16/12: El stefanato\nΠΕΜΠΤΗ 17/12: Ema stain\nΠαραγωγή : Pineline lives",
+      "description": "To ελληνικό ροκ συγκρότημα παρουσιάζει το live πρόγραμμά του, με έμφαση στη ζωντανή ενέργεια της μπάντας.",
       "cast": [],
       "reviews": [],
       "sources": [
@@ -67453,10 +67420,10 @@
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/0-100-seirene-live-band-ilion-plus/",
       "scheduleKnown": true,
       "descriptionSource": {
-        "url": "https://www.more.com/gr-el/tickets/music/0-100-seirene-live-band-ilion-plus/",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/0-100_seirene_live_band-11000884/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -67546,9 +67513,10 @@
       },
       "poster": {
         "url": "https://www.more.com/getattachment/3fea4b34-8384-4a24-b96c-c26b3ea33f71",
-        "sourceUrl": "https://www.more.com/gr-el/tickets/standupcomedy/iliza-shlesinger-free-nights-weekends/",
+        "sourceUrl": "https://www.more.com/gr-el/standupcomedy/iliza-shlesinger-free-nights-weekends/",
+        "authority": "ticket",
         "kind": "poster",
-        "authority": "ticket"
+        "checkedAt": "2026-12-23T11:58:41.290Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": true,
@@ -67725,7 +67693,7 @@
       "genre": "Live μουσική",
       "area": "Πεδίον Άρεως",
       "address": "Ευελπίδων 4, Πεδίον Άρεως",
-      "description": "ΛΗΤΩ ΑΜΠΑΤΖΗ\nΣτο ΑΛΣΟΣ Λάιβ\nΠέμπτη 17 Δεκεμβρίου",
+      "description": "Η Λητώ Αμπατζή, με χρόνια παρουσίας στη μουσική και το θέατρο και συνεργασίες δίπλα στη Νατάσσα Μποφίλιου και τον Θέμη Καραμουρατίδη, παρουσιάζει live το πρώτο της EP «ΠΟΙΟΣ ΕΙΝΑΙ Ο ΛΟΓΟΣ».",
       "cast": [],
       "reviews": [],
       "sources": [
@@ -67761,10 +67729,10 @@
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/lito-ampatzi/",
       "scheduleKnown": true,
       "descriptionSource": {
-        "url": "https://www.more.com/gr-el/tickets/music/lito-ampatzi/",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/lito_ampatzi-11000893/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -68574,10 +68542,11 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/12/Gustav-Rodo-toy-Anemoy.jpg",
-        "sourceUrl": "https://stagenews.gr/event/rodo-tou-anemou/2026-12-18/",
+        "url": "https://stream.ticketservices.gr/www.ticketservices.gr/pictures/original/b_68788_or_Gustav%20-%20Rodo%20toy%20Anemoy%20-%20banner%20851x315.jpg",
+        "sourceUrl": "https://www.ticketservices.gr/event/rodo-tou-anemou/?lang=el",
         "authority": "publisher",
-        "kind": "production-photo"
+        "kind": "poster",
+        "checkedAt": "2026-12-23T11:58:41.290Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/rodo-tou-anemou/2026-12-18/",
@@ -68809,10 +68778,11 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://www.more.com/gr-el/music/mpouzoukia-stin-pistagyalino-mousiko-theatro/www.more.com/getattachment/2b3f6363-e26e-4cd5-a300-5cefb63e30d8/%CE%9C%CF%80%CE%BF%CF%85%CE%B6%CE%BF%CF%85%CE%BA%CE%B9%CE%B1-%CF%83%CF%84%CE%B7%CE%BD-%CE%A0%CE%B9%CF%83%CF%84%CE%B1-%CE%93%CF%85%CE%B1%CE%BB%CE%B9%CE%BD%CE%BF-%CE%9C%CE%BF%CF%85%CF%83%CE%B9%CE%BA%CE%BF-%CE%98%CE%B5%CE%B1%CF%84%CF%81%CE%BFb4e6e8.png",
-        "sourceUrl": "https://www.more.com/gr-el/music/mpouzoukia-stin-pistagyalino-mousiko-theatro/",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://stream.ticketservices.gr/www.ticketservices.gr/pictures/original/b_69334_or_bouzoukia-crete-xmas-banner.jpg",
+        "sourceUrl": "https://www.ticketservices.gr/event/bouzoukia-stin-pista-xmas-2026-crete/?lang=el",
+        "authority": "publisher",
+        "kind": "poster",
+        "checkedAt": "2026-12-23T11:58:41.290Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/bouzoukia-stin-pista-4/2026-12-26/",
@@ -69415,10 +69385,11 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/10/mpouzoukiastinpista-768x233.webp",
-        "sourceUrl": "https://stagenews.gr/event/bouzoukia-stin-pista-4/2026-12-19/",
+        "url": "https://stream.ticketservices.gr/www.ticketservices.gr/pictures/original/b_69334_or_bouzoukia-crete-xmas-banner.jpg",
+        "sourceUrl": "https://www.ticketservices.gr/event/bouzoukia-stin-pista-xmas-2026-crete/?lang=el",
         "authority": "publisher",
-        "kind": "production-photo"
+        "kind": "poster",
+        "checkedAt": "2026-12-23T11:58:41.290Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/bouzoukia-stin-pista-4/2026-12-19/",
@@ -69502,7 +69473,7 @@
       "genre": "Live μουσική",
       "area": "Αθήνα",
       "address": "Φραντζή & Θαρύπου 35-37",
-      "description": "<p>Ρίτα Αντωνοπούλου  «Της Γυναίκας σου η Καρδιά»: Παράταση και τις γιορτές στον Σταυρό του Νότου Plus Μετά τις συγκινητικές παραστάσεις της άνοιξης, την καλοκαιρινή περιοδεία σε όλη την Ελλάδα και [&hellip;]</p>\\n",
+      "description": "Η εξαιρετική Ρίτα Αντωνοπούλου «στήνει» μια παράσταση που συνδυάζει τραγούδια και θεατρικό λόγο και μας μιλά για τη Γυναίκα σε όλες τις εκφάνσεις της: Η κόρη, η μητέρα, η ερωμένη, το θύμα και ο θύτης, η μάγισσα και η σύζυγος, η γυναίκα που αγαπά, που αντέχει, που διεκδικεί και αυτοσαρκάζεται, είναι πολλαπλές όψεις της γυναικείας ταυτότητας, ρόλοι, που άλλοτε επιβλήθηκαν και άλλοτε επιλέχθηκαν.",
       "cast": [
         "Organization"
       ],
@@ -69549,10 +69520,10 @@
         "kind": "production-photo"
       },
       "descriptionSource": {
-        "url": "https://stagenews.gr/event/rita-antonopoulou-tis-gynaikas-sou-i-kardia-stavros-tou-notou-plus-dekemvrios-2026-ianouarios-2027/2026-12-27/",
         "kind": "source-excerpt",
         "authority": "publisher",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "url": "https://www.athinorama.gr/music/gig/rita_antonopoulou_tis_gunaikas_sou_i_kardia-11000076/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "price": "18 EUR",
       "verificationAttempt": {
@@ -69619,7 +69590,7 @@
       "genre": "Live μουσική",
       "area": "Αθήνα",
       "address": "Ηπείρου 48",
-      "description": "ΓΥΜΝΑ ΚΑΛΩΔΙΑ LIVE | Η ΣΥΝΑΝΤΗΣΗ ΤΟΥ ΧΕΙΜΩΝΑ | ΚΥΡΙΑΚΗ 20 ΔΕΚΕΜΒΡΙΟΥ 2026",
+      "description": "Σε ελληνόφωνες rock συνθέσεις από τη δισκογραφία τους. Πιστοί στο ετήσιο ραντεβού τους έρχονται σε ένα ακόμα live φέρνοντας μαζί τους τις μουσικές τους και τις αλήθειες τους, που για περίπου 20 χρόνια μας κρατούν παρέα.",
       "cast": [
         "Organization"
       ],
@@ -69662,10 +69633,10 @@
         "checkedAt": "2026-12-20T10:32:04.708Z"
       },
       "descriptionSource": {
-        "url": "https://www.more.com/gr-el/tickets/music/gymna-kalodia-live-i-synantisi-tou-xeimona/",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/gumna_kalodia-10020514/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "price": "12 EUR",
       "verificationAttempt": {
@@ -69743,7 +69714,7 @@
       "genre": "Live μουσική",
       "area": "Γκάζι",
       "address": "Βουτάδων 34",
-      "description": "<p>Θοδωρής Βουτσικάκης - Λίνα Νικολακοπούλου: «Τα φώτα της γιορτής» στο gazarte roof stage τις Κυριακές 20 & 27 Δεκεμβρίου Με το μήνυμα πως ο φετινός χειμώνας θέλει παρέες, αγάπη και [&hellip;]</p>\\n",
+      "description": "Παρουσιάζουν γιορτινό πρόγραμμα με ελληνικά, ευρωπαϊκά και μεσογειακά χαρούμενα τραγούδια. Το ρεπερτόριο συνδυάζει έργα του Ara Dinkjian, των Vaya Con Dios, της Amy Winehouse και του Leonard Cohen.",
       "cast": [
         "Organization"
       ],
@@ -69783,16 +69754,17 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/12/voutsikakis.webp",
-        "sourceUrl": "https://stagenews.gr/event/thodoris-voutsikakis-lina-nikolakopoulou-ta-fota-tis-giortis-gazarte-roof-stage-dekemvrios-2026/2026-12-27/",
+        "url": "https://stream.ticketservices.gr/www.ticketservices.gr/pictures/original/b_68929_or_Tragoydisths%20katw%20apo%20kokkina%20fwta-1.jpg",
+        "sourceUrl": "https://www.ticketservices.gr/event/ta-fota-tis-giortis-dimos-volou/?lang=el",
         "authority": "publisher",
-        "kind": "production-photo"
+        "kind": "poster",
+        "checkedAt": "2026-12-23T11:58:41.290Z"
       },
       "descriptionSource": {
-        "url": "https://stagenews.gr/event/thodoris-voutsikakis-lina-nikolakopoulou-ta-fota-tis-giortis-gazarte-roof-stage-dekemvrios-2026/2026-12-27/",
         "kind": "source-excerpt",
         "authority": "publisher",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "url": "https://www.athinorama.gr/music/gig/thodoris_boutsikakis_-_lina_nikolakopoulou-11000881/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "price": "15 – 20 EUR",
       "verificationAttempt": {
@@ -69834,10 +69806,11 @@
       "season": "2026",
       "scheduleKnown": true,
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/10/koufoudakis.webp",
-        "sourceUrl": "https://stagenews.gr/event/anamesa-se-chalasmata/2026-12-20/",
+        "url": "https://stream.ticketservices.gr/www.ticketservices.gr/pictures/original/b_67890_or_posttt.jpg",
+        "sourceUrl": "https://www.ticketservices.gr/event/baumstrasse-anamesa-se-xalasmata/?lang=el",
         "authority": "publisher",
-        "kind": "production-photo"
+        "kind": "poster",
+        "checkedAt": "2026-12-23T11:58:41.290Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/anamesa-se-chalasmata/2026-12-20/",
@@ -70584,7 +70557,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-17T11:19:53.183Z"
+        "checkedAt": "2026-12-23T11:58:41.290Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/alkistis-protopsalti-nikos-portokaloglou/2026-12-21/",
@@ -71268,10 +71241,10 @@
         "checkedAt": "2026-12-23T10:51:24.610Z"
       },
       "poster": {
-        "url": "https://www.more.com/gr-el/theater/ethnikotita-mou-to-xroma-tou-anemou/www.more.com/getattachment/6d05cfd2-ce8d-4781-8e86-3d4111282d8f/%CE%95%CE%B8%CE%BD%CE%B9%CE%BA%CE%BF%CF%84%CE%B7%CF%84%CE%B1-%CE%BC%CE%BF%CF%85-%CF%84%CE%BF-%CE%A7%CF%81%CF%89%CE%BC%CE%B1-%CF%84%CE%BF%CF%85-%CE%91%CE%BD%CE%B5%CE%BC%CE%BF%CF%85e1929ef9-0bf0-41.png",
-        "sourceUrl": "https://www.more.com/gr-el/theater/ethnikotita-mou-to-xroma-tou-anemou/",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/b0/b057f249d5842e92c2cef9851199e599_ethn.JPG?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/ethnikotita_mou_to_xroma_tou_anemou-11001050/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "endOpen": true,
       "verificationAttempt": {
@@ -71593,10 +71566,10 @@
         "checkedAt": "2026-12-23T10:51:24.610Z"
       },
       "poster": {
-        "url": "https://www.more.com/gr-el/theater/frosyni-the-true-story/www.more.com/getattachment/55995677-6133-4658-befc-5439c27a6dda/%CE%A6%CF%81%CE%BF%CF%83%CF%85%CE%BD%CE%B7---the-true-Story6e8c1a2c-7c1d-4cd3-8aef-22.png",
-        "sourceUrl": "https://www.more.com/gr-el/theater/frosyni-the-true-story/",
-        "authority": "ticket",
-        "kind": "poster"
+        "url": "https://www.athinorama.gr/Content/ImagesDatabase/p/600x500/crop/both/Event_Photos/94/948c439a163a1cb58764d92e52574a02_%CE%A6%CE%A1%CE%9F%CE%A3%CE%A5%CE%9D%CE%97%201.jpg?quality=81&404=default&v=4",
+        "sourceUrl": "https://www.athinorama.gr/theatre/performance/frosuni_-_the_true_story-11001059/",
+        "authority": "publisher",
+        "kind": "production-photo"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -72283,7 +72256,7 @@
       "genre": "Live μουσική",
       "area": "Ιλίσια",
       "address": "Χατζηγιάννη Μέξη 6, Ιλίσια",
-      "description": "ROHAS,CENTER,ATHENS.ΕΛΕΝΗ ΑΛΕΞΑΝΔΡΗ,ΧΙΛΤΟΝ ΑΘΗΝΑ",
+      "description": "Μεγάλες ελληνικές και διεθνείς επιτυχίες, αγαπημένα τραγούδια, δυνατές ερμηνείες και ένα πρόγραμμα γεμάτο ρυθμό, συναίσθημα και ανατροπές.",
       "cast": [],
       "reviews": [],
       "sources": [
@@ -72319,10 +72292,10 @@
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/eleni-aleksandri-ena-monadiko-live/",
       "scheduleKnown": true,
       "descriptionSource": {
-        "url": "https://www.more.com/gr-el/tickets/music/eleni-aleksandri-ena-monadiko-live/",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/eleni_alexandri-11000905/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -72440,7 +72413,7 @@
       "genre": "Live μουσική",
       "area": "Βοτανικός",
       "address": "Σερβίων 8 (2ος όροφος), Βοτανικός",
-      "description": "&Omicron;&iota; Men in Exile &epsilon;&pi;&iota;&sigma;&tau;&rho;έ&phi;&omicron;&upsilon;&nu;",
+      "description": "Το τρίο των Θοδωρή Ζιάρκα (κοντραμπάσο), Μανούσου Κλαπάκη (κρουστά) και Πάνου Σκουτέρη (κλαρίνο) εξερευνά τα όρια ανάμεσα στην ελληνική παραδοσιακή μουσική και τον σύγχρονο αυτοσχεδιασμό. Το 2025 κυκλοφόρησαν το πρώτο τους πειραματικό EP-album Exile I, ενώ έχουν ήδη παρουσιάσει τη δουλειά τους σε σκηνές της Ολλανδίας, του Βελγίου και της Τσεχίας.",
       "cast": [],
       "reviews": [],
       "sources": [
@@ -72475,10 +72448,10 @@
       "season": "2026",
       "scheduleKnown": true,
       "descriptionSource": {
-        "url": "https://www.ticketservices.gr/event/baumstrasse-men-in-exile/?lang=el",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/men_in_exile-10087959/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -72501,7 +72474,7 @@
       "genre": "Live μουσική",
       "area": "Κυψέλη",
       "address": "Λέσβου 15 & Πόρου, Κυψέλη",
-      "description": "Η τραγουδίστρια και δημιουργός Φένια Χρήστου με συνοδοιπόρο τον Δημήτρη Ανδρονιάδη παρουσιάζουν, μια ατμοσφαιρική μουσική βραδιά στη Διέλευση",
+      "description": "Η Φένια Χρήστου συναντά στο πρόγραμμα «Πες μου μία ιστορία» τα δικά της τραγούδια και μελοποιήσεις με τραγούδια του παγκόσμιου ρεπερτορίου.",
       "cast": [],
       "reviews": [],
       "sources": [
@@ -72537,10 +72510,10 @@
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/pes-mou-mia-istoria-fenia-xristou/",
       "scheduleKnown": true,
       "descriptionSource": {
-        "url": "https://www.more.com/gr-el/tickets/music/pes-mou-mia-istoria-fenia-xristou/",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/pes_mou_mia_istoria_-_fenia_xristou-11000902/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -73036,7 +73009,7 @@
       "genre": "Live μουσική",
       "area": "Καλλιθέα",
       "address": "Κέντρο Πολιτισμού - Ίδρυμα «Σταύρος Νιάρχος», Λεωφ. Συγγρού 364, Καλλιθέα",
-      "description": "&Omicron;&iota; &nu;έ&omicron;&iota;",
+      "description": "Η διαπολιτισμική συμφωνική ορχήστρα και χορωδία του El Sistema Greece επαναπροσεγγίζουν σε αυτή τη συναυλία διαχρονικές pop επιτυχίες της δεκαετίας του '80, από τα Take On Me των A–ha έως το Smooth Operator της Sade. Το πρόγραμμα, με τίτλο HOLLY JOLLY 80s, συνδέει τα τραγούδια με τη γιορτινή περίοδο των Χριστουγέννων και τα παρουσιάζει σε νέα ενορχηστρωτική εκδοχή.",
       "cast": [],
       "reviews": [],
       "sources": [
@@ -73071,10 +73044,10 @@
       "season": "2026",
       "scheduleKnown": true,
       "descriptionSource": {
-        "url": "https://www.ticketservices.gr/event/cosmos-el-sistema-greece-holly-jolly-80s/?lang=el",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/cosmos_el_sistema_greece_holly_jolly_80s-11000759/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -73476,7 +73449,7 @@
       "genre": "Live μουσική",
       "area": "Βικτώρια",
       "address": "Ηπείρου 48 & Αχαρνών, Βικτώρια",
-      "description": "&Phi;έ&tau;&omicron;&sigmaf; &sigma;&tau;&iota;&sigmaf;",
+      "description": "Οι Overjoyed, πολύ δραστήρια punk rock μπάντα από την Αθήνα με πέντε κυκλοφορίες και περιοδείες σε Ευρώπη, Ιαπωνία και Αμερική, επιστρέφουν στη σκηνή του Κυττάρου με τον ομώνυμο δίσκο τους του 2025. Μαζί τους, οι Τσέρρυ Μπράντυ με τη μελωδική πανκ ροκ τους και οι Τέλος Χρόνου με το EP «Έξω Φρενών» ανοίγουν τη βραδιά με ενέργεια και τέρμα τα γκάζια.",
       "cast": [],
       "reviews": [],
       "sources": [
@@ -73518,10 +73491,10 @@
       },
       "ticketUrl": "https://www.ticketservices.gr/event/kyttaro-live-cherry-brandy/?eventid=${eventid}&showid=${showid}",
       "descriptionSource": {
-        "url": "https://www.ticketservices.gr/event/kyttaro-live-cherry-brandy/?lang=el",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/the_overjoyed_with_tserru_mprantu_kai_telos_xronou-11000863/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -73537,7 +73510,7 @@
       "genre": "Live μουσική",
       "area": "Πεδίον Άρεως",
       "address": "Ευελπίδων 4, Πεδίον Άρεως",
-      "description": "Παυλίνα Βουλγαράκη Τετάρτη 23 Δεκεμβρίου Άλσος λάιβ",
+      "description": "Η ξεχωριστή τραγουδοποιός και ερμηνεύτρια έχει ετοιμάσει μια γιορτή για να σας παρασύρει σε όλα αυτά που έχει αγαπήσει, να τραγουδήσετε, να συγκινηθείτε, να νοσταλγήσετε, να ερωτευτείτε και να γεμίσετε την ψυχή σας με μουσική και φως.",
       "cast": [],
       "reviews": [],
       "sources": [
@@ -73573,10 +73546,10 @@
       "ticketUrl": "https://www.more.com/gr-el/tickets/music/paulina-boulgaraki-5/",
       "scheduleKnown": true,
       "descriptionSource": {
-        "url": "https://www.more.com/gr-el/tickets/music/paulina-boulgaraki-5/",
         "kind": "source-excerpt",
-        "authority": "ticket",
-        "checkedAt": "2026-12-23T10:51:24.610Z"
+        "authority": "publisher",
+        "url": "https://www.athinorama.gr/music/gig/paulina_boulgaraki-10090944/",
+        "checkedAt": "2026-12-23T11:49:33.165Z"
       },
       "verificationAttempt": {
         "checkedAt": "2026-12-23T10:51:24.610Z",
@@ -75075,7 +75048,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-20T10:32:04.708Z"
+        "checkedAt": "2026-12-23T11:58:41.290Z"
       },
       "descriptionSource": {
         "url": "https://stagenews.gr/event/agrio-meli-afieroma-sta-diafana-krina-an-club-athina-dekemvrios-2026/",
@@ -75819,7 +75792,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-22T12:13:03.343Z"
+        "checkedAt": "2026-12-23T11:58:41.290Z"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/athens-tango-ensemble-5/",
@@ -75874,7 +75847,7 @@
         "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
         "authority": "ticket",
         "kind": "poster",
-        "checkedAt": "2026-12-22T12:13:03.343Z"
+        "checkedAt": "2026-12-23T11:58:41.290Z"
       },
       "descriptionSource": {
         "url": "https://www.halfnote.gr/event/nassia-gofa-the-jazz-tales-ft-max-hacker-2/",
@@ -76506,10 +76479,11 @@
       "scheduleKnown": true,
       "season": "2027",
       "poster": {
-        "url": "https://www.halfnote.gr/wp-content/uploads/2026/12/barberis-816χ465.jpg",
-        "sourceUrl": "https://www.halfnote.gr/event/takis-barberis-group-3/",
-        "authority": "official",
-        "kind": "poster"
+        "url": "https://www.more.com/getattachment/0B7945A7-3686-4AA4-B708-ECFE9FFACF40/evg_takisbarberisgroup_1157_899.png?width=300",
+        "sourceUrl": "https://www.more.com/gr-el/tickets/music/",
+        "authority": "ticket",
+        "kind": "poster",
+        "checkedAt": "2026-12-23T11:58:41.290Z"
       }
     },
     {
@@ -76683,10 +76657,11 @@
       "end": "2026-12-29",
       "season": "2026",
       "poster": {
-        "url": "https://stagenews.gr/wp-content/uploads/2026/12/meckanimal.webp",
-        "sourceUrl": "https://stagenews.gr/event/mechanimal-live-parousiasi-15-ilion-plus-sigmataf-dekemvrios-2026/",
+        "url": "https://stream.ticketservices.gr/www.ticketservices.gr/pictures/original/b_69499_or_MECH2912_FB-EVENT-COVER.jpg",
+        "sourceUrl": "https://www.ticketservices.gr/event/ilion-mechanimal/?lang=el",
         "authority": "publisher",
-        "kind": "production-photo"
+        "kind": "poster",
+        "checkedAt": "2026-12-23T11:58:41.290Z"
       },
       "scheduleKnown": true,
       "descriptionSource": {
@@ -76699,7 +76674,8 @@
         "checkedAt": "2026-12-23T10:51:24.610Z",
         "url": "https://www.athinorama.gr/music/gig/mechanimal_new_album_15_live_presentation_hits_guests-11000990/",
         "result": "no-future-dated-event"
-      }
+      },
+      "ticketUrl": "https://www.ticketservices.gr/event/ilion-mechanimal/?lang=el"
     },
     {
       "id": "music-11001015",
@@ -77568,10 +77544,11 @@
         "checkedAt": "2026-12-23T10:51:24.610Z"
       },
       "poster": {
-        "url": "https://www.more.com/gr-el/music/boutsikakis-nikolakopoulou-ta-fota-tis-giortis/www.more.com/getattachment/6f629082-e62e-4c8f-8557-7e7260a15fcd/%CE%92%CE%9F%CE%A5%CE%A4%CE%A3%CE%99%CE%9A%CE%91%CE%9A%CE%97%CE%A3---%CE%9D%CE%99%CE%9A%CE%9F%CE%9B%CE%91%CE%9A%CE%9F%CE%A0%CE%9F%CE%A5%CE%9B%CE%9F%CE%A5be48d7d0-5a18-4e87-a7f.png",
+        "url": "https://www.more.com/getattachment/bfc2f788-1b13-4ddd-bdb3-ef7cd73f4646",
         "sourceUrl": "https://www.more.com/gr-el/music/boutsikakis-nikolakopoulou-ta-fota-tis-giortis/",
         "authority": "ticket",
-        "kind": "poster"
+        "kind": "poster",
+        "checkedAt": "2026-12-23T11:58:41.290Z"
       },
       "programmeStatus": "scheduled",
       "endOpen": true,
