@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-23T11:49:33.165Z",
-  "total": 1108,
+  "checkedAt": "2026-12-24T11:56:45.100Z",
+  "total": 1145,
   "events": [
     {
       "id": "12-enorkoi-alkmini-2026",
@@ -216,7 +216,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/children/goutou-goupatou-tou-aleksandrou-papadiamanti",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -226,13 +226,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/iporniapopano",
         "error": "TimeoutError"
-      },
-      "posterRepaired": true
+      }
     },
     {
       "id": "ath-10013867",
@@ -321,13 +321,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/sti-siopi",
         "error": "TimeoutError"
-      },
-      "posterRepaired": true
+      }
     },
     {
       "id": "ath-10053307",
@@ -412,13 +412,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/kathe-triti-me-ton-mori",
         "error": "TimeoutError"
-      },
-      "posterRepaired": true
+      }
     },
     {
       "id": "ath-10062449",
@@ -432,7 +432,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/o-thanatos-tou-ivan-ilits7",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -513,13 +513,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/anthropoi-kai-pontikia-tou-tzon-stainmpek",
         "error": "TimeoutError"
-      },
-      "posterRepaired": true
+      }
     },
     {
       "id": "ath-10070185",
@@ -570,7 +570,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/alfa/thelo-na-sou-kratao-to-cheri",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -617,13 +617,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/mpampades-me-roumi-5os-xronos-1",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "ath-10075792",
@@ -725,13 +725,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/oi-gries-pou-mazeuoun-tin-tsouknida-8",
-        "error": "TimeoutError"
-      },
-      "posterRepaired": true
+        "error": "TypeError"
+      }
     },
     {
       "id": "ath-10079254",
@@ -755,13 +755,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/strakastroukes-4os-xronos",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "ath-10079569",
@@ -837,14 +837,14 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/jane",
         "error": "TimeoutError"
       },
-      "summaryRepaired": true,
-      "posterRepaired": true
+      "summaryRepaired": true
     },
     {
       "id": "ath-10081786",
@@ -924,13 +924,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/aneksartita-krati-3os-xronos",
         "error": "TimeoutError"
-      },
-      "posterRepaired": true
+      }
     },
     {
       "id": "ath-10083464",
@@ -965,13 +965,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/brikolakes",
-        "error": "TimeoutError"
-      },
-      "posterRepaired": true
+        "error": "TypeError"
+      }
     },
     {
       "id": "ath-10083848",
@@ -1103,7 +1103,7 @@
       "id": "ath-10085910",
       "title": "Πυρ, γυνή & comedy",
       "issues": [
-        "ticket-identity-review"
+        "ticket-unconfirmed"
       ],
       "poster": {
         "status": 200,
@@ -1111,9 +1111,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/standupcomedy/pyr-gyni-comedy",
-        "status": 200,
-        "title": "🎭 Εισιτήρια θεάτρου - 🎶 Συναυλίες - Φεστιβάλ | Εισιτήρια online!",
-        "blocked": false
+        "error": "TimeoutError"
       }
     },
     {
@@ -1190,14 +1188,14 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/teleftaiaexodos",
         "error": "TimeoutError"
       },
-      "summaryRepaired": true
+      "summaryRepaired": true,
+      "posterRepaired": true
     },
     {
       "id": "ath-10087380",
@@ -1367,13 +1365,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/amerikanikos-boubalos-tou-david-mamet-1",
         "error": "TimeoutError"
-      },
-      "posterRepaired": true
+      }
     },
     {
       "id": "ath-10087545",
@@ -1417,7 +1415,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/womendirectors/i-imeri",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -1461,7 +1459,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/ektrofeio-teraton-2os-xronos",
-        "error": "TimeoutError"
+        "error": "TypeError"
       },
       "posterRepaired": true
     },
@@ -1529,7 +1527,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/i-broxi-mesa-tis-tou-gianni-papazoglou",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -1555,13 +1553,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/apopse-kaneis-den-pethainei",
-        "error": "TimeoutError"
-      }
+        "error": "TypeError"
+      },
+      "posterRepaired": true
     },
     {
       "id": "ath-10088132",
@@ -1596,13 +1594,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/o-teleios-fonos",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "ath-10088232",
@@ -1627,7 +1625,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/nikos-ksylouris-o-arxaggelos-tis-kritis-2os-xronos",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -1648,13 +1646,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/ola-monoi-mas-2",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "ath-10088279",
@@ -1668,7 +1666,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/ta-aspra-aloga-rosmersxolm",
-        "error": "TimeoutError"
+        "error": "TypeError"
       },
       "summaryRepaired": true
     },
@@ -1727,13 +1725,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/ena-kouklospito-tou-xenrik-ipsen-loxodox",
-        "error": "TimeoutError"
-      },
-      "posterRepaired": true
+        "error": "TypeError"
+      }
     },
     {
       "id": "ath-10088691",
@@ -1753,13 +1751,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/evelyn-evelyn-2os-xronos",
-        "error": "TimeoutError"
-      },
-      "posterRepaired": true
+        "error": "TypeError"
+      }
     },
     {
       "id": "ath-10088699",
@@ -1805,13 +1803,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/1984-george-orwell-athina",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "ath-10088755",
@@ -1930,7 +1928,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/o-emporos-tis-benetias-2i-sezon",
-        "error": "TimeoutError"
+        "error": "TypeError"
       },
       "summaryRepaired": true
     },
@@ -1972,7 +1970,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/esy-kai-ta-synnefa-sou-2i-xronia",
-        "error": "TimeoutError"
+        "error": "TypeError"
       },
       "summaryRepaired": true
     },
@@ -2019,7 +2017,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/children/to-taksidi-tis-sofias-stis-4-epoxes",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -2029,13 +2027,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/o-byssinokipos-1",
-        "error": "TimeoutError"
-      },
-      "posterRepaired": true
+        "error": "TypeError"
+      }
     },
     {
       "id": "ath-10089255",
@@ -2097,7 +2095,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/o-theos-tis-sfagis-2",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -2228,7 +2226,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/i-alitheia-einai-2",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -2286,13 +2284,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/oi-apo-kato",
-        "error": "TimeoutError"
-      },
-      "posterRepaired": true
+        "error": "TypeError"
+      }
     },
     {
       "id": "ath-10089960",
@@ -2344,7 +2342,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/o-karaflompekatsos-tis-l-kitsopoulou",
-        "error": "TimeoutError"
+        "error": "TypeError"
       },
       "summaryRepaired": true
     },
@@ -2355,14 +2353,14 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/ayti-pou-oneireuomoun",
-        "error": "TimeoutError"
+        "error": "TypeError"
       },
-      "summaryRepaired": true,
-      "posterRepaired": true
+      "summaryRepaired": true
     },
     {
       "id": "ath-10090735",
@@ -2376,7 +2374,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/enas-ypiretis-dyo-afentika",
-        "error": "TimeoutError"
+        "error": "TypeError"
       },
       "summaryRepaired": true
     },
@@ -2394,17 +2392,17 @@
     {
       "id": "ath-10091042",
       "title": "McNeal",
-      "issues": [],
+      "issues": [
+        "ticket-unconfirmed"
+      ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/theater/mcneal/",
-        "status": 200,
-        "title": "McNEAL",
-        "blocked": false
-      }
+        "error": "TimeoutError"
+      },
+      "posterRepaired": true
     },
     {
       "id": "ath-10091051",
@@ -2454,14 +2452,14 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/cyrano",
         "error": "TimeoutError"
       },
-      "summaryRepaired": true,
-      "posterRepaired": true
+      "summaryRepaired": true
     },
     {
       "id": "ath-10091237",
@@ -2507,14 +2505,14 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/liomeno-boutyro",
         "error": "TimeoutError"
       },
-      "summaryRepaired": true
+      "summaryRepaired": true,
+      "posterRepaired": true
     },
     {
       "id": "ath-10091355",
@@ -2568,13 +2566,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/i-mpalanta-enos-euaisthitou-dimiou",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "ath-10091468",
@@ -2615,13 +2613,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/to-mpanio",
         "error": "TimeoutError"
-      },
-      "posterRepaired": true
+      }
     },
     {
       "id": "ath-10091511",
@@ -2687,13 +2685,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/binteo-klamp-fantasia",
-        "error": "TimeoutError"
-      },
-      "posterRepaired": true
+        "error": "TypeError"
+      }
     },
     {
       "id": "ath-10091518",
@@ -2707,7 +2705,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/gkolfo",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -2728,14 +2726,14 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/kalytera-na-sou-bgei-to-mati",
         "error": "TimeoutError"
       },
-      "summaryRepaired": true,
-      "posterRepaired": true
+      "summaryRepaired": true
     },
     {
       "id": "ath-10091521",
@@ -2755,13 +2753,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/deadlift",
         "error": "TimeoutError"
-      },
-      "posterRepaired": true
+      }
     },
     {
       "id": "ath-10091524",
@@ -2870,14 +2868,14 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/i-stigmi-tou-ethnous",
         "error": "TimeoutError"
       },
-      "summaryRepaired": true,
-      "posterRepaired": true
+      "summaryRepaired": true
     },
     {
       "id": "ath-10091602",
@@ -2964,13 +2962,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/boulitsa",
-        "error": "TimeoutError"
-      },
-      "posterRepaired": true
+        "error": "TypeError"
+      }
     },
     {
       "id": "ath-10091618",
@@ -3074,13 +3072,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/o-thaumatopoios",
-        "error": "TimeoutError"
-      },
-      "posterRepaired": true
+        "error": "TypeError"
+      }
     },
     {
       "id": "ath-10091629",
@@ -3100,13 +3098,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/lykoi-1",
         "error": "TimeoutError"
-      },
-      "posterRepaired": true
+      }
     },
     {
       "id": "ath-10091631",
@@ -3115,13 +3113,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/breaking-god",
-        "error": "TimeoutError"
-      },
-      "posterRepaired": true
+        "error": "TypeError"
+      }
     },
     {
       "id": "ath-10091632",
@@ -3130,14 +3128,14 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/skeftomai-dynata-1",
         "error": "TimeoutError"
       },
-      "summaryRepaired": true,
-      "posterRepaired": true
+      "summaryRepaired": true
     },
     {
       "id": "ath-10091633",
@@ -3157,13 +3155,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/chers-parents",
         "error": "TypeError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "ath-10091635",
@@ -3172,14 +3170,14 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/na-zei-kaneis-i-na-mi-zei",
         "error": "TimeoutError"
       },
-      "summaryRepaired": true,
-      "posterRepaired": true
+      "summaryRepaired": true
     },
     {
       "id": "ath-10091636",
@@ -3203,13 +3201,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/i-sygkatoikos",
         "error": "TimeoutError"
-      },
-      "posterRepaired": true
+      }
     },
     {
       "id": "ath-10091638",
@@ -3223,7 +3221,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/apopse-trome-stis-iokastis-1",
-        "error": "TimeoutError"
+        "error": "TypeError"
       },
       "summaryRepaired": true
     },
@@ -3239,7 +3237,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/ta-aspra-aloga-tou-errikou-ipsen",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -3291,7 +3289,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/tender",
-        "error": "TimeoutError"
+        "error": "TypeError"
       },
       "posterRepaired": true
     },
@@ -3477,7 +3475,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/children/epta-theatro-skion-tasou-konsta",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -3487,13 +3485,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/to-magazaki-tou-tromou",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "ath-10091670",
@@ -3586,13 +3584,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/takis-zaxaratos-despoinis-margarita",
         "error": "TimeoutError"
-      },
-      "posterRepaired": true
+      }
     },
     {
       "id": "ath-10091717",
@@ -3601,13 +3599,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/matomenos-gamos-2",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "ath-10091718",
@@ -3627,13 +3625,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/o-gyros-tou-kosmou-se-80-imeres-1",
-        "error": "TimeoutError"
-      },
-      "posterRepaired": true
+        "error": "TypeError"
+      }
     },
     {
       "id": "ath-10091720",
@@ -3642,13 +3640,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/margki-i-ypothesi-kokkines-toulipes",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "ath-10091723",
@@ -3662,7 +3660,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/good-companions",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -3705,13 +3703,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/dyo-xronia-diakopes-tou-iouliou-bern",
         "error": "TimeoutError"
-      },
-      "posterRepaired": true
+      }
     },
     {
       "id": "ath-10091742",
@@ -3763,14 +3761,14 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/kyries-kai-kyrioi-apo-do-gia-ta-aeria",
         "error": "TimeoutError"
       },
-      "summaryRepaired": true
+      "summaryRepaired": true,
+      "posterRepaired": true
     },
     {
       "id": "ath-10091760",
@@ -3784,7 +3782,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/womendirectors/zo-i",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -3799,7 +3797,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/nik-de-ntik",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -3854,13 +3852,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/oi-seksoualikes-neuroseis-ton-gonion-mas",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "ath-10091766",
@@ -3869,14 +3867,14 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/to-theatro-i-ti-zoi-sou",
-        "error": "TimeoutError"
+        "error": "TypeError"
       },
-      "summaryRepaired": true,
-      "posterRepaired": true
+      "summaryRepaired": true
     },
     {
       "id": "ath-10091767",
@@ -3927,14 +3925,14 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/i-monaksia-tis-dysis",
         "error": "TimeoutError"
       },
-      "summaryRepaired": true,
-      "posterRepaired": true
+      "summaryRepaired": true
     },
     {
       "id": "ath-10091773",
@@ -3996,11 +3994,11 @@
       "id": "ath-10091777",
       "title": "Το σκοτάδι",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/to-skotadi",
@@ -4030,7 +4028,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/o-emporos-tis-benetias-1",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -4051,13 +4049,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/katina",
         "error": "TimeoutError"
-      },
-      "posterRepaired": true
+      }
     },
     {
       "id": "ath-10091786",
@@ -4097,7 +4095,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/ena-ftoxiko-domatio",
-        "error": "TimeoutError"
+        "error": "TypeError"
       },
       "summaryRepaired": true
     },
@@ -4169,13 +4167,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/thyra-miden",
         "error": "TimeoutError"
-      },
-      "posterRepaired": true
+      }
     },
     {
       "id": "ath-10091816",
@@ -4189,7 +4187,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/womendirectors/babel",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -4210,13 +4208,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/tsakouala-the-chuckwalla-lizard",
         "error": "TimeoutError"
-      },
-      "posterRepaired": true
+      }
     },
     {
       "id": "ath-10091823",
@@ -4236,13 +4234,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/eleuthero-zeugari-1",
-        "error": "TimeoutError"
-      }
+        "error": "TypeError"
+      },
+      "posterRepaired": true
     },
     {
       "id": "ath-10091825",
@@ -4266,13 +4264,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/dosilogoi",
         "error": "TimeoutError"
-      },
-      "posterRepaired": true
+      }
     },
     {
       "id": "ath-10091829",
@@ -4312,13 +4310,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/tangko",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "ath-10091886",
@@ -4399,13 +4397,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/mantepse-poso-sagapo",
         "error": "TimeoutError"
-      },
-      "posterRepaired": true
+      }
     },
     {
       "id": "ath-10091904",
@@ -4642,7 +4640,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/tha-se-leo-maria",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -4698,18 +4696,18 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/thaumastos-kainourios-kosmos-tou-aldous-huxley",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
       "id": "ath-11000057",
       "title": "Κουσουρολάνδη",
       "issues": [
+        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/kousourolandi",
@@ -4729,7 +4727,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/children/basilias-sti-bitrina",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -4744,7 +4742,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/horny-fans",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -4769,13 +4767,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/tis-giagias-sou",
         "error": "TimeoutError"
-      },
-      "posterRepaired": true
+      }
     },
     {
       "id": "ath-11000062",
@@ -4807,13 +4805,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/o-byssinokipos-1",
-        "error": "TimeoutError"
-      },
-      "posterRepaired": true
+        "error": "TypeError"
+      }
     },
     {
       "id": "ath-11000065",
@@ -4822,13 +4820,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/mpompy-i-aboles-koubentes-me-zoa-tou-rob-hay",
         "error": "TimeoutError"
-      },
-      "posterRepaired": true
+      }
     },
     {
       "id": "ath-11000066",
@@ -4877,7 +4875,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/o-basilias-gymnos",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -5049,6 +5047,21 @@
       }
     },
     {
+      "id": "auto-064faa017e2505",
+      "title": "Junkheart live @ ILION plus",
+      "issues": [
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 200,
+        "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/junkheart-live-ilion-plus/",
+        "error": "TimeoutError"
+      }
+    },
+    {
       "id": "auto-07271193b784d2",
       "title": "Είμαι Κυπραίος",
       "issues": [
@@ -5072,7 +5085,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/belle-sebastian2026",
-        "error": "TypeError"
+        "error": "TimeoutError"
       }
     },
     {
@@ -5107,15 +5120,15 @@
       "id": "auto-0b8cc12b28f51d",
       "title": "Τερματικός Σταθμός: Circus City",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/termatikos-stathmos-circus-city/",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -5127,6 +5140,22 @@
       "poster": {
         "status": 200,
         "image": true
+      }
+    },
+    {
+      "id": "auto-0c40bf205eae00",
+      "title": "Current 93",
+      "issues": [
+        "short-or-truncated-summary",
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 200,
+        "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/current-93/",
+        "error": "TimeoutError"
       }
     },
     {
@@ -5172,7 +5201,8 @@
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/ta-pente-maura-foremata",
         "error": "TimeoutError"
-      }
+      },
+      "summaryRepaired": true
     },
     {
       "id": "auto-0faa01ac527473",
@@ -5220,6 +5250,22 @@
       }
     },
     {
+      "id": "auto-13085c667483b1",
+      "title": "ΚΩΣΤΗΣ & ΧΡΗΣΤΟΣ ΒΕΡΓΟΣ ΣΤΟ ΣΤΑΥΡΟ ΤΟΥ ΝΟΤΟΥ",
+      "issues": [
+        "short-or-truncated-summary",
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 200,
+        "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/kostis-xristos-bergos-sto-stauro-tou-notou-1/",
+        "error": "TimeoutError"
+      }
+    },
+    {
       "id": "auto-149a14fe5fbcbf",
       "title": "Φάε!",
       "issues": [
@@ -5238,13 +5284,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/villagers-of-ioannina-city/",
         "error": "TimeoutError"
-      },
-      "posterRepaired": true
+      }
     },
     {
       "id": "auto-167aff4a944750",
@@ -5253,10 +5299,54 @@
         "missing-ticket-link"
       ],
       "poster": {
+        "status": 200,
+        "image": true
+      }
+    },
+    {
+      "id": "auto-196ca9a5110326",
+      "title": "Avi",
+      "issues": [
+        "missing-summary",
+        "missing-poster",
+        "ticket-unconfirmed"
+      ],
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/avi-fallout-live-stin-athina/",
         "error": "TimeoutError"
+      }
+    },
+    {
+      "id": "auto-1bd1a47d782a31",
+      "title": "NEKROTSOULITHRA AT KLAKAZ",
+      "issues": [
+        "missing-summary",
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 200,
+        "image": true
       },
-      "summaryRepaired": true,
-      "posterRepaired": true
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/nekrotsoulithra-at-klakaz/",
+        "error": "TypeError"
+      }
+    },
+    {
+      "id": "auto-1c0c1934b1efed",
+      "title": "NALYSSA GREEN + ΔΕΣΠΟΙΝΙΣ ΤΡΙΧΡΩΜΗ + LOGOUT",
+      "issues": [
+        "short-or-truncated-summary",
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 200,
+        "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/nalyssa-green-despoinis-trixromi-logout-1/",
+        "error": "TimeoutError"
+      }
     },
     {
       "id": "auto-1d0f7f9f938758",
@@ -5292,6 +5382,22 @@
       }
     },
     {
+      "id": "auto-1f95ac0ae97b03",
+      "title": "ANDY TIMMONS @ FUZZ CLUB 20.5.2027",
+      "issues": [
+        "short-or-truncated-summary",
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 200,
+        "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/andy-timmons-fuzz-club-20-5-2027/",
+        "error": "TimeoutError"
+      }
+    },
+    {
       "id": "auto-1fd94b59f245d0",
       "title": "Η βασίλισσα του χιονιού",
       "issues": [
@@ -5314,6 +5420,22 @@
       }
     },
     {
+      "id": "auto-2014ab4272283f",
+      "title": "TUNNEL: 2manydjs & Chloe Robinson",
+      "issues": [
+        "short-or-truncated-summary",
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 200,
+        "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/tunnel-2manydjs-chloe-robinson/",
+        "error": "TypeError"
+      }
+    },
+    {
       "id": "auto-201a621d0e78cb",
       "title": "Δεσποινίς Τζούλια",
       "issues": [
@@ -5332,15 +5454,15 @@
       "id": "auto-203fb63029f3ad",
       "title": "TO KAKO MATI",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/to-kako-mati/",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -5381,13 +5503,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/pyrino-anthos",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "auto-26f09351aa8ddc",
@@ -5542,13 +5664,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/sirokos2xronos",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "auto-3077119de26c79",
@@ -5559,6 +5681,21 @@
       "poster": {
         "status": 200,
         "image": true
+      }
+    },
+    {
+      "id": "auto-30cd2e25256b1a",
+      "title": "Χριστουγεννιάτικο Ρεβεγιόν",
+      "issues": [
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 200,
+        "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/xristougenniatiko-rebegion-xatzinasios-theofanous-kanarakis-medusa/",
+        "error": "TimeoutError"
       }
     },
     {
@@ -5659,6 +5796,22 @@
       "poster": {
         "status": 404,
         "error": "http"
+      }
+    },
+    {
+      "id": "auto-3684ea067d9556",
+      "title": "SANKARA - THE ILLUSION EXPERIENCE",
+      "issues": [
+        "short-or-truncated-summary",
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 200,
+        "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/theater/sankara-the-illusion-experience/",
+        "error": "TypeError"
       }
     },
     {
@@ -5793,8 +5946,7 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": false
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/o-pateras-mou-2026/",
@@ -5810,6 +5962,24 @@
       "poster": {
         "status": 200,
         "image": true
+      }
+    },
+    {
+      "id": "auto-3d55aebfa6607f",
+      "title": "TROUBLES ALL AROUND ME LIVE IN ATHENS",
+      "issues": [
+        "short-or-truncated-summary",
+        "poster-unconfirmed",
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 403,
+        "error": "http"
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/troubles-all-around-me-live-in-ilionplus/",
+        "status": 403,
+        "error": "http"
       }
     },
     {
@@ -5835,13 +6005,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/to-gala-4os-xronos",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "auto-429db66543bca3",
@@ -5876,13 +6046,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/ta-bals-ton-xristougennon-me-ti-nina-lotsari",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "auto-463c3e49782894",
@@ -5908,7 +6078,8 @@
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/i-zoi-sta-xeria-tis",
         "error": "TimeoutError"
-      }
+      },
+      "summaryRepaired": true
     },
     {
       "id": "auto-47dd9f88727999",
@@ -5979,17 +6150,17 @@
       "id": "auto-4c804d7384809f",
       "title": "OZZY FOREVER – Vol.2 | A tribute to Ozzy Osbourne",
       "issues": [
-        "short-or-truncated-summary",
         "ticket-unconfirmed"
       ],
       "poster": {
         "status": 200,
-        "image": true
+        "image": false
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/ozzy-forever-vol-2/?utm_id=97757_v0_s00_e0_tv2&fbclid=IwY2xjawVj8TNleHRuA2FlbQIxMABwZG9mAWJyaWQRMFVuMGxtRzc2aUd0bmI5eXFzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfdnzQbajlAHIokfc6Fi94cKd-h9-tbdVZz59KDwvR6NJGRJ68qRGFf_3RTCY_aem_v3TEhGZzU9l2o-5ZEs8gDQ",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "auto-4c83e36e610c44",
@@ -6025,19 +6196,35 @@
       }
     },
     {
+      "id": "auto-53124a94f3dedc",
+      "title": "Vienna Chamber Orchestra",
+      "issues": [
+        "short-or-truncated-summary",
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 200,
+        "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/vienna-chamber-orchestra-orpheus-1/",
+        "error": "TypeError"
+      }
+    },
+    {
       "id": "auto-53740838018292",
       "title": "Σταχτοπούτα The Musical",
       "issues": [
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/staxtopouta-the-musical",
         "error": "TimeoutError"
-      },
-      "posterRepaired": true
+      }
     },
     {
       "id": "auto-5397d7263fa7ae",
@@ -6078,6 +6265,23 @@
       }
     },
     {
+      "id": "auto-57aba17562a6f2",
+      "title": "GERO ROGE & BLK CLD",
+      "issues": [
+        "short-or-truncated-summary",
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 200,
+        "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/gero-roge-blk-cld-ploutos-live-stin-athina/",
+        "status": 403,
+        "error": "http"
+      }
+    },
+    {
       "id": "auto-588371f79c8396",
       "title": "Τα γενέθλια της Ριρίκας",
       "issues": [
@@ -6100,8 +6304,8 @@
       }
     },
     {
-      "id": "auto-5a9bbfdcccab21",
-      "title": "Ένα μικρό μυθιστόρημα",
+      "id": "auto-5a3d7fe1765557",
+      "title": "Mammothfest Athens 2027",
       "issues": [
         "ticket-unconfirmed"
       ],
@@ -6110,8 +6314,41 @@
         "image": true
       },
       "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/mammothfest-athens-2027/",
+        "status": 403,
+        "error": "http"
+      }
+    },
+    {
+      "id": "auto-5a9bbfdcccab21",
+      "title": "Ένα μικρό μυθιστόρημα",
+      "issues": [
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "error": "TimeoutError"
+      },
+      "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/ena-mikro-mythistorima",
         "error": "TimeoutError"
+      },
+      "posterRepaired": true
+    },
+    {
+      "id": "auto-5c2239a0341720",
+      "title": "Roots - Folk Songs Beyond Borders",
+      "issues": [
+        "poster-unconfirmed",
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 403,
+        "error": "http"
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/roots-folk-songs-beyond-borders/",
+        "status": 403,
+        "error": "http"
       }
     },
     {
@@ -6149,13 +6386,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/o-pareisaktos",
-        "error": "TypeError"
-      },
-      "posterRepaired": true
+        "error": "TimeoutError"
+      }
     },
     {
       "id": "auto-5f6b7871e822b9",
@@ -6219,6 +6456,36 @@
       }
     },
     {
+      "id": "auto-64bcb89117ff0c",
+      "title": "AU PAIRS live in Athens",
+      "issues": [
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 200,
+        "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/au-pairs-live-in-athens/",
+        "error": "TimeoutError"
+      }
+    },
+    {
+      "id": "auto-652f1815b597a8",
+      "title": "LEO MIDDEA live in Athens",
+      "issues": [
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 200,
+        "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/leo-middea-live-in-athens/",
+        "error": "TypeError"
+      }
+    },
+    {
       "id": "auto-66bbb2a096985d",
       "title": "1000mods",
       "issues": [
@@ -6232,6 +6499,39 @@
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/1000mods-12-2026",
         "error": "TimeoutError"
+      }
+    },
+    {
+      "id": "auto-66dd7beb80a438",
+      "title": "PATRIARKH (PL) LIVE IN ATHENS",
+      "issues": [
+        "missing-summary",
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 200,
+        "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/patriarkh-pl-live-in-athens/",
+        "error": "TimeoutError"
+      }
+    },
+    {
+      "id": "auto-68dac370ef4599",
+      "title": "ΚΑΤΕΡΙΝΑ ΠΑΠΟΥΤΣΑΚΗ & JEROME KALUTA",
+      "issues": [
+        "short-or-truncated-summary",
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 200,
+        "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/katerina-papoutsaki-jerome-kaluta/",
+        "status": 403,
+        "error": "http"
       }
     },
     {
@@ -6253,11 +6553,27 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/eddie-dark",
+        "error": "TimeoutError"
+      },
+      "posterRepaired": true
+    },
+    {
+      "id": "auto-6c70b15d184058",
+      "title": "Αφιέρωμα στον Α.Αλκαίο - Το βαλς των ονείρων",
+      "issues": [
+        "poster-unconfirmed",
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 200,
+        "image": false
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/afieroma-ston-alki-alkaio/",
         "error": "TimeoutError"
       }
     },
@@ -6284,7 +6600,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/oikogeneiakes-istories-ton-kritikon-1/",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -6324,12 +6640,17 @@
       "id": "auto-71fd8c153cddc4",
       "title": "Μια ζωή - Ο μονόλογος μιας μοδίστρας",
       "issues": [
-        "missing-ticket-link"
+        "ticket-unconfirmed"
       ],
       "poster": {
         "status": 200,
         "image": true
-      }
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/theater/mia-zoi-o-monologos-mias-modistras-1",
+        "error": "TimeoutError"
+      },
+      "summaryRepaired": true
     },
     {
       "id": "auto-74346939cffae6",
@@ -6368,8 +6689,7 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": false
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/i-pseirou-tou-psyrri",
@@ -6389,6 +6709,22 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/lebensraum-1",
+        "error": "TimeoutError"
+      }
+    },
+    {
+      "id": "auto-79d5e61e757146",
+      "title": "K-pop Encore",
+      "issues": [
+        "missing-summary",
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 200,
+        "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/k-pop-encore/",
         "error": "TimeoutError"
       }
     },
@@ -6414,13 +6750,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/vin-khar",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "auto-7c21e0af770adc",
@@ -6456,15 +6792,31 @@
       "id": "auto-7c7e8fe01559df",
       "title": "ΧΡΥΣΗΙΔΑ ΓΚΑΓΚΟΥΤΗ – FREEZER – CHRISTMAS SHOW",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/xrysiida-gkagkouti-freezer-christmas-shows/",
         "error": "TimeoutError"
+      }
+    },
+    {
+      "id": "auto-7ce1a8da1d9b96",
+      "title": "PAKA PAKA(live) + IRINI KARAOGLOU(dj set)",
+      "issues": [
+        "short-or-truncated-summary",
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 200,
+        "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/paka-pakalive-irini-karaogloudj-set/",
+        "error": "TypeError"
       }
     },
     {
@@ -6492,6 +6844,24 @@
         "error": "TimeoutError"
       },
       "posterRepaired": true
+    },
+    {
+      "id": "auto-80ef8212651866",
+      "title": "DISCO BOYS",
+      "issues": [
+        "short-or-truncated-summary",
+        "poster-unconfirmed",
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 403,
+        "error": "http"
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/disco-boys/",
+        "status": 403,
+        "error": "http"
+      }
     },
     {
       "id": "auto-820cc48ad6ecf1",
@@ -6568,13 +6938,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/eagle-eye-cherry-live-in-greece/",
         "error": "TimeoutError"
-      },
-      "posterRepaired": true
+      }
     },
     {
       "id": "auto-8932cab6788f82",
@@ -6677,6 +7047,21 @@
       }
     },
     {
+      "id": "auto-92bbd8c69609a2",
+      "title": "48 ORES live",
+      "issues": [
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 200,
+        "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/48-ores-live-1/",
+        "error": "TimeoutError"
+      }
+    },
+    {
       "id": "auto-92da4cb2dbd20e",
       "title": "#Support_Hara",
       "issues": [
@@ -6721,13 +7106,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/kapotegia-panta-tis-ellis-papdimitriou",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "auto-989ed0751bf902",
@@ -6745,32 +7130,33 @@
       "title": "ΒΟΥΤΣΙΚΑΚΗΣ - ΝΙΚΟΛΑΚΟΠΟΥΛΟΥ",
       "issues": [
         "short-or-truncated-summary",
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/boutsikakis-nikolakopoulou-ta-fota-tis-giortis/",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
       "id": "auto-9994a6978939c9",
       "title": "Dylan Moran",
       "issues": [
-        "short-or-truncated-summary",
-        "ticket-unconfirmed"
+        "short-or-truncated-summary"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/standupcomedy/dylan-moran-looking-for-trouble-in-athens/",
-        "error": "TimeoutError"
-      },
-      "posterRepaired": true
+        "status": 200,
+        "title": "Dylan Moran Looking For Trouble In Athens | Εισιτήρια online!",
+        "blocked": false
+      }
     },
     {
       "id": "auto-9b8d36f486a72d",
@@ -6813,13 +7199,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/tha-skasei",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "auto-9f5ba14414cace",
@@ -6876,24 +7262,24 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/mia-mikri-parigoria-tou-reymont-karber",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "auto-a485470856fad6",
       "title": "Έγκλημα στο Νείλο",
       "issues": [
         "short-or-truncated-summary",
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/egklima-sto-neilo-1",
@@ -6938,6 +7324,23 @@
       }
     },
     {
+      "id": "auto-aa7634f8a2c72c",
+      "title": "Otra Rota",
+      "issues": [
+        "short-or-truncated-summary",
+        "poster-unconfirmed",
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "error": "TimeoutError"
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/oi-otra-rota-epistrefoun-sto-stauro-tou-notou-club/",
+        "status": 403,
+        "error": "http"
+      }
+    },
+    {
       "id": "auto-ae52e6063792c6",
       "title": "Είμαι ένα Λάθος",
       "issues": [
@@ -6959,11 +7362,26 @@
         "ticket-unconfirmed"
       ],
       "poster": {
+        "error": "TimeoutError"
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/theater/maria-skomptsoba-i-zoi-mias-anatreptikis-agias",
+        "error": "TimeoutError"
+      },
+      "posterRepaired": true
+    },
+    {
+      "id": "auto-b5023d11c902c5",
+      "title": "Βασίλης Καζούλης - «…όσα αγαπώ ξανά»",
+      "issues": [
+        "ticket-unconfirmed"
+      ],
+      "poster": {
         "status": 200,
         "image": true
       },
       "ticket": {
-        "url": "https://www.more.com/gr-el/tickets/theater/maria-skomptsoba-i-zoi-mias-anatreptikis-agias",
+        "url": "https://www.more.com/gr-el/tickets/music/basilis-kazoulis-osa-agapo-ksana/",
         "error": "TimeoutError"
       }
     },
@@ -6971,11 +7389,11 @@
       "id": "auto-b5be7f111235af",
       "title": "Τα φώτα της ράμπας",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/ta-fota-tis-rampas-1",
@@ -7011,12 +7429,30 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/ampazour-1",
         "error": "TimeoutError"
+      },
+      "posterRepaired": true
+    },
+    {
+      "id": "auto-bb5212696d2974",
+      "title": "LOU IS & VASILIKI AT KLAKAZ",
+      "issues": [
+        "missing-summary",
+        "poster-unconfirmed",
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 403,
+        "error": "http"
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/lou-is-vasiliki-at-klakaz/",
+        "status": 403,
+        "error": "http"
       }
     },
     {
@@ -7026,13 +7462,14 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/makronisos",
         "error": "TimeoutError"
-      }
+      },
+      "summaryRepaired": true,
+      "posterRepaired": true
     },
     {
       "id": "auto-bd9060cf47ccc0",
@@ -7094,7 +7531,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/dio-miden-dio-miden-floyd/",
-        "error": "TypeError"
+        "error": "TimeoutError"
       },
       "posterRepaired": true
     },
@@ -7111,6 +7548,23 @@
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/pos-o-grinch-eklepse-ta-xristougenna",
         "error": "TimeoutError"
+      },
+      "summaryRepaired": true
+    },
+    {
+      "id": "auto-c429448472e01f",
+      "title": "🎄 DIEVERS PARTY — CHRISTMAS EDITION 💋",
+      "issues": [
+        "short-or-truncated-summary",
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 200,
+        "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/dievers-party-christmas-edition/",
+        "error": "TypeError"
       }
     },
     {
@@ -7121,13 +7575,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/soen/2027",
         "error": "TimeoutError"
-      },
-      "posterRepaired": true
+      }
     },
     {
       "id": "auto-c49fb97ae8f6a0",
@@ -7136,13 +7590,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/epafi-me-ton-theo",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "auto-c5ada4acc84a98",
@@ -7174,13 +7628,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/ta-xristougenna-tou-skroutz-2",
         "error": "TimeoutError"
-      },
-      "posterRepaired": true
+      }
     },
     {
       "id": "auto-c7a88e7aca88d7",
@@ -7254,13 +7708,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 404,
-        "error": "http"
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/o-mystirios-kyrios-faoust",
         "error": "TimeoutError"
-      }
+      },
+      "summaryRepaired": true
     },
     {
       "id": "auto-cce85563259978",
@@ -7269,13 +7723,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/papissa-ioanna-roidis",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "auto-cd496964998d36",
@@ -7328,6 +7782,24 @@
         "url": "https://www.more.com/gr-el/tickets/theater/children/womendirectors/o-magkas-tis-pinelopis-delta",
         "error": "TimeoutError"
       }
+    },
+    {
+      "id": "auto-d082b90e063b9b",
+      "title": "BREATHE. live in Athens",
+      "issues": [
+        "short-or-truncated-summary",
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 403,
+        "error": "http"
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/breathe-live-in-athens/",
+        "status": 403,
+        "error": "http"
+      },
+      "posterRepaired": true
     },
     {
       "id": "auto-d0ac2e08d5b871",
@@ -7436,13 +7908,12 @@
       ],
       "poster": {
         "status": 200,
-        "image": false
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/ethnikotita-mou-to-xroma-tou-anemou",
         "error": "TimeoutError"
-      },
-      "posterRepaired": true
+      }
     },
     {
       "id": "auto-d7082d66efbc98",
@@ -7510,6 +7981,24 @@
       }
     },
     {
+      "id": "auto-dd07e951ea993b",
+      "title": "ΠΟΥ ΕΙΝΑΙ ΤΑ ΧΡΙΣΤΟΥΓΕΝΝΑ;",
+      "issues": [
+        "short-or-truncated-summary",
+        "poster-unconfirmed",
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 403,
+        "error": "http"
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/theater/pou-einai-ta-xristougenna/",
+        "status": 403,
+        "error": "http"
+      }
+    },
+    {
       "id": "auto-de4543dd0de69f",
       "title": "Χριστουγεννιάτικοι μπελάδες",
       "issues": [
@@ -7559,7 +8048,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/m-agapao-mama/",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -7584,13 +8073,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/to-xristougenniatiko-mystiko",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "auto-e05ea903f9db70",
@@ -7641,7 +8130,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/mathimata-isorropias",
-        "error": "TypeError"
+        "error": "TimeoutError"
       }
     },
     {
@@ -7651,13 +8140,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/thyrida-1821",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "auto-e4ec984ef195d0",
@@ -7745,6 +8234,22 @@
       }
     },
     {
+      "id": "auto-ea26ac439a3ceb",
+      "title": "ΚΩΛΟΔΟΥΛΕΙΑ",
+      "issues": [
+        "short-or-truncated-summary",
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 200,
+        "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/theater/kolodouleia/",
+        "error": "TypeError"
+      }
+    },
+    {
       "id": "auto-eb0a3f7c7b514d",
       "title": "Ηρακλής- Ένας ήρωας γεννιέται",
       "issues": [
@@ -7766,13 +8271,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/o-amerikanos-tou-aleksandrou-papadiamanti",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "auto-ec474e5ae285b7",
@@ -7838,13 +8343,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/tik-kai-tela-to-xioni-paramythoxora",
         "error": "TimeoutError"
-      },
-      "posterRepaired": true
+      }
     },
     {
       "id": "auto-ee81870a80c954",
@@ -7906,7 +8411,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/xrysiida-gkagkouti-freezer-christmas-show-in-athens/",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -8019,6 +8524,22 @@
       }
     },
     {
+      "id": "auto-fcbb198a543d92",
+      "title": "ΔΙΧΑΣΜΕΝΟΙ",
+      "issues": [
+        "short-or-truncated-summary",
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 200,
+        "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/theater/dixasmenoi/",
+        "error": "TypeError"
+      }
+    },
+    {
       "id": "auto-fd0c7be205a510",
       "title": "Άσκηση εμπιστοσύνης",
       "issues": [
@@ -8036,14 +8557,29 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": false
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/frosyni-the-true-story",
         "error": "TimeoutError"
       },
       "posterRepaired": true
+    },
+    {
+      "id": "auto-fe51ec00365d1a",
+      "title": "Andrea Vanzo live in Athens",
+      "issues": [
+        "short-or-truncated-summary",
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 200,
+        "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/andrea-vanzo-live-in-athens/",
+        "error": "TypeError"
+      }
     },
     {
       "id": "bacon-louizou-anesis-2026",
@@ -8058,7 +8594,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/bacon/",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -8084,13 +8620,16 @@
       "title": "Βαγγέλης Τρίγκας & Καίτη Κουλλιά",
       "issues": [
         "missing-summary",
-        "missing-poster",
         "ticket-page-unreadable"
       ],
-      "ticket": {
-        "url": "https://barakididotou.gr/events/",
+      "poster": {
         "status": 200,
-        "title": "",
+        "image": true
+      },
+      "ticket": {
+        "url": "https://www.ticketservices.gr/event/mmb-sta-limania-tis-prosmonis/?lang=el",
+        "status": 200,
+        "title": "���� ������� ��� ���������\n�������� ������� - ����� �������",
         "blocked": false
       }
     },
@@ -8138,7 +8677,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/the-dreamers-1",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -8223,11 +8762,11 @@
       "title": "EZHEL",
       "issues": [
         "short-or-truncated-summary",
+        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/ezhel-live-in-europe-2026/",
@@ -8391,7 +8930,8 @@
       },
       "ticket": {
         "url": "https://tickets.public.gr/gr-el/tickets/music/greek-and-french-rap-culture/?evId=945545",
-        "error": "TypeError"
+        "status": 403,
+        "error": "http"
       }
     },
     {
@@ -8399,11 +8939,12 @@
       "title": "ANDRI J - ΠΕΡΑ ΑΠΟ ΤΟ ΠΕΡΑΣ",
       "issues": [
         "missing-summary",
+        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "status": 403,
+        "error": "http"
       },
       "ticket": {
         "url": "https://tickets.public.gr/gr-el/tickets/music/andri-j-pera-apo-to-peras/?evId=942115",
@@ -8517,11 +9058,11 @@
       "title": "Iason Ally live at ILION plus",
       "issues": [
         "missing-summary",
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://tickets.public.gr/gr-el/tickets/music/iason-ally-album-release-show/?evId=959302",
@@ -8534,11 +9075,11 @@
       "title": "NIGHTKILL/SECULAR UPHEAVAL/VICIOUS VOID",
       "issues": [
         "missing-summary",
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://tickets.public.gr/gr-el/tickets/music/nightkill/secular-upheaval/vicious-void-sto-ilion-plus/?evId=937900",
@@ -8551,11 +9092,11 @@
       "title": "SPIKE FUCK",
       "issues": [
         "missing-summary",
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://tickets.public.gr/gr-el/tickets/music/spike-fuck/?evId=923386",
@@ -8603,11 +9144,11 @@
       "title": "ΜΑΡΙΑ ΚΟΥΤΣΟΥΡΛΗ | Ilion Plus",
       "issues": [
         "missing-summary",
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://tickets.public.gr/gr-el/tickets/music/maria-koutsourli-ilion-plus/?evId=958762",
@@ -8620,11 +9161,11 @@
       "title": "ΜΠΕΖ ΕΠΟΧΕΣ & ΡΕΤΡΟ @ΙΛΙΟΝ plus",
       "issues": [
         "missing-summary",
+        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://tickets.public.gr/gr-el/tickets/music/mpez-epoxes-retro-ilion-plus/?evId=958595",
@@ -8725,7 +9266,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/kala-esy-skotothikes-noris-5os-xronos",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -8765,13 +9306,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/martyras-katigorias/",
-        "error": "TimeoutError"
-      },
-      "posterRepaired": true
+        "error": "TypeError"
+      }
     },
     {
       "id": "mercury-rev-gazarte-2026",
@@ -8818,11 +9359,11 @@
       "id": "music-10078710",
       "title": "Έλλη Πασπαλά",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/elli-paspala-elly-loves-jazz-xmas-edition/",
@@ -8859,26 +9400,26 @@
       "id": "music-10083612",
       "title": "Γιώργος Παπαγεωργίου & Polkar",
       "issues": [
+        "poster-unconfirmed",
         "missing-ticket-link"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       }
     },
     {
       "id": "music-10084047",
       "title": "Θραξ Πανκc",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/thraks-pankc-sto-kyttaro/",
-        "error": "TypeError"
+        "error": "TimeoutError"
       },
       "summaryRepaired": true
     },
@@ -8919,15 +9460,15 @@
       "id": "music-10087938",
       "title": "Spyros Manesis Trio",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/spyros-manesis-trio-3",
-        "error": "TypeError"
+        "error": "TimeoutError"
       }
     },
     {
@@ -8992,26 +9533,26 @@
       "id": "music-10089291",
       "title": "Πάλκο",
       "issues": [
-        "poster-unconfirmed",
         "missing-ticket-link"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       }
     },
     {
       "id": "music-10090061",
       "title": "Beat the room",
       "issues": [
+        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/beat-the-room-to-apolyto-game-show-back-to-90s/",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -9049,11 +9590,11 @@
       "id": "music-10091025",
       "title": "David Morales",
       "issues": [
-        "poster-unconfirmed",
         "missing-ticket-link"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       }
     },
     {
@@ -9069,7 +9610,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/monsieur-minimal-live/",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -9079,13 +9620,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/sofia-manousaki-gazarte-christmas/",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "music-10091128",
@@ -9099,18 +9640,18 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/afieroma-ston-miki-theodoraki-tragouda-o-thodoris-ferris-1",
-        "error": "TypeError"
+        "error": "TimeoutError"
       }
     },
     {
       "id": "music-10091264",
       "title": "Pagan",
       "issues": [
+        "poster-unconfirmed",
         "missing-ticket-link"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       }
     },
     {
@@ -9133,7 +9674,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/giannis-kotsiras-stauros-tou-notou-3/",
-        "error": "TypeError"
+        "error": "TimeoutError"
       }
     },
     {
@@ -9178,11 +9719,11 @@
       "id": "music-10091687",
       "title": "Μάριος Φραγκούλης",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/marios-frangoulis-and-his-big-band-1",
@@ -9193,15 +9734,15 @@
       "id": "music-10091698",
       "title": "Stand Up Με Τις Μπάντες",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/stand-up-me-tis-mpantes",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -9240,11 +9781,11 @@
       "id": "music-10091820",
       "title": "Barry Wan + Marissa Bili + Emelie Sjöström",
       "issues": [
+        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/barry-wan-marissa-bili-emelie-sjostrom",
@@ -9274,11 +9815,11 @@
       "id": "music-10091839",
       "title": "Επίλογος",
       "issues": [
+        "poster-unconfirmed",
         "missing-ticket-link"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       }
     },
     {
@@ -9293,7 +9834,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/dimitris-kiklis-souare",
-        "error": "TypeError"
+        "error": "TimeoutError"
       }
     },
     {
@@ -9324,11 +9865,11 @@
       "id": "music-11000003",
       "title": "Tsaki x Dof",
       "issues": [
-        "poster-unconfirmed",
         "missing-ticket-link"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       }
     },
     {
@@ -9373,11 +9914,11 @@
       "id": "music-11000007",
       "title": "Γιώργος Χατζηνάσιος - Γιώργος Θεοφάνους",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/giorgos-xatzinasios-giorgos-theofanous",
@@ -9396,18 +9937,18 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/halloween-live-chaos",
-        "error": "TypeError"
+        "error": "TimeoutError"
       }
     },
     {
       "id": "music-11000013",
       "title": "Mareux",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/mareux",
@@ -9460,11 +10001,11 @@
       "id": "music-11000030",
       "title": "Paris-Istanbul",
       "issues": [
+        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/paris-istanbul-8os-xronos",
@@ -9475,11 +10016,11 @@
       "id": "music-11000031",
       "title": "Blues Wire",
       "issues": [
+        "poster-unconfirmed",
         "missing-ticket-link"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       }
     },
     {
@@ -9524,18 +10065,18 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/greek-and-french-rap-culture",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
       "id": "music-11000036",
       "title": "Γιώργος Θεοφάνους & Guests",
       "issues": [
+        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/giorgos-theofanous-guests/",
@@ -9546,11 +10087,11 @@
       "id": "music-11000037",
       "title": "Seds Lifestyle pres. ØΤΤΑ",
       "issues": [
+        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/oddity/2026/seds/otta",
@@ -9561,30 +10102,30 @@
       "id": "music-11000039",
       "title": "Δημήτρης Κοργιαλάς",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/dimitris-korgialas-2",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
       "id": "music-11000042",
       "title": "422:Mass Halloween Edition",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/422mass/haloween",
-        "error": "TypeError"
+        "error": "TimeoutError"
       }
     },
     {
@@ -9621,11 +10162,11 @@
       "id": "music-11000070",
       "title": "Hidroliq-H3Q",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/offer/hidroliq-h3q",
@@ -9636,11 +10177,11 @@
       "id": "music-11000071",
       "title": "Vasilaraps Trio: «Διάλογοι με τον Εμράχ» + η χαμένη παρτιτούρα για βιολί",
       "issues": [
+        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/vasilaraps-trio-dialogoi-me-ton-emrax-i-xameni-partitoura-gia-bioli",
@@ -9668,11 +10209,11 @@
       "id": "music-11000073",
       "title": "Τρύφων Λάζος",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/offer/tryfon-lazos",
@@ -9691,7 +10232,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/black-mountain-journey-rituals-w/fighting-flies",
-        "error": "TypeError"
+        "error": "TimeoutError"
       }
     },
     {
@@ -9732,7 +10273,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/the-horror-kiki-ball",
-        "error": "TypeError"
+        "error": "TimeoutError"
       }
     },
     {
@@ -9747,7 +10288,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/selini-monoi-sto-spiti-live-atklakaz",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -9773,7 +10314,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/trashland-halloween-1",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -10108,22 +10649,22 @@
       "title": "Delines Fest",
       "issues": [
         "short-or-truncated-summary",
+        "poster-unconfirmed",
         "missing-ticket-link"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       }
     },
     {
       "id": "music-11000138",
       "title": "Usurum",
       "issues": [
-        "poster-unconfirmed",
         "missing-ticket-link"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       }
     },
     {
@@ -10258,11 +10799,11 @@
       "id": "music-11000158",
       "title": "Trashformers",
       "issues": [
+        "poster-unconfirmed",
         "missing-ticket-link"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       }
     },
     {
@@ -10291,11 +10832,11 @@
       "id": "music-11000162",
       "title": "Βασίλης Λέκκας ‘’Στον Αστερισμό του Τόλη’’",
       "issues": [
-        "poster-unconfirmed",
         "missing-ticket-link"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       }
     },
     {
@@ -10335,22 +10876,22 @@
       "id": "music-11000166",
       "title": "ToTal ReCall",
       "issues": [
-        "poster-unconfirmed",
         "missing-ticket-link"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       }
     },
     {
       "id": "music-11000167",
       "title": "Sacrificial Death - Nekrolist - Standards of Brutality",
       "issues": [
-        "poster-unconfirmed",
         "missing-ticket-link"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       }
     },
     {
@@ -10379,11 +10920,11 @@
       "id": "music-11000172",
       "title": "Selfish Limbs: \"Lefka Ori\" / Myrsini Kalle & Tilemachos Pouliasis",
       "issues": [
-        "poster-unconfirmed",
         "missing-ticket-link"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       }
     },
     {
@@ -10401,11 +10942,11 @@
       "id": "music-11000174",
       "title": "The Future",
       "issues": [
-        "poster-unconfirmed",
         "missing-ticket-link"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       }
     },
     {
@@ -10472,11 +11013,11 @@
       "id": "music-11000397",
       "title": "Σολ Δίαιτα",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/sol-diaita-sol-dieta/",
@@ -10488,11 +11029,11 @@
       "title": "Μίμης Πλέσσας: 100 Χρόνια Χρυσές Μελωδίες",
       "issues": [
         "short-or-truncated-summary",
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/mimis-plessas-100-xronia-xryses-melodies/",
@@ -10511,6 +11052,21 @@
       "id": "music-11000441",
       "title": "Yiorgos Fakanas Group",
       "issues": [
+        "poster-unconfirmed",
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "error": "TimeoutError"
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/yfg-yiorgos-fakanas-group/",
+        "error": "TimeoutError"
+      }
+    },
+    {
+      "id": "music-11000465",
+      "title": "Ο Κήπος του Lionder LIVE",
+      "issues": [
         "ticket-unconfirmed"
       ],
       "poster": {
@@ -10518,13 +11074,13 @@
         "image": true
       },
       "ticket": {
-        "url": "https://www.more.com/gr-el/tickets/music/yfg-yiorgos-fakanas-group/",
+        "url": "https://www.more.com/gr-el/tickets/music/o-kipos-tou-lionder-live/",
         "error": "TypeError"
       }
     },
     {
-      "id": "music-11000465",
-      "title": "Ο Κήπος του Lionder LIVE",
+      "id": "music-11000472",
+      "title": "Echoberyl",
       "issues": [
         "poster-unconfirmed",
         "ticket-unconfirmed"
@@ -10533,23 +11089,8 @@
         "error": "TimeoutError"
       },
       "ticket": {
-        "url": "https://www.more.com/gr-el/tickets/music/o-kipos-tou-lionder-live/",
-        "error": "TimeoutError"
-      }
-    },
-    {
-      "id": "music-11000472",
-      "title": "Echoberyl",
-      "issues": [
-        "ticket-unconfirmed"
-      ],
-      "poster": {
-        "status": 200,
-        "image": true
-      },
-      "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/echoberyl/",
-        "error": "TypeError"
+        "error": "TimeoutError"
       },
       "summaryRepaired": true
     },
@@ -10572,11 +11113,11 @@
       "id": "music-11000480",
       "title": "Bryan Adams Roll With The Punches",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/bryan-adams-roll-with-the-punches/",
@@ -10623,11 +11164,11 @@
       "id": "music-11000615",
       "title": "Σουρλουλού - Παρουσίαση Δίσκου 'Special'",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/sourloulou-parousiasi-diskou-special/",
@@ -10639,16 +11180,17 @@
       "id": "music-11000616",
       "title": "Οι 1550 παρέα με τον Θοδωρή Μαραντίνη",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/oi-1550-parea-me-ton-thodori-marantini",
         "error": "TimeoutError"
-      }
+      },
+      "summaryRepaired": true
     },
     {
       "id": "music-11000618",
@@ -10678,7 +11220,8 @@
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/ki-afou-perpatisa-kairo/",
         "error": "TimeoutError"
-      }
+      },
+      "summaryRepaired": true
     },
     {
       "id": "music-11000622",
@@ -10695,26 +11238,26 @@
       "id": "music-11000623",
       "title": "Restive - \"Homeboys\"",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/restive-homeboys-live-stin-athina/",
-        "error": "TypeError"
+        "error": "TimeoutError"
       }
     },
     {
       "id": "music-11000624",
       "title": "Toody Cole",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/offer/toody-cole-and-her-band-dead-moon-night-with-jenny-dont-the-spurs/",
@@ -10733,7 +11276,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/aleksis-georgoulis-fotis-andrikopoulos/",
-        "error": "TypeError"
+        "error": "TimeoutError"
       }
     },
     {
@@ -10756,11 +11299,11 @@
       "id": "music-11000628",
       "title": "Τραγουδάμε παρέα - Στάθης Ουλκέρογλου",
       "issues": [
+        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/tragoudame-parea-stathis-oylkeroglou/",
@@ -10837,7 +11380,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/saint-levant-live-in-athens/",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -10978,11 +11521,11 @@
       "id": "music-11000664",
       "title": "Los Tre - MOb",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/los-tre-mob-live-in-athens/",
@@ -11033,11 +11576,11 @@
       "title": "Gripin",
       "issues": [
         "short-or-truncated-summary",
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/gripin-live-gagarin205/",
@@ -11048,15 +11591,15 @@
       "id": "music-11000671",
       "title": "Eli and the Portraits",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/eli-and-the-portraits-live-album-presentation-the-jungle-within-ilion-plus-w/iernis/",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -11090,15 +11633,15 @@
       "id": "music-11000696",
       "title": "Taste of latin",
       "issues": [
+        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/horacio-el-negro-hernandez-taste-of-latin/",
-        "error": "TypeError"
+        "error": "TimeoutError"
       }
     },
     {
@@ -11308,11 +11851,11 @@
       "id": "music-11000752",
       "title": "Ross Daly & Χάρης Λαμπρράκης",
       "issues": [
+        "poster-unconfirmed",
         "missing-ticket-link"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TypeError"
       }
     },
     {
@@ -11329,6 +11872,14 @@
     {
       "id": "music-11000755",
       "title": "Οι Ομπρέλες του Χερβούργου",
+      "issues": [
+        "missing-poster",
+        "missing-ticket-link"
+      ]
+    },
+    {
+      "id": "music-11000756",
+      "title": "Steve Romanos & Irene: And a happy New Year",
       "issues": [
         "missing-poster",
         "missing-ticket-link"
@@ -11390,11 +11941,11 @@
       "id": "music-11000767",
       "title": "Σκιάχτρο",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/offer/skiaxtro-live-at-an-club-1/",
@@ -11459,11 +12010,11 @@
       "id": "music-11000774",
       "title": "Φρόσω Στυλιανού & the AlternaDIVAS",
       "issues": [
-        "poster-unconfirmed",
         "missing-ticket-link"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       }
     },
     {
@@ -11494,7 +12045,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/xristos-konstantopoulos-1/",
-        "error": "TypeError"
+        "error": "TimeoutError"
       }
     },
     {
@@ -11539,7 +12090,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/the-bonnie-nettles-and-dury-dava-live-ilion-plus/",
-        "error": "TypeError"
+        "error": "TimeoutError"
       }
     },
     {
@@ -11557,11 +12108,11 @@
       "id": "music-11000789",
       "title": "Exilium pres. PAWLOWSKI",
       "issues": [
+        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/exilium-pres-pawlowski-at-oddity-club/",
@@ -11572,11 +12123,11 @@
       "id": "music-11000791",
       "title": "Βασίλης Καζούλλης",
       "issues": [
+        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/basilis-kazoullis/",
@@ -11588,11 +12139,11 @@
       "id": "music-11000792",
       "title": "Κάππα Ταφ Beats",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/kappa-taf-beats-live-the-sound-of-burnout/",
@@ -11614,11 +12165,11 @@
       "id": "music-11000794",
       "title": "David J",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/david-j-bauhaus/love-rockets/",
@@ -11653,7 +12204,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/anna-xrysanthou/",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -11847,11 +12398,11 @@
       "id": "music-11000880",
       "title": "Lost Bodies: Προρεβεγιόν 2026",
       "issues": [
+        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/lost-bodies-prorebegion-2026-ilion-plus-23-30-dec/",
@@ -11961,7 +12512,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/lito-ampatzi/",
-        "error": "TimeoutError"
+        "error": "TypeError"
       },
       "summaryRepaired": true
     },
@@ -11988,7 +12539,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/oddity/2026/alemao/parfait/",
-        "error": "TypeError"
+        "error": "TimeoutError"
       }
     },
     {
@@ -12026,7 +12577,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/pes-mou-mia-istoria-fenia-xristou/",
-        "error": "TypeError"
+        "error": "TimeoutError"
       },
       "summaryRepaired": true
     },
@@ -12065,16 +12616,17 @@
       "id": "music-11000909",
       "title": "Still wie ein Stein – CALLIOPE + DASOS PARAXENO",
       "issues": [
+        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/still-wie-ein-stein-calliope-dasos-paraxeno/",
-        "error": "TimeoutError"
-      }
+        "error": "TypeError"
+      },
+      "summaryRepaired": true
     },
     {
       "id": "music-11000910",
@@ -12089,7 +12641,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/stratos-bichakis-costis-drygianakis/",
-        "error": "TypeError"
+        "error": "TimeoutError"
       }
     },
     {
@@ -12105,7 +12657,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/red-miles/",
-        "error": "TypeError"
+        "error": "TimeoutError"
       }
     },
     {
@@ -12128,12 +12680,16 @@
     {
       "id": "music-11000990",
       "title": "Mechanimal: new album 15 live presentation + hits + guests",
-      "issues": [
-        "missing-ticket-link"
-      ],
+      "issues": [],
       "poster": {
         "status": 200,
         "image": true
+      },
+      "ticket": {
+        "url": "https://www.ticketservices.gr/event/ilion-mechanimal/?eventid=${eventid}&showid=${showid}",
+        "status": 200,
+        "title": "MECHANIMAL\nnew album 15 live presentation + hits + guests",
+        "blocked": false
       }
     },
     {
@@ -12216,11 +12772,11 @@
       "id": "music-11001017",
       "title": "TNT - ''40 ΧΡΟΝΙΑ AN CLUB''",
       "issues": [
+        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/offer/tnt-40-xronia-an-club/",
@@ -12242,11 +12798,11 @@
       "id": "music-11001020",
       "title": "1000mods support by Kidney Black",
       "issues": [
+        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/1000mods-12-2026/",
@@ -12257,16 +12813,17 @@
       "id": "music-11001023",
       "title": "Πέτρος Γαϊτάνος «Καλήν εσπέραν άρχοντες»",
       "issues": [
+        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/petros-gaitanos-kalin-esperan-arxontes-1/",
         "error": "TimeoutError"
-      }
+      },
+      "summaryRepaired": true
     },
     {
       "id": "music-11001025",
@@ -12287,22 +12844,22 @@
       "id": "music-11001027",
       "title": "422:MASS x HARDWAVE PRES. KX CHR",
       "issues": [
+        "poster-unconfirmed",
         "missing-ticket-link"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       }
     },
     {
       "id": "music-11001028",
       "title": "LUCIMONX + N'CHEEZED",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/offer/lucimonx-ncheezed/",
@@ -12328,18 +12885,17 @@
       "id": "music-11001030",
       "title": "THE SPEAKEASIES SWING BAND",
       "issues": [
+        "poster-unconfirmed",
         "missing-ticket-link"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       }
     },
     {
       "id": "music-11001032",
       "title": "ALEX DRAKOS \"Songbook\" ft. ALCMINI",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
@@ -12347,18 +12903,19 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/alex-drakos-songbook-ft-alcmini/",
-        "error": "TimeoutError"
-      }
+        "error": "TypeError"
+      },
+      "posterRepaired": true
     },
     {
       "id": "music-11001036",
       "title": "Eternal (Conspiracy Of Warheads Release Show) / Chemical Infection / Standards Of Brutality",
       "issues": [
+        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/offer/eternal-conspiracy-of-warheads-release-show/chemical-infection/standards-of-brutality/",
@@ -12369,11 +12926,11 @@
       "id": "music-11001037",
       "title": "Rita Mosss + Tiffany + Crushed Altars",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/rita-mosss-tifanny-crushed-altars-ilion-plus/",
@@ -12381,14 +12938,31 @@
       }
     },
     {
-      "id": "music-11001040",
-      "title": "Χρίστος Θεσσαλονικεύς",
+      "id": "music-11001038",
+      "title": "Χρόνια που φεύγουν, τραγούδια που μένουν",
       "issues": [
         "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 403,
+        "error": "http"
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/xronia-pou-feugoun-tragoudia-pou-menoun/",
+        "status": 403,
+        "error": "http"
+      }
+    },
+    {
+      "id": "music-11001040",
+      "title": "Χρίστος Θεσσαλονικεύς",
+      "issues": [
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/xristos-thessalonikeus-mia-kithara-mia-foni-1/",
@@ -12436,11 +13010,11 @@
       "id": "neighbors-poreia-2026",
       "title": "Οι γείτονες από πάνω",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/oi-geitones-apo-pano-1/",
@@ -12459,7 +13033,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/oneiro-kalokairinis-nyxtas-1/",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -12467,11 +13041,11 @@
       "title": "Prong",
       "issues": [
         "short-or-truncated-summary",
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/prong-live-in-athens-gazarte-22/11/",
@@ -12499,11 +13073,11 @@
       "title": "ΣΕΡΓΙΑΝ",
       "issues": [
         "short-or-truncated-summary",
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/sergian-live/",
@@ -12523,7 +13097,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/sesouar-gia-dolofonous-2",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -12579,13 +13153,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/sofia-manousaki-gazarte/",
         "error": "TimeoutError"
-      },
-      "posterRepaired": true
+      }
     },
     {
       "id": "sosmenos-bismpikis-cartel-2026",
@@ -12599,7 +13173,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/sosmenos-1",
-        "error": "TimeoutError"
+        "error": "TypeError"
       },
       "summaryRepaired": true
     },
@@ -12788,13 +13362,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/people-places-things-1/",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "stage-10014905",
@@ -12839,6 +13413,23 @@
       }
     },
     {
+      "id": "stage-10015147",
+      "title": "Μιχάλης Σεβαστέρης  «Τα Καλύτερα»",
+      "issues": [
+        "short-or-truncated-summary"
+      ],
+      "poster": {
+        "status": 200,
+        "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/standupcomedy/mixalis-sebasteris-ta-kalytera-gagarin205/",
+        "status": 200,
+        "title": "ΜΙΧΑΛΗΣ ΣΕΒΑΣΤΕΡΗΣ | ΤΑ ΚΑΛΥΤΕΡΑ | GAGARIN205 | Εισιτήρια online!",
+        "blocked": false
+      }
+    },
+    {
       "id": "stage-10015241",
       "title": "Ο ΠΑΤΕΡΑΣ ΜΟΥ | του ΦλοριάνΖελλέρ",
       "issues": [
@@ -12870,9 +13461,9 @@
         "missing-ticket-link"
       ],
       "poster": {
-        "status": 200,
-        "image": true
-      }
+        "error": "TimeoutError"
+      },
+      "posterRepaired": true
     },
     {
       "id": "stage-10015291",
@@ -12894,9 +13485,9 @@
         "missing-ticket-link"
       ],
       "poster": {
-        "status": 200,
-        "image": true
-      }
+        "error": "TimeoutError"
+      },
+      "posterRepaired": true
     },
     {
       "id": "stage-10015389",
@@ -12965,13 +13556,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/aggeliki-toumpanaki-live-kykloi-koinotites/",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "stage-101864",
@@ -12981,9 +13572,21 @@
         "missing-ticket-link"
       ],
       "poster": {
-        "error": "TimeoutError"
-      },
-      "posterRepaired": true
+        "status": 200,
+        "image": true
+      }
+    },
+    {
+      "id": "stage-102185",
+      "title": "Baro Passo",
+      "issues": [
+        "short-or-truncated-summary",
+        "missing-ticket-link"
+      ],
+      "poster": {
+        "status": 200,
+        "image": true
+      }
     },
     {
       "id": "stage-102444",
@@ -13040,7 +13643,6 @@
       "id": "stage-103329",
       "title": "Playgrounded",
       "issues": [
-        "short-or-truncated-summary",
         "ticket-unconfirmed"
       ],
       "poster": {
@@ -13068,7 +13670,6 @@
       "id": "stage-103566",
       "title": "BEAT THE ROOM Xmas Edition",
       "issues": [
-        "short-or-truncated-summary",
         "ticket-unconfirmed"
       ],
       "poster": {
@@ -13087,13 +13688,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/ghostface-killah-live-in-athens/",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "stage-103576",
@@ -13255,9 +13856,9 @@
         "missing-ticket-link"
       ],
       "poster": {
-        "status": 200,
-        "image": true
-      }
+        "error": "TimeoutError"
+      },
+      "posterRepaired": true
     },
     {
       "id": "stage-99620",
@@ -13324,11 +13925,11 @@
       "title": "ΑΛΕΞΑΝΔΡΟΣ ΚΤΙΣΤΑΚΗΣ | ΓΙΑΝΝΗΣ ΜΑΛΑΜΑΣ",
       "issues": [
         "missing-summary",
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/aleksandros-ktistakis-giannis-malamas-stauros-tou-notou-club/?evId=958511",
@@ -13388,15 +13989,15 @@
       "title": "ΓΙΩΡΓΟΣ ΔΗΜΗΤΡΙΟΥ",
       "issues": [
         "missing-summary",
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/giorgos-dimitriou-kainouria-tragoudia-megales-penies-stauros-tou-notou/?evId=945635",
-        "error": "TypeError"
+        "error": "TimeoutError"
       }
     },
     {
@@ -13410,7 +14011,7 @@
         "image": true
       },
       "ticket": {
-        "url": "https://www.more.com/gr-el/tickets/music/nikos-xristopoulos-polite-blue-stauros-tou-notou-club/?evId=976014",
+        "url": "https://www.more.com/gr-el/tickets/music/palko-stauros-tou-notou-club-1/?evId=972707",
         "error": "TimeoutError"
       }
     },
@@ -13443,7 +14044,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/tin-paraskeui-to-brady/?evId=953699",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -13451,15 +14052,15 @@
       "title": "ΔΗΜΗΤΡΗΣ ΓΑΛΑΚΤΟΠΟΥΛΟΣ",
       "issues": [
         "missing-summary",
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/dimitris-galaktopoulos-stauros-tou-notou-club/?evId=957924",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -13467,11 +14068,11 @@
       "title": "ΔΗΜΗΤΡΗΣ ΖΕΡΒΟΥΔΑΚΗΣ",
       "issues": [
         "missing-summary",
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/dimitris-zerboudakis-stauros-tou-notou-club/?evId=955165",
@@ -13545,15 +14146,15 @@
       "id": "stn-καλογερακιασταυροστουνοτουplus",
       "title": "ΚΑΛΟΓΕΡΑΚΙΑ | ΣΤΑΥΡΟΣ ΤΟΥ ΝΟΤΟΥ PLUS",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/maria-papageorgiou-stauros-tou-notou-2/?evId=958364",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -13567,7 +14168,7 @@
         "image": true
       },
       "ticket": {
-        "url": "https://www.more.com/gr-el/tickets/music/nikos-xristopoulos-polite-blue-stauros-tou-notou-club/?evId=976014",
+        "url": "https://www.more.com/gr-el/tickets/music/palko-stauros-tou-notou-club-1/?evId=972707",
         "error": "TimeoutError"
       }
     },
@@ -13583,7 +14184,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/maria-papageorgiou-stauros-tou-notou-2/?evId=958361",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -13614,7 +14215,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/nikol-sarabakou-stauros-tou-notou-plus-1/?evId=958906",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -13640,11 +14241,11 @@
       "title": "Ο ΧΡΗΣΤΟΣ ΘΗΒΑΙΟΣ ΣΤΟ ΣΤΑΥΡΟ ΤΟΥ ΝΟΤΟΥ PLUS",
       "issues": [
         "missing-summary",
+        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/o-xristos-thibaios-sto-stauro-tou-notou-plus/?evId=954513",
@@ -13656,11 +14257,11 @@
       "title": "ΠΑΛΚΟ | ΣΤΑΥΡΟΣ ΤΟΥ ΝΟΤΟΥ PLUS",
       "issues": [
         "missing-summary",
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/palko-stauros-tou-notou-plus-2/?evId=950618",
@@ -13672,11 +14273,11 @@
       "title": "ΡΙΤΑ ΑΝΤΩΝΟΠΟΥΛΟΥ Της Γυναίκας σου η Καρδιά",
       "issues": [
         "missing-summary",
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/rita-antonopoulou-tis-gynaikas-sou-i-kardia-stauros-tou-notou-plus/?evId=955348",
@@ -13688,11 +14289,11 @@
       "title": "ΣΤΕΦΑΝΟΣ ΑΘΑΝΑΣΙΟΥ & ΛΑΜΠΡΟΣ ΒΑΣΙΛΕΙΟΥ",
       "issues": [
         "missing-summary",
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/stefanos-athanasiou-lampros-basileiou-stauros-tou-notou-plus/?evId=956923",
@@ -13704,11 +14305,11 @@
       "title": "ΤΑ ΚΟΡΙΤΣΙΑ ΤΟΥ ΑΥΓΟΥΣΤΟΥ",
       "issues": [
         "missing-summary",
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/ta-koritsia-tou-augoustou-stauros-tou-notou-club-1/?evId=955023",
@@ -13790,7 +14391,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/romperto-tsoukko/",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     },
     {
@@ -13832,9 +14433,9 @@
         "missing-ticket-link"
       ],
       "poster": {
-        "status": 200,
-        "image": true
-      }
+        "error": "TimeoutError"
+      },
+      "posterRepaired": true
     },
     {
       "id": "venue-02ef516c7a97ddfe",
@@ -13853,11 +14454,15 @@
       "title": "GILAD ATZMON & POTAMOS",
       "issues": [
         "short-or-truncated-summary",
-        "missing-ticket-link"
+        "ticket-unconfirmed"
       ],
       "poster": {
         "status": 200,
         "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/gilad-atzmon-potamos/",
+        "error": "TimeoutError"
       }
     },
     {
@@ -13912,20 +14517,25 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/nikos-xristopoulos-polite-blue-stauros-tou-notou-club/",
-        "error": "TimeoutError"
-      }
+        "error": "TypeError"
+      },
+      "summaryRepaired": true
     },
     {
       "id": "venue-156e4f910fb0eb89",
       "title": "DIMITRIS KALANTZIS QUARTET “Tribute to MICHEL LEGRAND”",
       "issues": [
         "short-or-truncated-summary",
-        "missing-ticket-link"
+        "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
-      }
+        "error": "TimeoutError"
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/dimitris-kalantzis-quartet-tribute-to-michel-legrand-1/",
+        "error": "TimeoutError"
+      },
+      "posterRepaired": true
     },
     {
       "id": "venue-18b278968f713ca3",
@@ -13944,11 +14554,11 @@
       "title": "ΓΙΩΡΓΟΣ ΠΑΠΑΓΕΩΡΓΙΟΥ ΚΑΙ ΟΙ POLKAR",
       "issues": [
         "missing-summary",
+        "poster-unconfirmed",
         "missing-ticket-link"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       }
     },
     {
@@ -13956,11 +14566,11 @@
       "title": "ΜΟΥΣΙΚΟΘΕΑΤΡΙΚΗ ΠΑΡΑΣΤΑΣΗ ΤΗΣ ΡΙΤΑΣ ΑΝΤΩΝΟΠΟΥΛΟΥ",
       "issues": [
         "missing-summary",
-        "poster-unconfirmed",
         "missing-ticket-link"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       }
     },
     {
@@ -14012,11 +14622,11 @@
       "title": "KAZ HAWKINS & THE HOPE EXPERIMENT",
       "issues": [
         "short-or-truncated-summary",
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/kaz-hawkins-the-hope-experiment/",
@@ -14047,20 +14657,24 @@
         "missing-ticket-link"
       ],
       "poster": {
-        "error": "TimeoutError"
-      },
-      "posterRepaired": true
+        "status": 200,
+        "image": true
+      }
     },
     {
       "id": "venue-260761c8a4df9b5f",
       "title": "VODKA JUNIORS",
       "issues": [
         "short-or-truncated-summary",
-        "missing-ticket-link"
+        "poster-unconfirmed",
+        "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/vodka-juniors-live-in-athens-ft-junkheart/",
+        "error": "TimeoutError"
       }
     },
     {
@@ -14126,20 +14740,24 @@
         "missing-ticket-link"
       ],
       "poster": {
-        "status": 200,
-        "image": true
-      }
+        "error": "TimeoutError"
+      },
+      "posterRepaired": true
     },
     {
       "id": "venue-2f1dd2e51e7a1365",
       "title": "ELENI sings THE BEATLES",
       "issues": [
         "short-or-truncated-summary",
-        "missing-ticket-link"
+        "ticket-unconfirmed"
       ],
       "poster": {
         "status": 200,
         "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/eleni-sings-the-beatles/",
+        "error": "TimeoutError"
       }
     },
     {
@@ -14154,7 +14772,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/dimitris-samolis-live-3/",
-        "error": "TypeError"
+        "error": "TimeoutError"
       }
     },
     {
@@ -14162,23 +14780,27 @@
       "title": "Nassia Gofa & The Jazz Tales ft. Max Hacker",
       "issues": [
         "short-or-truncated-summary",
-        "missing-ticket-link"
+        "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
-      "posterRepaired": true
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/nassia-gofa-the-jazz-tales-ft-max-hacker-1/",
+        "error": "TimeoutError"
+      }
     },
     {
       "id": "venue-356936c994add35d",
       "title": "ΧΡΗΣΤΟΣ ΘΗΒΑΙΟΣ",
       "issues": [
         "missing-summary",
+        "poster-unconfirmed",
         "missing-ticket-link"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       }
     },
     {
@@ -14215,11 +14837,15 @@
       "title": "DATFUNKBAND",
       "issues": [
         "short-or-truncated-summary",
-        "missing-ticket-link"
+        "ticket-unconfirmed"
       ],
       "poster": {
         "status": 200,
         "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/datfunkband/",
+        "error": "TimeoutError"
       }
     },
     {
@@ -14246,7 +14872,7 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/andronikos-quartet-short-stories/",
-        "error": "TimeoutError"
+        "error": "TypeError"
       },
       "summaryRepaired": true
     },
@@ -14283,11 +14909,15 @@
       "title": "ARIS PAPADOPOULOS QUINTET “THREADS”",
       "issues": [
         "short-or-truncated-summary",
-        "missing-ticket-link"
+        "ticket-unconfirmed"
       ],
       "poster": {
         "status": 200,
         "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/aris-papadopoulos-quintet-threads-1/",
+        "error": "TimeoutError"
       }
     },
     {
@@ -14310,11 +14940,11 @@
       "id": "venue-688081d870ed4e57",
       "title": "PAPAZÓ «ΧΩΡΙΣ ΦΤΕΡΑ»",
       "issues": [
-        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/papazo-xoris-ftera-stauros-tou-notou-plus-2/",
@@ -14327,11 +14957,11 @@
       "title": "ΠΑΛΚΟ",
       "issues": [
         "missing-summary",
-        "poster-unconfirmed",
         "missing-ticket-link"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       }
     },
     {
@@ -14369,24 +14999,28 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/laibach-live-stin-ellada/",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "venue-74ba1f1314eeb3ac",
       "title": "JUMPIN’ UP – THE ULTIMATE BAND FOR NEW YEAR’s SWING & JIVE MADNESS !!!",
       "issues": [
         "short-or-truncated-summary",
-        "missing-ticket-link"
+        "ticket-unconfirmed"
       ],
       "poster": {
         "status": 200,
         "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/jumpin-up-1/",
+        "error": "TimeoutError"
       }
     },
     {
@@ -14405,7 +15039,7 @@
       "id": "venue-7616d13e8f66cd9f",
       "title": "Elysion – Special Guests: MamaSingsFire – Sebia",
       "issues": [
-        "missing-summary",
+        "short-or-truncated-summary",
         "missing-ticket-link"
       ],
       "poster": {
@@ -14435,11 +15069,11 @@
       "title": "ΔΗΜΗΤΡΗΣ ΖΕΡΒΟΥΔΑΚΗΣ",
       "issues": [
         "missing-summary",
-        "poster-unconfirmed",
         "missing-ticket-link"
       ],
       "poster": {
-        "error": "TimeoutError"
+        "status": 200,
+        "image": true
       }
     },
     {
@@ -14495,12 +15129,12 @@
       "title": "IGORRR",
       "issues": [
         "short-or-truncated-summary",
+        "poster-unconfirmed",
         "missing-ticket-link"
       ],
       "poster": {
         "error": "TimeoutError"
-      },
-      "posterRepaired": true
+      }
     },
     {
       "id": "venue-8e4c77f8c44d17a6",
@@ -14531,12 +15165,16 @@
       "title": "ΜΑΝΩΛΗΣ ΦΑΜΕΛΟΣ & ΔΩΡΟΣ ΔΗΜΟΣΘΕΝΟΥΣ ‘ΑΝΑΖΗΤΩΝΤΑΣ ΤΟ ΔΙΚΟ ΜΑΣ ΓΙΑΝΝΗ ΣΠΑΝΟ’",
       "issues": [
         "short-or-truncated-summary",
-        "missing-ticket-link"
+        "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
-      }
+        "error": "TimeoutError"
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/m-famelos-d-dimosthenous-1/",
+        "error": "TimeoutError"
+      },
+      "posterRepaired": true
     },
     {
       "id": "venue-958ee864d2bd7bcf",
@@ -14606,11 +15244,11 @@
       "id": "venue-ac7e28c800d4d0b6",
       "title": "ΜΠΑΜΠΗΣ ΤΖΑΝΙΔΑΚΗΣ",
       "issues": [
+        "poster-unconfirmed",
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/mpampis-tzanidakis-stauros-tou-notou-plus/",
@@ -14651,11 +15289,15 @@
       "title": "BOBBY BROOM QUARTET Feat. GEORGE KONTRAFOURIS",
       "issues": [
         "short-or-truncated-summary",
-        "missing-ticket-link"
+        "ticket-unconfirmed"
       ],
       "poster": {
         "status": 200,
         "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/bobby-broom-quartet-feat-george-kontrafouris/",
+        "error": "TimeoutError"
       }
     },
     {
@@ -14713,6 +15355,22 @@
       "id": "venue-c436892fb0413537",
       "title": "Takis Barberis Group",
       "issues": [
+        "short-or-truncated-summary",
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 200,
+        "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/takis-barberis-group-2/",
+        "error": "TimeoutError"
+      }
+    },
+    {
+      "id": "venue-c6e4da17df77c2e3",
+      "title": "ΠΑΝΤΕΛΗΣ ΚΑΛΑΜΑΚΗΣ",
+      "issues": [
         "missing-summary",
         "missing-ticket-link"
       ],
@@ -14722,10 +15380,26 @@
       }
     },
     {
-      "id": "venue-c6e4da17df77c2e3",
-      "title": "ΠΑΝΤΕΛΗΣ ΚΑΛΑΜΑΚΗΣ",
+      "id": "venue-cfb077b03f11a7f8",
+      "title": "OPERA CHAOTIQUE – THE COMEBACK",
       "issues": [
-        "missing-summary",
+        "short-or-truncated-summary",
+        "ticket-unconfirmed"
+      ],
+      "poster": {
+        "status": 200,
+        "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/opera-chaotique-the-comeback/",
+        "error": "TimeoutError"
+      }
+    },
+    {
+      "id": "venue-d53e958b368d3339",
+      "title": "JAMESON CONNECTS \\\\ GOD IS AN ASTRONAUT",
+      "issues": [
+        "short-or-truncated-summary",
         "poster-unconfirmed",
         "missing-ticket-link"
       ],
@@ -14734,39 +15408,15 @@
       }
     },
     {
-      "id": "venue-cfb077b03f11a7f8",
-      "title": "OPERA CHAOTIQUE – THE COMEBACK",
-      "issues": [
-        "short-or-truncated-summary",
-        "missing-ticket-link"
-      ],
-      "poster": {
-        "error": "TimeoutError"
-      },
-      "posterRepaired": true
-    },
-    {
-      "id": "venue-d53e958b368d3339",
-      "title": "JAMESON CONNECTS \\\\ GOD IS AN ASTRONAUT",
-      "issues": [
-        "short-or-truncated-summary",
-        "missing-ticket-link"
-      ],
-      "poster": {
-        "status": 200,
-        "image": true
-      }
-    },
-    {
       "id": "venue-d57be3c526b7bd89",
       "title": "ΑΛΕΞΑΝΔΡΟΣ ΚΤΙΣΤΑΚΗΣ | ΓΙΑΝΝΗΣ ΜΑΛΑΜΑΣ",
       "issues": [
         "missing-summary",
+        "poster-unconfirmed",
         "missing-ticket-link"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       }
     },
     {
@@ -14792,11 +15442,11 @@
       "title": "Dukys x Billy Sio",
       "issues": [
         "short-or-truncated-summary",
+        "poster-unconfirmed",
         "missing-ticket-link"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       }
     },
     {
@@ -14835,13 +15485,13 @@
         "ticket-unconfirmed"
       ],
       "poster": {
-        "status": 200,
-        "image": true
+        "error": "TimeoutError"
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/music/tang-ram-27-years-anniversary-athens/",
         "error": "TimeoutError"
-      }
+      },
+      "posterRepaired": true
     },
     {
       "id": "venue-e0393283a1663a13",
@@ -14872,11 +15522,15 @@
       "title": "QUAD PIANO TRIO",
       "issues": [
         "short-or-truncated-summary",
-        "missing-ticket-link"
+        "ticket-unconfirmed"
       ],
       "poster": {
         "status": 200,
         "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/quad-piano-trio-4/",
+        "error": "TimeoutError"
       }
     },
     {
@@ -14884,11 +15538,15 @@
       "title": "“Voodoo Groove” των Κώστα Μπαλταζάνη και Μπάμπη Τυρόπουλου",
       "issues": [
         "short-or-truncated-summary",
-        "missing-ticket-link"
+        "ticket-unconfirmed"
       ],
       "poster": {
         "status": 200,
         "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/voodoo-groove-ton-kosta-mpaltazani-kai-mpampi-tyropoulou/",
+        "error": "TimeoutError"
       }
     },
     {
@@ -14926,9 +15584,13 @@
       "title": "ATHENS TANGO ENSEMBLE",
       "issues": [
         "short-or-truncated-summary",
-        "missing-ticket-link"
+        "ticket-unconfirmed"
       ],
       "poster": {
+        "error": "TimeoutError"
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/athens-tango-ensemble-2/",
         "error": "TimeoutError"
       },
       "posterRepaired": true
@@ -14938,11 +15600,15 @@
       "title": "Kassandra Charalampi Quintet",
       "issues": [
         "short-or-truncated-summary",
-        "missing-ticket-link"
+        "ticket-unconfirmed"
       ],
       "poster": {
         "status": 200,
         "image": true
+      },
+      "ticket": {
+        "url": "https://www.more.com/gr-el/tickets/music/kassandra-charalampi-quintet/",
+        "error": "TimeoutError"
       }
     },
     {
@@ -14988,18 +15654,18 @@
       },
       "ticket": {
         "url": "https://www.more.com/gr-el/tickets/theater/boukefalas-se-skinothesia-aleksandrou-riga",
-        "error": "TimeoutError"
+        "error": "TypeError"
       }
     }
   ],
   "counts": {
-    "short-or-truncated-summary": 160,
-    "ticket-identity-review": 4,
-    "ticket-unconfirmed": 553,
+    "ticket-unconfirmed": 605,
+    "short-or-truncated-summary": 180,
+    "ticket-identity-review": 3,
     "ticket-page-unreadable": 46,
-    "missing-ticket-link": 490,
-    "poster-unconfirmed": 129,
-    "missing-summary": 64,
-    "missing-poster": 47
+    "missing-ticket-link": 474,
+    "poster-unconfirmed": 109,
+    "missing-summary": 67,
+    "missing-poster": 48
   }
 }
