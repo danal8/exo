@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T06:56:16.935Z",
+  "checkedAt": "2026-12-25T18:58:46.407Z",
   "sources": [
     {
       "url": "https://greektheatrecritics.gr/reviews-filtered/",
@@ -39,11 +39,6 @@
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3077975/kritiki-o-glaros-tou-tsexofallios/",
-      "title": "Ο Γλάρος",
-      "reason": "production-not-confirmed"
-    },
-    {
       "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075869/3075869-alkistis/",
       "title": "Άλκηστις",
       "reason": "production-not-confirmed"
@@ -54,18 +49,13 @@
       "reason": "production-not-confirmed"
     },
     {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3076096/3076096-troades/",
+      "title": "Τρωάδες",
+      "reason": "production-not-confirmed"
+    },
+    {
       "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075539/3075539-o-alekos-bgike-ap-ton-paradeiso/",
       "title": "Ο Αλέκος βγήκε απ' τον παράδεισο",
-      "reason": "production-not-confirmed"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075151/3075151-bakxes/",
-      "title": "Βάκχες",
-      "reason": "production-not-confirmed"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3076413/3076413-ion/",
-      "title": "Ίων",
       "reason": "production-not-confirmed"
     },
     {
@@ -74,13 +64,18 @@
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3074677/3074677-perses/",
-      "title": "Πέρσες",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075151/3075151-bakxes/",
+      "title": "Βάκχες",
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3044855/mia-zoi---o-monologos-mias-modistras/",
-      "title": "Μια ζωή - Ο μονόλογος μιας μοδίστρας",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3077975/kritiki-o-glaros-tou-tsexofallios/",
+      "title": "Ο Γλάρος",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3076413/3076413-ion/",
+      "title": "Ίων",
       "reason": "production-not-confirmed"
     },
     {
@@ -89,18 +84,28 @@
       "reason": "production-not-confirmed"
     },
     {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3044855/mia-zoi---o-monologos-mias-modistras/",
+      "title": "Μια ζωή - Ο μονόλογος μιας μοδίστρας",
+      "reason": "production-not-confirmed"
+    },
+    {
       "url": "https://www.athinorama.gr/theatre/theatre-reviews/3074433/3074433-ekabi---sti-skia-tis-politeias/",
       "title": "Εκάβη - Στη σκιά της Πολιτείας",
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3076096/3076096-troades/",
-      "title": "Τρωάδες",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3074677/3074677-perses/",
+      "title": "Πέρσες",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://www.athinorama.gr/theatre/theatre-reviews/3065203/3065203-ai-gumnistai/",
       "title": "Αι γυμνισταί",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/eidame-gigantas-tou-m-rosenblatt-se-skinothesia-g-skeva-politiki-theatro-simeiosate-1/",
+      "title": "Είδαμε: “Γίγαντας” του Μ. Rosenblatt, σε σκηνοθεσία Γ. Σκεύα // Πολιτική & Θέατρο: σημειώσατε 1",
       "reason": "production-not-confirmed"
     },
     {
@@ -124,8 +129,28 @@
       "reason": "production-not-confirmed"
     },
     {
+      "url": "https://greektheatrecritics.gr/kritikes/o-echthros-mesa-mas-gia-ti-monaxia-tis-dysis-sto-theatro-epi-kolono/",
+      "title": "Ο εχθρός μέσα μας: Για τη «Μοναξιά της Δύσης» στο Θέατρο Επί Κολωνώ",
+      "reason": "production-not-confirmed"
+    },
+    {
       "url": "https://greektheatrecritics.gr/kritikes/eidame-rosmerscholm-tou-ch-ipsen-se-skinothesia-g-chouvarda-dystopia-kai-exantlitiki-poreia-aftognosias/",
       "title": "Είδαμε: “Ρόσμερσχολμ” του Χ. Ίψεν, σε σκηνοθεσία Γ. Χουβαρδά // Δυστοπία και εξαντλητική πορεία αυτογνωσίας",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/theoreio-to-plyntirio-tou-thanasi-triaridi-se-skinothesia-andronikou-konstantinou-dimopoulou-giati-apodechomaste-tin-akraia-via-tou-kratous/",
+      "title": "ΘΕΩΡΕΙΟ: «Το πλυντήριο» του Θανάση Τριαρίδη, σε σκηνοθεσία Ανδρόνικου Κωνσταντίνου Δημόπουλου – Γιατί αποδεχόμαστε την ακραία βία του κράτους;",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/dogville-stin-koryfi-tis-poreias-tou-ari-mpiniari/",
+      "title": "«Dogville»: Στην κορυφή της πορείας του Αρη Μπινιάρη",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/tierra-tou-serchio-mplanko/",
+      "title": "«Tierra» του Σέρχιο Μπλάνκο",
       "reason": "production-not-confirmed"
     },
     {
@@ -146,6 +171,11 @@
     {
       "url": "https://greektheatrecritics.gr/kritikes/enas-makmpeth-poy-anadeiknyei-poiitika-ton-iliggo-toy-tragikoy/",
       "title": "Ενας Μακμπέθ που αναδεικνύει ποιητικά τον ίλιγγο του τραγικού",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/theoreio-kykneio-asma-tou-anton-tsechof-se-skinothesia-nikou-chatzipapa-o-geros-ithopoios-kai-oi-polles-zoes-tou/",
+      "title": "ΘΕΩΡΕΙΟ: «Κύκνειο άσμα» του Άντον Τσέχοφ, σε σκηνοθεσία Νίκου Χατζηπαπά – Ο γέρος ηθοποιός και οι πολλές ζωές του",
       "reason": "production-not-confirmed"
     },
     {
@@ -171,6 +201,11 @@
     {
       "url": "https://greektheatrecritics.gr/kritikes/o-peirasmos-xenopoulos-freskos-kai-syntonismenos-me-tis-emfyles-anisyhies/",
       "title": "«Ο Πειρασμός» – Ξενόπουλος φρέσκος και συντονισμένος με τις έμφυλες ανησυχίες",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/oi-dikaioi-tou-almper-kamy/",
+      "title": "«Οι δίκαιοι» του Αλμπέρ Καμύ",
       "reason": "production-not-confirmed"
     },
     {
@@ -204,6 +239,11 @@
       "reason": "production-not-confirmed"
     },
     {
+      "url": "https://greektheatrecritics.gr/kritikes/to-theatro-i-ti-zoi-sou-tou-stamati-fasouli/",
+      "title": "«Το θέατρο ή τη ζωή σου» του Σταμάτη Φασουλή",
+      "reason": "production-not-confirmed"
+    },
+    {
       "url": "https://greektheatrecritics.gr/kritikes/thavmastos-kainourios-kosmos-tou-alntous-chaxlei-se-skinothesia-aikaterinis-papageorgiou-sto-theatro-dipylon-blatsou/",
       "title": "Θαυμαστός Καινούργιος Κόσμος: Ροζ δυστοπία",
       "reason": "production-not-confirmed"
@@ -216,6 +256,11 @@
     {
       "url": "https://greektheatrecritics.gr/kritikes/gioi-kai-kores-tou-gianni-kalavrianou-se-skinothesia-tou-idiou-sto-theatro-eler/",
       "title": "«Γιοι και κόρες» ή πώς η ανθρώπινη περιπέτεια γίνεται ιστορία",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/oi-sexoualikes-nevroseis-ton-gonion-mas-tou-loukas-mpairfous/",
+      "title": "«Οι σεξουαλικές νευρώσεις των γονιών μας» του Λούκας Μπαίρφους",
       "reason": "production-not-confirmed"
     },
     {
@@ -514,6 +559,11 @@
       "reason": "production-not-confirmed"
     },
     {
+      "url": "https://greektheatrecritics.gr/kritikes/eidame-gigantas-tou-m-rosenblatt-se-skinothesia-g-skeva-politiki-theatro-simeiosate-1/",
+      "title": "Είδαμε: “Γίγαντας” του Μ. Rosenblatt, σε σκηνοθεσία Γ. Σκεύα // Πολιτική & Θέατρο: σημειώσατε 1",
+      "reason": "production-not-confirmed"
+    },
+    {
       "url": "https://greektheatrecritics.gr/kritikes/deipno-ilithion-apo-to-dipethe-patras-epifaneiaki-anaparagogi-tis-farsas-choris-ousiastiko-koinoniko-scholio/",
       "title": "«Δείπνο ηλιθίων» από το ΔΗΠΕΘΕ Πάτρας – Επιφανειακή αναπαραγωγή της φάρσας χωρίς ουσιαστικό κοινωνικό σχόλιο",
       "reason": "production-not-confirmed"
@@ -534,8 +584,28 @@
       "reason": "production-not-confirmed"
     },
     {
+      "url": "https://greektheatrecritics.gr/kritikes/o-echthros-mesa-mas-gia-ti-monaxia-tis-dysis-sto-theatro-epi-kolono/",
+      "title": "Ο εχθρός μέσα μας: Για τη «Μοναξιά της Δύσης» στο Θέατρο Επί Κολωνώ",
+      "reason": "production-not-confirmed"
+    },
+    {
       "url": "https://greektheatrecritics.gr/kritikes/eidame-rosmerscholm-tou-ch-ipsen-se-skinothesia-g-chouvarda-dystopia-kai-exantlitiki-poreia-aftognosias/",
       "title": "Είδαμε: “Ρόσμερσχολμ” του Χ. Ίψεν, σε σκηνοθεσία Γ. Χουβαρδά // Δυστοπία και εξαντλητική πορεία αυτογνωσίας",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/theoreio-to-plyntirio-tou-thanasi-triaridi-se-skinothesia-andronikou-konstantinou-dimopoulou-giati-apodechomaste-tin-akraia-via-tou-kratous/",
+      "title": "ΘΕΩΡΕΙΟ: «Το πλυντήριο» του Θανάση Τριαρίδη, σε σκηνοθεσία Ανδρόνικου Κωνσταντίνου Δημόπουλου – Γιατί αποδεχόμαστε την ακραία βία του κράτους;",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/dogville-stin-koryfi-tis-poreias-tou-ari-mpiniari/",
+      "title": "«Dogville»: Στην κορυφή της πορείας του Αρη Μπινιάρη",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/tierra-tou-serchio-mplanko/",
+      "title": "«Tierra» του Σέρχιο Μπλάνκο",
       "reason": "production-not-confirmed"
     },
     {
@@ -556,6 +626,11 @@
     {
       "url": "https://greektheatrecritics.gr/kritikes/enas-makmpeth-poy-anadeiknyei-poiitika-ton-iliggo-toy-tragikoy/",
       "title": "Ενας Μακμπέθ που αναδεικνύει ποιητικά τον ίλιγγο του τραγικού",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/theoreio-kykneio-asma-tou-anton-tsechof-se-skinothesia-nikou-chatzipapa-o-geros-ithopoios-kai-oi-polles-zoes-tou/",
+      "title": "ΘΕΩΡΕΙΟ: «Κύκνειο άσμα» του Άντον Τσέχοφ, σε σκηνοθεσία Νίκου Χατζηπαπά – Ο γέρος ηθοποιός και οι πολλές ζωές του",
       "reason": "production-not-confirmed"
     },
     {
@@ -581,6 +656,11 @@
     {
       "url": "https://greektheatrecritics.gr/kritikes/o-peirasmos-xenopoulos-freskos-kai-syntonismenos-me-tis-emfyles-anisyhies/",
       "title": "«Ο Πειρασμός» – Ξενόπουλος φρέσκος και συντονισμένος με τις έμφυλες ανησυχίες",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/oi-dikaioi-tou-almper-kamy/",
+      "title": "«Οι δίκαιοι» του Αλμπέρ Καμύ",
       "reason": "production-not-confirmed"
     },
     {
@@ -614,6 +694,11 @@
       "reason": "production-not-confirmed"
     },
     {
+      "url": "https://greektheatrecritics.gr/kritikes/to-theatro-i-ti-zoi-sou-tou-stamati-fasouli/",
+      "title": "«Το θέατρο ή τη ζωή σου» του Σταμάτη Φασουλή",
+      "reason": "production-not-confirmed"
+    },
+    {
       "url": "https://greektheatrecritics.gr/kritikes/thavmastos-kainourios-kosmos-tou-alntous-chaxlei-se-skinothesia-aikaterinis-papageorgiou-sto-theatro-dipylon-blatsou/",
       "title": "Θαυμαστός Καινούργιος Κόσμος: Ροζ δυστοπία",
       "reason": "production-not-confirmed"
@@ -626,6 +711,11 @@
     {
       "url": "https://greektheatrecritics.gr/kritikes/gioi-kai-kores-tou-gianni-kalavrianou-se-skinothesia-tou-idiou-sto-theatro-eler/",
       "title": "«Γιοι και κόρες» ή πώς η ανθρώπινη περιπέτεια γίνεται ιστορία",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/oi-sexoualikes-nevroseis-ton-gonion-mas-tou-loukas-mpairfous/",
+      "title": "«Οι σεξουαλικές νευρώσεις των γονιών μας» του Λούκας Μπαίρφους",
       "reason": "production-not-confirmed"
     },
     {
