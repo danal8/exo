@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T07:21:28.783Z",
+  "checkedAt": "2026-12-28T22:57:29.132Z",
   "sources": [
     {
       "url": "https://greektheatrecritics.gr/reviews-filtered/",
@@ -7,55 +7,21 @@
     },
     {
       "url": "https://www.athinorama.gr/theatre/theatre-reviews/",
-      "status": "ok"
+      "status": "failed",
+      "error": "The operation was aborted due to timeout"
     },
     {
       "url": "https://www.athinorama.gr/theatre/theatre-reviews/?page=2",
       "status": "ok"
     }
   ],
-  "articlesChecked": 47,
+  "articlesChecked": 19,
   "added": [],
   "updated": [],
   "candidates": [
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3083038/dogville-tou-lars-fon-trier/",
-      "title": "\"Dogville\" του Λαρς φον Τρίερ",
-      "reason": "production-not-confirmed"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3082297/agrioxorto-tou-gianni-skaragka/",
-      "title": "\"Αγριόχορτο\" του Γιάννη Σκαραγκά",
-      "reason": "production-not-confirmed"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3082652/gia-ena-oneiro-kalokairinis-nuxtas-me-aformi-to-ergo-tou-ouiliam-saixpir/",
-      "title": "\"(Για ένα) Όνειρο (Καλοκαιρινής Νύχτας)\" με αφορμή το έργο του Ουίλιαμ Σαίξπηρ",
-      "reason": "production-not-confirmed"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3082652/gia-ena-oneiro-kalokairinis-nuxtas-me-aformi-to-ergo-tou-ouiliam-saixpir/",
-      "title": "\"(Για ένα) Όνειρο (Καλοκαιρινής Νύχτας)\" με αφορμή το έργο του Ουίλιαμ Σαίξπηρ",
-      "reason": "production-not-confirmed"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3076096/3076096-troades/",
-      "title": "Τρωάδες",
-      "reason": "production-not-confirmed"
-    },
-    {
       "url": "https://www.athinorama.gr/theatre/theatre-reviews/3076413/3076413-ion/",
       "title": "Ίων",
-      "reason": "production-not-confirmed"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3077257/3077257-mideia/",
-      "title": "Μήδεια",
-      "reason": "production-not-confirmed"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3059639/3059639-xasame-ti-theia-stop/",
-      "title": "Χάσαμε τη θεία Στοπ",
       "reason": "production-not-confirmed"
     },
     {
@@ -74,23 +40,28 @@
       "reason": "production-not-confirmed"
     },
     {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3059639/3059639-xasame-ti-theia-stop/",
+      "title": "Χάσαμε τη θεία Στοπ",
+      "reason": "production-not-confirmed"
+    },
+    {
       "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075151/3075151-bakxes/",
       "title": "Βάκχες",
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075539/3075539-o-alekos-bgike-ap-ton-paradeiso/",
-      "title": "Ο Αλέκος βγήκε απ' τον παράδεισο",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3047855/3047855-o-upiretis-duo-afentadon/",
+      "title": "Ο υπηρέτης δύο αφεντάδων",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3044855/mia-zoi---o-monologos-mias-modistras/",
+      "title": "Μια ζωή - Ο μονόλογος μιας μοδίστρας",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://www.athinorama.gr/theatre/theatre-reviews/3074677/3074677-perses/",
       "title": "Πέρσες",
-      "reason": "production-not-confirmed"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3047855/3047855-o-upiretis-duo-afentadon/",
-      "title": "Ο υπηρέτης δύο αφεντάδων",
       "reason": "production-not-confirmed"
     },
     {
@@ -104,8 +75,23 @@
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3044855/mia-zoi---o-monologos-mias-modistras/",
-      "title": "Μια ζωή - Ο μονόλογος μιας μοδίστρας",
+      "url": "https://greektheatrecritics.gr/kritikes/otan-i-filia-synanta-tin-kritiki-poios-ypochorei/",
+      "title": "Όταν η φιλία συναντά την κριτική, ποιος υποχωρεί;",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/gia-ena-oneiro-kalokairinis-nychtas/",
+      "title": "(Για ένα) όνειρο (καλοκαιρινής νύχτας)",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/theoreio-mpompy-i-avoles-kouventes-me-zoa-tou-romp-cheiz-se-skinothesia-vasili-magoulioti-rogmes-stin-kanonikotita/",
+      "title": "ΘΕΩΡΕΙΟ: «Μπόμπυ ή Άβολες κουβέντες με ζώα» του Ρομπ Χέιζ, σε σκηνοθεσία Βασίλη Μαγουλιώτη – Ρωγμές στην κανονικότητα",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/to-theatro-tis-zois-metaxy-ypokrisis-kai-ypokrisias/",
+      "title": "Το «θέατρο» της ζωής μεταξύ υπόκρισης και υποκρισίας",
       "reason": "production-not-confirmed"
     },
     {
@@ -156,6 +142,11 @@
     {
       "url": "https://greektheatrecritics.gr/kritikes/tierra-tou-serchio-mplanko/",
       "title": "«Tierra» του Σέρχιο Μπλάνκο",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/ntama-pika-stin-ethniki-lyriki-skini-to-pathos-pou-katatroei-ton-anthropo/",
+      "title": "«Ντάμα Πίκα» στην Εθνική Λυρική Σκηνή: Το πάθος που κατατρώει τον άνθρωπο",
       "reason": "production-not-confirmed"
     },
     {
@@ -219,6 +210,11 @@
       "reason": "production-not-confirmed"
     },
     {
+      "url": "https://greektheatrecritics.gr/kritikes/theoreio-chorise-me-ae-kai-sia-tou-tristan-petizirar-se-skinothesia-koras-karvouni-kritiki-theatrou-palionoun-oi-erotes-kai-petiountai/",
+      "title": "ΘΕΩΡΕΙΟ: «Χώρισέ με ΑΕ και ΣΙΑ» του Τριστάν Πετιζιράρ, σε σκηνοθεσία Κόρας Καρβούνη (κριτική θεάτρου) – Παλιώνουν οι έρωτες και πετιούνται;",
+      "reason": "production-not-confirmed"
+    },
+    {
       "url": "https://greektheatrecritics.gr/kritikes/makbeth-tou-ouilliam-saixpir-se-skinothesia-katerinas-evaggelatou-sto-theatro-katerina-vasilakou-marianna-toli-kaltaki/",
       "title": "Μακμπέθ: ένα ψυχολογικό δοκίμιο, ένα σκοτεινό θρίλερ",
       "reason": "production-not-confirmed"
@@ -261,6 +257,11 @@
     {
       "url": "https://greektheatrecritics.gr/kritikes/gioi-kai-kores-tou-gianni-kalavrianou-se-skinothesia-tou-idiou-sto-theatro-eler/",
       "title": "«Γιοι και κόρες» ή πώς η ανθρώπινη περιπέτεια γίνεται ιστορία",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/theoreio-o-pinakas-tou-ernesto-kampagiero-sto-theatro-psyrri-to-paichnidi-tou-diplou/",
+      "title": "ΘΕΩΡΕΙΟ: «Ο πίνακας» του Ερνέστο Καμπαγιέρο στο θέατρο Ψυρρή – Το παιχνίδι του διπλού",
       "reason": "production-not-confirmed"
     },
     {
@@ -564,6 +565,26 @@
       "reason": "production-not-confirmed"
     },
     {
+      "url": "https://greektheatrecritics.gr/kritikes/otan-i-filia-synanta-tin-kritiki-poios-ypochorei/",
+      "title": "Όταν η φιλία συναντά την κριτική, ποιος υποχωρεί;",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/gia-ena-oneiro-kalokairinis-nychtas/",
+      "title": "(Για ένα) όνειρο (καλοκαιρινής νύχτας)",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/theoreio-mpompy-i-avoles-kouventes-me-zoa-tou-romp-cheiz-se-skinothesia-vasili-magoulioti-rogmes-stin-kanonikotita/",
+      "title": "ΘΕΩΡΕΙΟ: «Μπόμπυ ή Άβολες κουβέντες με ζώα» του Ρομπ Χέιζ, σε σκηνοθεσία Βασίλη Μαγουλιώτη – Ρωγμές στην κανονικότητα",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/to-theatro-tis-zois-metaxy-ypokrisis-kai-ypokrisias/",
+      "title": "Το «θέατρο» της ζωής μεταξύ υπόκρισης και υποκρισίας",
+      "reason": "production-not-confirmed"
+    },
+    {
       "url": "https://greektheatrecritics.gr/kritikes/eidame-gigantas-tou-m-rosenblatt-se-skinothesia-g-skeva-politiki-theatro-simeiosate-1/",
       "title": "Είδαμε: “Γίγαντας” του Μ. Rosenblatt, σε σκηνοθεσία Γ. Σκεύα // Πολιτική & Θέατρο: σημειώσατε 1",
       "reason": "production-not-confirmed"
@@ -611,6 +632,11 @@
     {
       "url": "https://greektheatrecritics.gr/kritikes/tierra-tou-serchio-mplanko/",
       "title": "«Tierra» του Σέρχιο Μπλάνκο",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/ntama-pika-stin-ethniki-lyriki-skini-to-pathos-pou-katatroei-ton-anthropo/",
+      "title": "«Ντάμα Πίκα» στην Εθνική Λυρική Σκηνή: Το πάθος που κατατρώει τον άνθρωπο",
       "reason": "production-not-confirmed"
     },
     {
@@ -674,6 +700,11 @@
       "reason": "production-not-confirmed"
     },
     {
+      "url": "https://greektheatrecritics.gr/kritikes/theoreio-chorise-me-ae-kai-sia-tou-tristan-petizirar-se-skinothesia-koras-karvouni-kritiki-theatrou-palionoun-oi-erotes-kai-petiountai/",
+      "title": "ΘΕΩΡΕΙΟ: «Χώρισέ με ΑΕ και ΣΙΑ» του Τριστάν Πετιζιράρ, σε σκηνοθεσία Κόρας Καρβούνη (κριτική θεάτρου) – Παλιώνουν οι έρωτες και πετιούνται;",
+      "reason": "production-not-confirmed"
+    },
+    {
       "url": "https://greektheatrecritics.gr/kritikes/makbeth-tou-ouilliam-saixpir-se-skinothesia-katerinas-evaggelatou-sto-theatro-katerina-vasilakou-marianna-toli-kaltaki/",
       "title": "Μακμπέθ: ένα ψυχολογικό δοκίμιο, ένα σκοτεινό θρίλερ",
       "reason": "production-not-confirmed"
@@ -716,6 +747,11 @@
     {
       "url": "https://greektheatrecritics.gr/kritikes/gioi-kai-kores-tou-gianni-kalavrianou-se-skinothesia-tou-idiou-sto-theatro-eler/",
       "title": "«Γιοι και κόρες» ή πώς η ανθρώπινη περιπέτεια γίνεται ιστορία",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://greektheatrecritics.gr/kritikes/theoreio-o-pinakas-tou-ernesto-kampagiero-sto-theatro-psyrri-to-paichnidi-tou-diplou/",
+      "title": "ΘΕΩΡΕΙΟ: «Ο πίνακας» του Ερνέστο Καμπαγιέρο στο θέατρο Ψυρρή – Το παιχνίδι του διπλού",
       "reason": "production-not-confirmed"
     },
     {
@@ -1019,6 +1055,27 @@
       "reason": "production-not-confirmed"
     }
   ],
-  "failures": [],
+  "failures": [
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3079602/mcneal-tou-agiant-axtar/",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3079263/noxabelandi-tou-gianni-aposkiti/",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3077257/3077257-mideia/",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3076096/3076096-troades/",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075539/3075539-o-alekos-bgike-ap-ton-paradeiso/",
+      "error": "The operation was aborted due to timeout"
+    }
+  ],
   "total": 33
 }
