@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T07:38:56.420Z",
+  "checkedAt": "2026-12-29T20:27:27.456Z",
   "sources": [
     {
       "url": "https://greektheatrecritics.gr/reviews-filtered/",
@@ -15,18 +15,23 @@
       "status": "ok"
     }
   ],
-  "articlesChecked": 16,
+  "articlesChecked": 19,
   "added": [],
   "updated": [],
   "candidates": [
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3077975/kritiki-o-glaros-tou-tsexofallios/",
-      "title": "Ο Γλάρος",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3077257/3077257-mideia/",
+      "title": "Μήδεια",
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3076413/3076413-ion/",
-      "title": "Ίων",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3076096/3076096-troades/",
+      "title": "Τρωάδες",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075869/3075869-alkistis/",
+      "title": "Άλκηστις",
       "reason": "production-not-confirmed"
     },
     {
@@ -40,8 +45,8 @@
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075869/3075869-alkistis/",
-      "title": "Άλκηστις",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075539/3075539-o-alekos-bgike-ap-ton-paradeiso/",
+      "title": "Ο Αλέκος βγήκε απ' τον παράδεισο",
       "reason": "production-not-confirmed"
     },
     {
@@ -50,28 +55,13 @@
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3044855/mia-zoi---o-monologos-mias-modistras/",
-      "title": "Μια ζωή - Ο μονόλογος μιας μοδίστρας",
-      "reason": "production-not-confirmed"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3074677/3074677-perses/",
-      "title": "Πέρσες",
-      "reason": "production-not-confirmed"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075151/3075151-bakxes/",
-      "title": "Βάκχες",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3074433/3074433-ekabi---sti-skia-tis-politeias/",
+      "title": "Εκάβη - Στη σκιά της Πολιτείας",
       "reason": "production-not-confirmed"
     },
     {
       "url": "https://www.athinorama.gr/theatre/theatre-reviews/3065203/3065203-ai-gumnistai/",
       "title": "Αι γυμνισταί",
-      "reason": "production-not-confirmed"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3074433/3074433-ekabi---sti-skia-tis-politeias/",
-      "title": "Εκάβη - Στη σκιά της Πολιτείας",
       "reason": "production-not-confirmed"
     },
     {
@@ -261,7 +251,7 @@
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/theoreio-o-pinakas-tou-ernesto-kampagiero-sto-theatro-psyrri-to-paichnidi-tou-diplou/",
-      "title": "ΘΕΩΡΕΙΟ: «Ο πίνακας» του Ερνέστο Καμπαγιέρο στο θέατρο Ψυρρή – Το παιχνίδι του διπλού",
+      "title": "«Ο πίνακας» του Ερνέστο Καμπαγιέρο στο θέατρο Ψυρρή – Το παιχνίδι του διπλού",
       "reason": "production-not-confirmed"
     },
     {
@@ -751,7 +741,7 @@
     },
     {
       "url": "https://greektheatrecritics.gr/kritikes/theoreio-o-pinakas-tou-ernesto-kampagiero-sto-theatro-psyrri-to-paichnidi-tou-diplou/",
-      "title": "ΘΕΩΡΕΙΟ: «Ο πίνακας» του Ερνέστο Καμπαγιέρο στο θέατρο Ψυρρή – Το παιχνίδι του διπλού",
+      "title": "«Ο πίνακας» του Ερνέστο Καμπαγιέρο στο θέατρο Ψυρρή – Το παιχνίδι του διπλού",
       "reason": "production-not-confirmed"
     },
     {
@@ -1057,35 +1047,23 @@
   ],
   "failures": [
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3079674/xoma-se-skinothesia-gianni-skourleti/",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3077975/kritiki-o-glaros-tou-tsexofallios/",
       "error": "The operation was aborted due to timeout"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3079602/mcneal-tou-agiant-axtar/",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3076413/3076413-ion/",
       "error": "The operation was aborted due to timeout"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3079263/noxabelandi-tou-gianni-aposkiti/",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075151/3075151-bakxes/",
       "error": "The operation was aborted due to timeout"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3083138/o-xristos-xanastauronetai-tou-nikou-kazantzaki/",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3044855/mia-zoi---o-monologos-mias-modistras/",
       "error": "The operation was aborted due to timeout"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3077257/3077257-mideia/",
-      "error": "The operation was aborted due to timeout"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3076096/3076096-troades/",
-      "error": "The operation was aborted due to timeout"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075539/3075539-o-alekos-bgike-ap-ton-paradeiso/",
-      "error": "The operation was aborted due to timeout"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3074022/3074022-manolis-kardia-se-tesseris-xordes/",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3074677/3074677-perses/",
       "error": "The operation was aborted due to timeout"
     }
   ],
