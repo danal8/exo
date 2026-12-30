@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T20:27:27.456Z",
+  "checkedAt": "2026-12-30T07:13:13.747Z",
   "sources": [
     {
       "url": "https://greektheatrecritics.gr/reviews-filtered/",
@@ -7,18 +7,32 @@
     },
     {
       "url": "https://www.athinorama.gr/theatre/theatre-reviews/",
-      "status": "failed",
-      "error": "The operation was aborted due to timeout"
+      "status": "ok"
     },
     {
       "url": "https://www.athinorama.gr/theatre/theatre-reviews/?page=2",
       "status": "ok"
     }
   ],
-  "articlesChecked": 19,
+  "articlesChecked": 29,
   "added": [],
   "updated": [],
   "candidates": [
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3083038/dogville-tou-lars-fon-trier/",
+      "title": "\"Dogville\" του Λαρς φον Τρίερ",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3082297/agrioxorto-tou-gianni-skaragka/",
+      "title": "\"Αγριόχορτο\" του Γιάννη Σκαραγκά",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3082652/gia-ena-oneiro-kalokairinis-nuxtas-me-aformi-to-ergo-tou-ouiliam-saixpir/",
+      "title": "\"(Για ένα) Όνειρο (Καλοκαιρινής Νύχτας)\" με αφορμή το έργο του Ουίλιαμ Σαίξπηρ",
+      "reason": "production-not-confirmed"
+    },
     {
       "url": "https://www.athinorama.gr/theatre/theatre-reviews/3077257/3077257-mideia/",
       "title": "Μήδεια",
@@ -30,18 +44,13 @@
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075869/3075869-alkistis/",
-      "title": "Άλκηστις",
-      "reason": "production-not-confirmed"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3073261/3073261-i-epitheorisi---ego-tha-sas-ta-po/",
-      "title": "Η επιθεώρηση - Εγώ θα σας τα πω!",
-      "reason": "production-not-confirmed"
-    },
-    {
       "url": "https://www.athinorama.gr/theatre/theatre-reviews/3059639/3059639-xasame-ti-theia-stop/",
       "title": "Χάσαμε τη θεία Στοπ",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075869/3075869-alkistis/",
+      "title": "Άλκηστις",
       "reason": "production-not-confirmed"
     },
     {
@@ -1047,11 +1056,63 @@
   ],
   "failures": [
     {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3082713/to-theatro-i-ti-zoi-sou-tou-stamati-fasouli/",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3082184/theatre-theatre-reviews-makmpeth-tou-william-shakespeare/",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3081878/theofilos-sold-tou-samson-raka/",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3081713/3081713-despoinis-margarita/",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3081297/kritiki-theatro-gigantas/",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3080599/romperto-tsoukko-tou-bernard-marie-koltes/",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3080360/o-kuklos-ton-anonumon-exartiseon-tou-dionusi-nteni-makri/",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3079674/xoma-se-skinothesia-gianni-skourleti/",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3079602/mcneal-tou-agiant-axtar/",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3079267/i-idea-tis-xronias-tou-sempastian-kastro/",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3079010/agrios-sporos-tou-gianni-tsirou/",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3078827/oi-eutuxismenes-meres/",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
       "url": "https://www.athinorama.gr/theatre/theatre-reviews/3077975/kritiki-o-glaros-tou-tsexofallios/",
       "error": "The operation was aborted due to timeout"
     },
     {
       "url": "https://www.athinorama.gr/theatre/theatre-reviews/3076413/3076413-ion/",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3073261/3073261-i-epitheorisi---ego-tha-sas-ta-po/",
       "error": "The operation was aborted due to timeout"
     },
     {
