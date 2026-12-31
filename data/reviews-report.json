@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T19:53:14.268Z",
+  "checkedAt": "2026-12-31T07:17:57.476Z",
   "sources": [
     {
       "url": "https://greektheatrecritics.gr/reviews-filtered/",
@@ -14,8 +14,16 @@
       "status": "ok"
     }
   ],
-  "articlesChecked": 30,
-  "added": [],
+  "articlesChecked": 35,
+  "added": [
+    {
+      "id": "ath-10091674",
+      "title": "Ο πειρασμός",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3083178/o-peirasmos-tou-grigoriou-xenopoulou/",
+      "author": "Τόνια Τσαμούρη",
+      "publishedAt": "2026-12-30"
+    }
+  ],
   "updated": [],
   "candidates": [
     {
@@ -24,13 +32,18 @@
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3077257/3077257-mideia/",
-      "title": "Μήδεια",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3082297/agrioxorto-tou-gianni-skaragka/",
+      "title": "\"Αγριόχορτο\" του Γιάννη Σκαραγκά",
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3076413/3076413-ion/",
-      "title": "Ίων",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3082652/gia-ena-oneiro-kalokairinis-nuxtas-me-aformi-to-ergo-tou-ouiliam-saixpir/",
+      "title": "\"(Για ένα) Όνειρο (Καλοκαιρινής Νύχτας)\" με αφορμή το έργο του Ουίλιαμ Σαίξπηρ",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3077257/3077257-mideia/",
+      "title": "Μήδεια",
       "reason": "production-not-confirmed"
     },
     {
@@ -39,18 +52,8 @@
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075869/3075869-alkistis/",
-      "title": "Άλκηστις",
-      "reason": "production-not-confirmed"
-    },
-    {
       "url": "https://www.athinorama.gr/theatre/theatre-reviews/3076096/3076096-troades/",
       "title": "Τρωάδες",
-      "reason": "production-not-confirmed"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3059639/3059639-xasame-ti-theia-stop/",
-      "title": "Χάσαμε τη θεία Στοπ",
       "reason": "production-not-confirmed"
     },
     {
@@ -59,13 +62,28 @@
       "reason": "production-not-confirmed"
     },
     {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075869/3075869-alkistis/",
+      "title": "Άλκηστις",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3073261/3073261-i-epitheorisi---ego-tha-sas-ta-po/",
+      "title": "Η επιθεώρηση - Εγώ θα σας τα πω!",
+      "reason": "production-not-confirmed"
+    },
+    {
       "url": "https://www.athinorama.gr/theatre/theatre-reviews/3047855/3047855-o-upiretis-duo-afentadon/",
       "title": "Ο υπηρέτης δύο αφεντάδων",
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3074677/3074677-perses/",
-      "title": "Πέρσες",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075151/3075151-bakxes/",
+      "title": "Βάκχες",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3044855/mia-zoi---o-monologos-mias-modistras/",
+      "title": "Μια ζωή - Ο μονόλογος μιας μοδίστρας",
       "reason": "production-not-confirmed"
     },
     {
@@ -74,8 +92,13 @@
       "reason": "production-not-confirmed"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3065203/3065203-ai-gumnistai/",
-      "title": "Αι γυμνισταί",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3074677/3074677-perses/",
+      "title": "Πέρσες",
+      "reason": "production-not-confirmed"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3059639/3059639-xasame-ti-theia-stop/",
+      "title": "Χάσαμε τη θεία Στοπ",
       "reason": "production-not-confirmed"
     },
     {
@@ -1061,19 +1084,7 @@
   ],
   "failures": [
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3083178/o-peirasmos-tou-grigoriou-xenopoulou/",
-      "error": "The operation was aborted due to timeout"
-    },
-    {
       "url": "https://www.athinorama.gr/theatre/theatre-reviews/3082734/deadlift-arsi-thanatou-tis-balerias-dimitriadou/",
-      "error": "The operation was aborted due to timeout"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3082652/gia-ena-oneiro-kalokairinis-nuxtas-me-aformi-to-ergo-tou-ouiliam-saixpir/",
-      "error": "The operation was aborted due to timeout"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3082297/agrioxorto-tou-gianni-skaragka/",
       "error": "The operation was aborted due to timeout"
     },
     {
@@ -1085,15 +1096,23 @@
       "error": "The operation was aborted due to timeout"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3082552/kritiki-mantepse-poso-s-agapo/",
-      "error": "The operation was aborted due to timeout"
-    },
-    {
       "url": "https://www.athinorama.gr/theatre/theatre-reviews/3082205/o-emporos-tis-benetias-tou-william-shakespeare/",
       "error": "The operation was aborted due to timeout"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3081503/ena-kouklospito-tou-xenrik-ipsen/",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3082184/theatre-theatre-reviews-makmpeth-tou-william-shakespeare/",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3081878/theofilos-sold-tou-samson-raka/",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3081713/3081713-despoinis-margarita/",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3081375/o-pinakas-tou-ernesto-caballero/",
       "error": "The operation was aborted due to timeout"
     },
     {
@@ -1101,27 +1120,11 @@
       "error": "The operation was aborted due to timeout"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3080599/romperto-tsoukko-tou-bernard-marie-koltes/",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3076413/3076413-ion/",
       "error": "The operation was aborted due to timeout"
     },
     {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3083178/o-peirasmos-tou-grigoriou-xenopoulou/",
-      "error": "The operation was aborted due to timeout"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3079263/noxabelandi-tou-gianni-aposkiti/",
-      "error": "The operation was aborted due to timeout"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3073261/3073261-i-epitheorisi---ego-tha-sas-ta-po/",
-      "error": "The operation was aborted due to timeout"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3075151/3075151-bakxes/",
-      "error": "The operation was aborted due to timeout"
-    },
-    {
-      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3044855/mia-zoi---o-monologos-mias-modistras/",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3065203/3065203-ai-gumnistai/",
       "error": "The operation was aborted due to timeout"
     },
     {
@@ -1129,5 +1132,5 @@
       "error": "The operation was aborted due to timeout"
     }
   ],
-  "total": 33
+  "total": 34
 }

@@ -449,7 +449,21 @@
         "type": "editorial",
         "checkedAt": "2026-12-22T23:31:33.242Z"
       }
+    ],
+    "ath-10091674": [
+      {
+        "author": "Τόνια Τσαμούρη",
+        "publishedAt": "2026-12-30",
+        "url": "https://www.athinorama.gr/theatre/theatre-reviews/3083178/o-peirasmos-tou-grigoriou-xenopoulou/",
+        "source": "athinorama.gr",
+        "summary": "Η Μαριάννα Κάλμπαρη διασκεύασε και σκηνοθέτησε το έργο του Ξενόπουλου σε μια παράσταση που μυρίζει παλιά Αθήνα, γεμάτη μουσική και…",
+        "score": 3.5,
+        "scale": 5,
+        "id": "review-0ebe88f2aa3160ef",
+        "type": "editorial",
+        "checkedAt": "2026-12-31T07:17:57.476Z"
+      }
     ]
   },
-  "checkedAt": "2026-12-30T19:53:14.268Z"
+  "checkedAt": "2026-12-31T07:17:57.476Z"
 }
