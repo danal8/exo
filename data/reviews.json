@@ -463,7 +463,21 @@
         "type": "editorial",
         "checkedAt": "2026-12-31T07:17:57.476Z"
       }
+    ],
+    "ath-10079547": [
+      {
+        "author": "Τόνια Τσαμούρη",
+        "publishedAt": "2027-01-02",
+        "url": "https://www.athinorama.gr/theatre/theatre-reviews/3083392/strakastroukes-tou-dimitri-samoli/",
+        "source": "athinorama.gr",
+        "summary": "Ο Δημήτρης Σαμόλης έγραψε και ερμήνευσε ένα έργο εμπνευσμένο από την ίδια τη ζωή, θυμίζοντας τις χαρές, τις λύπες, τον…",
+        "score": 3,
+        "scale": 5,
+        "id": "review-fee55e319a6344ff",
+        "type": "editorial",
+        "checkedAt": "2027-01-02T07:04:06.722Z"
+      }
     ]
   },
-  "checkedAt": "2027-01-01T20:27:53.537Z"
+  "checkedAt": "2027-01-02T07:04:06.722Z"
 }

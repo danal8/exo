@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T20:27:53.537Z",
+  "checkedAt": "2027-01-02T07:04:06.722Z",
   "sources": [
     {
       "url": "https://greektheatrecritics.gr/reviews-filtered/",
@@ -15,9 +15,17 @@
     }
   ],
   "articlesChecked": 47,
-  "added": [],
+  "added": [
+    {
+      "id": "ath-10079547",
+      "title": "Στρακαστρούκες",
+      "url": "https://www.athinorama.gr/theatre/theatre-reviews/3083392/strakastroukes-tou-dimitri-samoli/",
+      "author": "Τόνια Τσαμούρη",
+      "publishedAt": "2027-01-02"
+    }
+  ],
   "updated": [],
   "candidates": [],
   "failures": [],
-  "total": 34
+  "total": 35
 }
